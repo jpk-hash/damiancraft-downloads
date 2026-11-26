@@ -20,13 +20,18 @@ SHIFT: sprinten (Ausdauer erholt sich beim Gehen)
 LEERTASTE: springen / Fahrzeug bremsen
 H oder C: zwischen zwei Ansichten in dritter Person wechseln
 J: bellen / Autohupe / Veloklingel
-Q: schnueffeln und langsam gehen
+Q: eine Spur zum Einsatz, Lieferziel oder Zuhause markieren; halten: langsam gehen
 E oder F: angezeigte Aktion benutzen
 G: Auto aufbrechen, Fahrzeug besteigen oder verlassen
-1 / 2: Pistole / Karabiner am Hundegeschirr; nochmal druecken steckt die Waffe weg
-Linke Maustaste: schiessen; R: nachladen
+1 bis 5: Pistole / Karabiner / Kompakt-MP / Schrotflinte / Praezisionsgewehr am Hundegeschirr; nochmal druecken steckt die Waffe weg
+Linke Maustaste: schiessen; Rechtsklick halten: zielen; R: nachladen
+Mausrad: Waffe wechseln; POS1: Kamera ausrichten (am Mac auch im Ausruestungsmenue)
 N: Stadtplan und GPS; K: Garage; M: Auftraege und Rennen
 TAB oder ESC: Menue
+
+KAMERA- UND ARSENALUPDATE
+Horizontstabilisierung ohne seitliches Kippen, Kamera-Reset, fuenf unterschiedliche Waffen,
+eigene Magazine, Streuung, Feuerraten, Zielansicht und Spurenverfolgung per Q.
 
 ENTHALTEN
 Sechs waehlbare Hunderassen, animierte Pfoten, Ohren und Rute.

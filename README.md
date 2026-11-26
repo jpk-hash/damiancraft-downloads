@@ -35,3 +35,9 @@ GCD 1: 44 Prüfungen für Hunderassen, Kamera, Ganganimation, Waffen, Verfolgung
 ## Lizenzen
 
 Godot Engine: MIT, siehe `docs/gcd1/GODOT_LICENSE.txt` und `GODOT_COPYRIGHT.txt`. Fotografische CC0-Materialien und Himmel: `docs/gcd1/TEXTURE_SOURCES.txt`. Hundegeometrie wurde prozedural erstellt; keine fremden Spielmodelle werden verwendet.
+
+## Kamera und Arsenal
+
+Die Kamera verwendet getrennte Blickwinkel und einen stabilen Horizont. POS1 oder das Stadtmenue richten sie aus; das Menue kann einen feststeckenden Hund auf den naechsten Gehweg zuruecksetzen.
+
+Fuenf Waffen (1–5) besitzen eigene Magazine, Schussintervalle, Reichweiten und Nachladezeiten. Rechtsklick zielt in dritter Person, das Mausrad wechselt Waffen. Q markiert eine Spur zum aktiven Einsatz, Lieferziel oder Zuhause auf dem GPS. Munition bleibt beim Waffenwechsel erhalten.
