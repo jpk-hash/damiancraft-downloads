@@ -14,6 +14,14 @@ Die Spiele benötigen einen Desktop-Browser mit WebGL 2, Tastatur und Maus. Der 
 
 Die Grafik und Figuren bleiben stilisierte Prototypen. GCD 1 erreicht keinen Fotorealismus und bildet nicht den gesamten Umfang von GTA V oder GTA VI nach.
 
+## Start- und Grafikupdate
+
+GCD 1 bietet komprimierte Downloads mit Cache und einem Rueckfall auf die Originaldateien, falls die Browser-Funktionen fehlen. Der Startdownload sinkt von etwa 56 auf 26 MB. Die Ladephase zeichnet die 3D-Stadt erst nach dem Zusammenbau. NPC-Bauteile werden pro Gelenk zusammengefasst, entfernte Baumkronen reduziert und Innenraeume erst in der Naehe geladen.
+
+Pistole und Karabiner besitzen detailliertere Modelle mit PBR-Materialien, beweglicher Mechanik, Rueckstoss, Muendungsblitz und sichtbarer Magazinbewegung beim Nachladen. Ihre starren Teile bleiben in wenigen Meshes zusammengefasst.
+
+Im Vergleich auf derselben Software-Grafik-Testmaschine: Stadtaufbau 47,3 statt 9,8 Sekunden nach der ersten Ladeoptimierung; Bildzeit 3231 statt 1598 ms nach der Grafikoptimierung. Das sind Vergleichswerte und keine FPS-Zusage fuer andere Geraete.
+
 ## Hosting und Downloads
 
 GitHub Pages veröffentlicht `main`, Verzeichnis `/docs`. Bestehende Einstellungen bleiben erhalten. Keine Domain- oder DNS-Änderungen erforderlich.
@@ -22,7 +30,7 @@ Unter [GCD-1-Downloads](https://jpk-hash.github.io/damiancraft-downloads/gcd1/do
 
 ## Prüfung
 
-GCD 1: 44 Prüfungen für Hunderassen, Kamera, Ganganimation, Waffen, Verfolgung, Autodiebstahl, Fahrzeuge, Bus, Lift, Vorschau und getrennte Spielstände. Zusätzlich 39 Prüfungen für Garage, Fahrräder, GPS und Fahrlicht. Der Webexport wird in Chromium mit WebGL 2 und echter Tastatureingabe geprüft.
+GCD 1: 44 Prüfungen für Hunderassen, Kamera, Ganganimation, Waffen, Verfolgung, Autodiebstahl, Fahrzeuge, Bus, Lift, Vorschau und getrennte Spielstände. Zusätzlich 39 Prüfungen für Garage, Fahrräder, GPS und Fahrlicht. Weitere 15 Prüfungen decken Mesh-Gruppen, Innenraum-Streaming und Waffenanimationen ab. Loader-Tests prüfen komprimierte Dateien, Cache-Wiederverwendung, fehlende oder beschädigte Downloads und gesperrten Browser-Speicher. Der Webexport wird in Chromium mit WebGL 2 und echter Tastatureingabe geprüft.
 
 ## Lizenzen
 

@@ -5,6 +5,14 @@ Browser: https://jpk-hash.github.io/damiancraft-downloads/gcd1/
 Godot: Projektdatei project.godot mit Godot 4.5.1 oder neuer importieren; F5 starten.
 Renderer: Compatibility. Keine kostenpflichtigen Erweiterungen erforderlich.
 
+START- UND GRAFIKUPDATE
+Komprimierter Startdownload (ca. 26 MB) und Browser-Cache mit Rueckfall fuer aeltere Browser.
+Die 3D-Szene wird hinter dem Ladebildschirm nur am Ende gezeichnet.
+NPCs nutzen zusammengefasste Bauteile; entfernte Baumkronen weniger Geometrie.
+Moebel werden erst in der Naehe eines Hauses geladen; schnelle Fahrzeuge erhalten Kollisions-Vorlauf.
+Pistole und Karabiner haben neue Modelle, Rueckstoss, bewegliche Teile und ein animiertes Magazin.
+Fuer sehr langsame Computer: TAB > Einstellungen > Schatten AUS.
+
 STEUERUNG
 WASD: laufen / Fahrzeug steuern
 Maus: Kamera drehen
