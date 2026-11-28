@@ -51,3 +51,10 @@ QUELLEN
 Gebaeude-, Strassen- und Himmelsmaterialien: TEXTURE_SOURCES.txt.
 Hundegeometrie: eigens prozedural erstellt; keine fremden Spielmodelle.
 Godot Engine: MIT-Lizenz. Lizenzhinweise liegen im Webexport bei.
+
+STADT- UND TREFFERUPDATE
+Autoinnenraeume und Lichtknoten werden vorbereitet und wiederverwendet.
+Sechs Ladentypen mit Produkten, kleinen/grossen Innenraeumen und GPS-Verzeichnis im TAB-Menue.
+64 verteilte Autos und 184 Grundbewohner; Fussgaenger bleiben ueberwiegend auf den Gehwegen.
+Kopf-, Koerper- und Beintreffer, kurzer NPC-Knockback und kleine, kurz sichtbare Bluteffekte.
+Fahrzeugtreffer koennen NPCs wegschleudern. Der eigene Hund erhaelt keinen Treffer-Knockback.

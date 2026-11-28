@@ -41,3 +41,9 @@ Godot Engine: MIT, siehe `docs/gcd1/GODOT_LICENSE.txt` und `GODOT_COPYRIGHT.txt`
 Die Kamera verwendet getrennte Blickwinkel und einen stabilen Horizont. POS1 oder das Stadtmenue richten sie aus; das Menue kann einen feststeckenden Hund auf den naechsten Gehweg zuruecksetzen.
 
 Fuenf Waffen (1–5) besitzen eigene Magazine, Schussintervalle, Reichweiten und Nachladezeiten. Rechtsklick zielt in dritter Person, das Mausrad wechselt Waffen. Q markiert eine Spur zum aktiven Einsatz, Lieferziel oder Zuhause auf dem GPS. Munition bleibt beim Waffenwechsel erhalten.
+
+## Stadt- und Trefferupdate
+
+Autoinnenraeume werden vorbereitet, zusammengefasst und wiederverwendet; Lichtknoten koennen vor dem Einsteigen bereitstehen. Sechs Ladentypen besitzen ausgeschilderte Filialen, unterschiedlich grosse Innenraeume, Produkte und ein GPS-Verzeichnis. Grundverkehr: 64 Autos und 184 Bewohner. Normale Fussgaenger bewegen sich entlang der Gehwege.
+
+Projektile unterscheiden Kopf, Koerper und Beine, erzeugen kurze begrenzte Bluteffekte und einen kurzen NPC-Stoss. Fahrzeugkollisionen koennen NPCs fortschleudern, auch im KI-Verkehr, ohne dabei dem Spieler eine Fahndung anzulasten. Der eigene Hund erhaelt keinen Treffer-Knockback. Polizeiwagen nutzen eine detailliertere Karosserie mit Innenraum.
