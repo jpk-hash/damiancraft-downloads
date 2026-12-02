@@ -27,6 +27,7 @@ G: Auto aufbrechen, Fahrzeug besteigen oder verlassen
 Linke Maustaste: schiessen; Rechtsklick halten: zielen; R: nachladen
 Mausrad: Waffe wechseln; POS1: Kamera ausrichten (am Mac auch im Ausruestungsmenue)
 N: Stadtplan und GPS; K: Garage; M: Auftraege und Rennen
+B: Hunde-Tagebuch mit Auftraegen, Erfahrungspunkten und Erfolgen
 TAB oder ESC: Menue
 
 KAMERA- UND ARSENALUPDATE
@@ -58,3 +59,16 @@ Sechs Ladentypen mit Produkten, kleinen/grossen Innenraeumen und GPS-Verzeichnis
 64 verteilte Autos und 184 Grundbewohner; Fussgaenger bleiben ueberwiegend auf den Gehwegen.
 Kopf-, Koerper- und Beintreffer, kurzer NPC-Knockback und kleine, kurz sichtbare Bluteffekte.
 Fahrzeugtreffer koennen NPCs wegschleudern. Der eigene Hund erhaelt keinen Treffer-Knockback.
+
+HUNDE-ABENTEUERUPDATE
+Vier mehrstufige Hunde-Auftraege: Tasche erschnueffeln, Pakete liefern, Quartierwache und lange Spur.
+Q markiert die naechste Etappe. E/F bestaetigt Spuren und Lieferungen; an markierten Zielen J bellen.
+18 goldene Sammelknochen, vier Raenge, fuenf Erfolge und gespeicherte Bestzeiten.
+Wiederholte Auftraege geben 40 Prozent der ersten Belohnung; Sammelknochen zahlen nur einmal.
+Aktive Etappen, Sammelobjekte und Erfahrung bleiben beim Neuladen erhalten.
+Gesundheit, Weste, Magazine und Mausempfindlichkeit werden ebenfalls gespeichert.
+Menues pausieren Verkehr, Verfolgungen und Missionstimer; die Stadt wird dabei nicht gerendert.
+Die Hundeauswahl behaelt ihre eigene 3D-Vorschau. Musik laeuft im Menue weiter.
+Drei gespeicherte Grafikprofile: Schnell, Ausgewogen und Details. Individuelle Anpassungen bleiben erhalten.
+Bei schwachem Computer: Startbildschirm > Einstellungen > Schnell.
+Mehr Grafikdetails koennen die Bildrate senken. Es gibt keine feste FPS-Garantie fuer alle Geraete.
