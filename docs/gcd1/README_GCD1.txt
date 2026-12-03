@@ -72,3 +72,18 @@ Die Hundeauswahl behaelt ihre eigene 3D-Vorschau. Musik laeuft im Menue weiter.
 Drei gespeicherte Grafikprofile: Schnell, Ausgewogen und Details. Individuelle Anpassungen bleiben erhalten.
 Bei schwachem Computer: Startbildschirm > Einstellungen > Schnell.
 Mehr Grafikdetails koennen die Bildrate senken. Es gibt keine feste FPS-Garantie fuer alle Geraete.
+
+ONLINE-REVIERE UND NEUER STARTBILDSCHIRM
+Animiertes Startmotiv: Hund im winzigen Auto, wechselnde Sprueche und anklickbares Wuff.
+Online: eigenen Raum oeffnen oder einen sechsstelligen Raumcode eingeben.
+Bis zu vier Spieler sehen ihre Hunde, Bewegungen, Rassen, Fahrzeugdarstellungen und Bell-Effekte.
+T oder Enter: Textchat oeffnen; ESC: Chat schliessen. Texte werden als Text behandelt, nicht als HTML.
+Der HTTPS-Revierdienst laeuft unter https://gcd1-online-revier.valiantglobe.chatgpt.site.
+Der Gastgeber muss im Revier bleiben; ohne ihn endet der Raum nach kurzer Zeit.
+Verkehr, Fahrzeuge als Spielobjekte, NPCs und Missionen laufen in dieser ersten Online-Version lokal.
+Es gibt keine gemeinsame Fahrzeugphysik und keinen Schaden zwischen Mitspielern.
+Online-Raumdaten und Nachrichten werden im Raumdienst verarbeitet. Es gibt kein oeffentliches Raumverzeichnis.
+Der Gastgeber kann den Raum schliessen; dabei werden seine Raumdaten und Nachrichten geloescht.
+Besitzerfunktionen erfordern die private Schluesseldatei. Diese liegt nicht in den oeffentlichen Downloads.
+Die Online-Freigabe wird vom Revierdienst ueber digitale Signaturen geprueft.
+Das ist kein vollstaendiger Schutz gegen veraenderte Spielclients.
