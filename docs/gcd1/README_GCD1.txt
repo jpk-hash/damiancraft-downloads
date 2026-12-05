@@ -87,3 +87,8 @@ Der Gastgeber kann den Raum schliessen; dabei werden seine Raumdaten und Nachric
 Besitzerfunktionen erfordern die private Schluesseldatei. Diese liegt nicht in den oeffentlichen Downloads.
 Die Online-Freigabe wird vom Revierdienst ueber digitale Signaturen geprueft.
 Das ist kein vollstaendiger Schutz gegen veraenderte Spielclients.
+
+BESITZER-ANMELDUNG OHNE DATEI
+Einstellungen > Besitzer-Schluessel laden: vollstaendigen kopierten Schluessel direkt einfuegen und Anmelden klicken.
+Eine gespeicherte JSON-Datei ist dafuer nicht mehr erforderlich; die Dateiauswahl bleibt als Alternative erhalten.
+Der private Schluessel wird lokal geprueft und nicht an den Raumdienst uebertragen.

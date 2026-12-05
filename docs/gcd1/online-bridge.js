@@ -168,22 +168,49 @@ class Online {
  }
  database(){return new Promise((resolve,reject)=>{const req=indexedDB.open('gcd1-owner',1);req.onupgradeneeded=()=>req.result.createObjectStore('keys');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}
  async restoreOwner(){const db=await this.database();const key=await new Promise((resolve,reject)=>{const req=db.transaction('keys').objectStore('keys').get('owner');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});db.close();if(key){this.ownerKey=key;this.event({kind:'owner',authorized:true});}}
- importOwner(){
-  const file=document.createElement('input');file.type='file';file.accept='.json,application/json';file.onchange=async()=>{try{
-   const f=file.files[0];if(!f||f.size>8192)throw Error('Datei ungültig.');const doc=JSON.parse(await f.text());const key=doc.key;
-   if(doc.format!=='gcd1-owner-v1'||!key||key.x!==OWNER_PUBLIC.x||key.y!==OWNER_PUBLIC.y||key.crv!=='P-256'||typeof key.d!=='string')throw Error('Schlüssel passt nicht zu diesem Spiel.');
-   const imported=await crypto.subtle.importKey('jwk',key,{name:'ECDSA',namedCurve:'P-256'},false,['sign']);
-   const test=ENC.encode(random());const signature=await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},imported,test);if(!await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},await this.publicKey,signature,test))throw Error('Schlüsselprüfung fehlgeschlagen.');
-   const db=await this.database();await new Promise((resolve,reject)=>{const tx=db.transaction('keys','readwrite');tx.objectStore('keys').put(imported,'owner');tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});db.close();this.ownerKey=imported;this.event({kind:'owner',authorized:true});if(this.connected)await this.proveSelf();if(this.ownerPane){this.ownerPane.remove();this.ownerPane=null;}this.message('Besitzer angemeldet. Schlüssel bleibt in diesem Browser.');this.openChat();
-  }catch(e){if(this.ownerPane){this.ownerPane.remove();this.ownerPane=null;}this.message('Besitzer-Anmeldung fehlgeschlagen: '+clean(e.message,100));this.openChat();}};this.showOwnerPicker(file);
+ importOwner(){this.showOwnerPicker();}
+ async importOwnerText(text){
+  if(typeof text!=='string'||text.length>8192)throw Error('Der Schlüssel ist zu groß oder ungültig.');
+  let doc;try{doc=JSON.parse(text.trim());}catch{throw Error('Bitte den vollständigen Dateiinhalt kopieren – mit „Copy file contents“.');}
+  const key=doc?.key;
+  if(doc?.format!=='gcd1-owner-v1'||!key||key.x!==OWNER_PUBLIC.x||key.y!==OWNER_PUBLIC.y||key.crv!=='P-256'||typeof key.d!=='string')throw Error('Dieser Schlüssel passt nicht zu deinem Spiel.');
+  const imported=await crypto.subtle.importKey('jwk',key,{name:'ECDSA',namedCurve:'P-256'},false,['sign']);
+  const test=ENC.encode(random());const signature=await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},imported,test);
+  if(!await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},await this.publicKey,signature,test))throw Error('Schlüsselprüfung fehlgeschlagen.');
+  const db=await this.database();await new Promise((resolve,reject)=>{const tx=db.transaction('keys','readwrite');tx.objectStore('keys').put(imported,'owner');tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});db.close();
+  this.ownerKey=imported;this.event({kind:'owner',authorized:true});if(this.connected)await this.proveSelf();
+  this.clearOwnerPane();this.message('Besitzer angemeldet. Schlüssel bleibt in diesem Browser.');this.openChat();
  }
- closeOwner(){if(this.ownerPane)this.ownerPane.remove();this.ownerPane=null;this.typing=false;this.event({kind:'typing',active:false});this.capture();}
- showOwnerPicker(file){
-  if(this.ownerPane)this.ownerPane.remove();
-  this.ownerPane=document.createElement('section');this.ownerPane.setAttribute('role','dialog');this.ownerPane.setAttribute('aria-label','Besitzer anmelden');this.ownerPane.style.cssText='position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(450px,calc(100vw - 24px));padding:26px;border-radius:20px;background:#173343;border:1px solid #577581;pointer-events:auto;box-shadow:0 20px 80px #0009;z-index:4';
-  const title=document.createElement('h2');title.textContent='Besitzer anmelden';const info=document.createElement('p');info.textContent='Wähle deine private Schlüsseldatei. Sie bleibt auf deinem Gerät.';
-  file.id='gcd-owner-file';file.setAttribute('aria-label','Private Schlüsseldatei auswählen');file.style.width='100%';
-  const close=document.createElement('button');close.textContent='Abbrechen';close.style.marginTop='16px';close.onclick=()=>this.closeOwner();this.ownerPane.append(title,info,file,close);this.ui.append(this.ownerPane);document.exitPointerLock?.();this.typing=true;this.event({kind:'typing',active:true});
+ clearOwnerPane(){
+  if(this.ownerPane){for(const input of this.ownerPane.querySelectorAll('textarea,input'))input.value='';this.ownerPane.remove();}
+  this.ownerPane=null;
+ }
+ closeOwner(){if(this.ownerImportBusy)return;this.clearOwnerPane();this.typing=false;this.event({kind:'typing',active:false});this.capture();}
+ showOwnerPicker(){
+  if(this.ownerImportBusy)return;this.clearOwnerPane();
+  const pane=document.createElement('section');this.ownerPane=pane;
+  pane.setAttribute('role','dialog');pane.setAttribute('aria-label','Besitzer anmelden');
+  pane.style.cssText='position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;padding:26px;border-radius:20px;background:#173343;border:1px solid #577581;pointer-events:auto;box-shadow:0 20px 80px #0009;z-index:4';
+  const title=document.createElement('h2');title.textContent='Besitzer anmelden';title.style.marginTop='0';
+  const info=document.createElement('p');info.textContent='Du musst keine Datei speichern. Kopiere mit „Copy file contents“ den vollständigen Schlüssel und füge ihn hier ein.';
+  const label=document.createElement('label');label.htmlFor='gcd-owner-text';label.textContent='Kopierten Schlüssel hier einfügen';label.style.display='block';label.style.marginBottom='7px';
+  const input=document.createElement('textarea');input.id='gcd-owner-text';input.rows=5;input.maxLength=8192;input.autocomplete='off';input.spellcheck=false;input.setAttribute('autocapitalize','off');input.setAttribute('aria-describedby','gcd-owner-note');input.placeholder='Hier mit ⌘ + V (Mac) oder Strg + V einfügen …';
+  input.style.cssText='box-sizing:border-box;width:100%;resize:vertical;min-height:100px;border:1px solid #6a8795;border-radius:10px;background:#0f2430;color:#eef5f7;padding:12px;font:14px/1.45 ui-monospace,monospace;';
+  const note=document.createElement('p');note.id='gcd-owner-note';note.textContent='Der Schlüssel bleibt in deinem Browser.';note.style.cssText='color:#bdd0db;font-size:14px;margin:8px 0 12px';
+  const submit=document.createElement('button');submit.id='gcd-owner-submit';submit.textContent='Anmelden';submit.type='button';submit.style.cssText='width:100%;background:#edc474;color:#142c3a;border:0;font-weight:750';
+  const error=document.createElement('p');error.id='gcd-owner-error';error.setAttribute('role','alert');error.style.cssText='color:#ffcca9;margin:10px 0;';error.hidden=true;
+  const alternative=document.createElement('label');alternative.textContent='Oder eine vorhandene Schlüsseldatei auswählen:';alternative.htmlFor='gcd-owner-file';alternative.style.cssText='display:block;margin:18px 0 7px;font-size:14px;color:#bdd0db';
+  const file=document.createElement('input');file.id='gcd-owner-file';file.type='file';file.accept='.json,application/json';file.setAttribute('aria-label','Private Schlüsseldatei auswählen');file.style.width='100%';
+  const close=document.createElement('button');close.textContent='Abbrechen';close.type='button';close.style.marginTop='16px';close.onclick=()=>this.closeOwner();
+  const load=async getText=>{
+   if(this.ownerImportBusy)return;this.ownerImportBusy=true;submit.disabled=true;file.disabled=true;close.disabled=true;error.hidden=true;submit.textContent='Wird geprüft …';
+   try{await this.importOwnerText(await getText());}
+   catch(e){error.textContent=e instanceof SyntaxError?'Bitte den vollständigen Dateiinhalt einfügen.':'Anmeldung fehlgeschlagen: '+clean(e.message,140);error.hidden=false;}
+   finally{this.ownerImportBusy=false;submit.disabled=false;file.disabled=false;close.disabled=false;submit.textContent='Anmelden';}
+  };
+  submit.onclick=()=>load(()=>input.value);
+  file.onchange=()=>{const selected=file.files[0];if(!selected)return;load(()=>{if(selected.size>8192)throw Error('Datei ist zu groß.');return selected.text();});};
+  pane.append(title,info,label,input,note,submit,error,alternative,file,close);this.ui.append(pane);document.exitPointerLock?.();this.typing=true;this.event({kind:'typing',active:true});input.focus();
  }
  forgetOwner(){if(this.connected)this.api('logout',{session:this.id}).catch(()=>{});this.ownerKey=null;this.special=false;this.event({kind:'special',enabled:false});this.event({kind:'owner',authorized:false});this.database().then(db=>{const tx=db.transaction('keys','readwrite');tx.objectStore('keys').delete('owner');tx.oncomplete=()=>db.close();}).catch(()=>{});this.message('Besitzer in diesem Browser abgemeldet.');}
 }
