@@ -1,11 +1,12 @@
-# Damiancraft, Damiancity und Grand City Dog 1
+# Damiancraft, Damiancity, Grand City Dog 1 und Subcraftica
 
 Die bisherigen Damiancraft-Downloads bleiben unter [Releases](https://github.com/jpk-hash/damiancraft-downloads/releases) erreichbar.
 
-## Zwei getrennte Browser-Spiele
+## Browser-Spiele
 
 - [Damiancity V20](https://jpk-hash.github.io/damiancraft-downloads/damiancity/): bisheriges Stadtspiel.
 - [Grand City Dog 1 / GCD 1](https://jpk-hash.github.io/damiancraft-downloads/gcd1/): eigenständige Hundeversion in dritter Person.
+- [Subcraftica](https://jpk-hash.github.io/damiancraft-downloads/subcraftica/): Unterwasser-Survival mit Crafting, Erkundung und Habitatbau.
 - [Alle Spiele](https://jpk-hash.github.io/damiancraft-downloads/).
 
 GCD 1 übernimmt die vorhandene Stadt, Fahrzeuge, Waffen, Autodiebstahl, Polizeiverfolgung, Jobs, Busse, Lifte und die Garage. Dazu kommen sechs wählbare Hunderassen mit Vorschau, vierbeinige Laufanimationen, Bellen, Schnüffeln, Sprintausdauer sowie Kameras und Fahrzeugdarstellung für den Hund. Waffen sind am Geschirr befestigt. Die Hundeversion hat eigene Spielstände und verändert Damiancity nicht.
@@ -47,3 +48,9 @@ Fuenf Waffen (1–5) besitzen eigene Magazine, Schussintervalle, Reichweiten und
 Autoinnenraeume werden vorbereitet, zusammengefasst und wiederverwendet; Lichtknoten koennen vor dem Einsteigen bereitstehen. Sechs Ladentypen besitzen ausgeschilderte Filialen, unterschiedlich grosse Innenraeume, Produkte und ein GPS-Verzeichnis. Grundverkehr: 64 Autos und 184 Bewohner. Normale Fussgaenger bewegen sich entlang der Gehwege.
 
 Projektile unterscheiden Kopf, Koerper und Beine, erzeugen kurze begrenzte Bluteffekte und einen kurzen NPC-Stoss. Fahrzeugkollisionen koennen NPCs fortschleudern, auch im KI-Verkehr, ohne dabei dem Spieler eine Fahndung anzulasten. Der eigene Hund erhaelt keinen Treffer-Knockback. Polizeiwagen nutzen eine detailliertere Karosserie mit Innenraum.
+
+## Subcraftica
+
+Unter `docs/subcraftica/` liegt das bereitgestellte HTML-Spiel mit lokal gebuendelten Schriftarten. Der Spiel-JavaScript-Code bleibt unveraendert; Claude und externe APIs werden nicht benoetigt. Ein vollstaendiger Hosting-Download liegt als `SUBCRAFTICA_WEB.zip` bei.
+
+Die Infomaniak-Vorlage `docs/setup/damiancraft-index-mit-subcraftica.html` basiert auf der am 6. Dezember 2026 gelesenen Live-Startseite von damiancraft.com. Sie ergaenzt Subcraftica und behaelt bestehende Links und Bilder bei. Die Hosting-Eigentuemer muessen die vorbereitete index.html selbst bei Infomaniak hochladen; GitHub Pages veroeffentlicht das Spiel und den aktualisierten Spiele-Hub automatisch.

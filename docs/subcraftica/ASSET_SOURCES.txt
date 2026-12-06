@@ -1,0 +1,6 @@
+Game: user-provided Subcraftica.html; gameplay JavaScript retained unchanged.
+Exo 2: https://fonts.google.com/specimen/Exo+2
+Chakra Petch: https://fonts.google.com/specimen/Chakra+Petch
+Font files: downloaded from Google Fonts and bundled unchanged.
+SIL Open Font License texts: assets/fonts/LICENSE_exo2.txt and LICENSE_chakrapetch.txt.
+No external network request is required to play the published build.

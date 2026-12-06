@@ -1,0 +1,1526 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Damiancraft, Damiancity und SUS STATION: Entdecke Damians Spiele, sieh echte Spielbilder an und starte dein Abenteuer.">
+
+  <title>Damiancraft · GTA 7 (Hunde Version) · 3D Among Us · Subcraftica</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1220;
+      --panel: #152238;
+      --lime: #a4ed63;
+      --text: #f1f7ff;
+      --muted: #c4d0df;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 120px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a { color: inherit; }
+    button { font: inherit; cursor: pointer; }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--lime);
+      outline-offset: 5px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #0b1220f5;
+      border-bottom: 1px solid #ffffff22;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: auto;
+      padding: 22px 5%;
+    }
+
+    .game-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+      font-size: clamp(16px, 2.3vw, 23px);
+      font-weight: 800;
+    }
+
+    .game-nav a { text-decoration: none; }
+
+    .game-nav a:hover,
+    .game-nav a:first-child {
+      color: var(--lime);
+    }
+
+    .separator { color: #61738b; }
+
+    .wrap {
+      width: min(1200px, 100%);
+      margin: auto;
+      padding: 70px 5%;
+    }
+
+    .hero {
+      min-height: 540px;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(
+          ellipse at 85% 25%,
+          #213e5355,
+          transparent 60%
+        ),
+        radial-gradient(
+          ellipse at 20% 95%,
+          #57843130,
+          transparent 65%
+        ),
+        #091321;
+    }
+
+    .eyebrow {
+      color: var(--lime);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 80px);
+      line-height: 1.05;
+      margin: 18px 0;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      margin: 12px 0 20px;
+      line-height: 1.2;
+    }
+
+    h3 {
+      font-size: 24px;
+      margin: 0 0 14px;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .hero p { max-width: 680px; }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 22px;
+      margin: 10px 10px 0 0;
+      background: var(--lime);
+      color: #10200c;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      text-align: center;
+      transition: transform .15s, background .15s;
+    }
+
+    .btn:hover {
+      background: #bcff83;
+      transform: translateY(-2px);
+    }
+
+    .btn.alt {
+      background: #ffffff12;
+      border-color: #ffffff40;
+      color: var(--text);
+    }
+
+    .btn.alt:hover { background: #ffffff25; }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .game-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid #ffffff22;
+      border-radius: 20px;
+      background: var(--panel);
+    }
+
+    .game-cover {
+      display: block;
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .cover-shot {
+      height: 190px;
+      overflow: hidden;
+      display: grid;
+      align-items: center;
+      background: #080f1a;
+    }
+
+    .game-content {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      align-items: flex-start;
+    }
+
+    .game-content p {
+      font-size: 16px;
+      margin-top: 0;
+    }
+
+    .game-content .btn { margin-top: auto; }
+
+    .badge {
+      color: var(--lime);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .detail { border-top: 1px solid #ffffff18; }
+
+    .city-section {
+      background: linear-gradient(
+        150deg,
+        #11212d,
+        #0b1220 65%
+      );
+    }
+
+    .space-section {
+      background:
+        radial-gradient(
+          ellipse at 100% 10%,
+          #31213d55,
+          transparent 60%
+        ),
+        #0a111f;
+    }
+
+    .logo {
+      display: block;
+      width: min(420px, 100%);
+      max-height: 170px;
+      object-fit: contain;
+      object-position: left;
+      margin-bottom: 24px;
+    }
+
+    .gallery,
+    .feature-grid,
+    .downloads,
+    .controls-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .gallery {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: 28px 0 40px;
+    }
+
+    .gallery.space-gallery {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .feature-grid,
+    .downloads,
+    .controls-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin: 30px 0;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid #ffffff22;
+      padding: 28px;
+      border-radius: 18px;
+    }
+
+    .panel p { font-size: 16px; }
+    .feature-grid h3 { font-size: 22px; }
+    .feature-grid p { margin-bottom: 0; }
+    .gallery-title { margin-top: 45px; }
+
+    .shot-card {
+      margin: 0;
+      background: #111c2d;
+      border: 1px solid #ffffff22;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .shot-card > a {
+      display: block;
+      text-decoration: none;
+    }
+
+    .shot-card figcaption {
+      padding: 16px 18px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .shot-card strong {
+      display: block;
+      color: var(--text);
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .plain-shot {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    /* Zeigt nur den Spielbereich der Original-Screenshots. */
+
+    .shot {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      width: 100%;
+      background: #080f1a;
+    }
+
+    .shot img {
+      position: absolute;
+      display: block;
+      max-width: none;
+      height: auto;
+      border: 0;
+      border-radius: 0;
+    }
+
+    .shot.city { aspect-ratio: 3812 / 2140; }
+
+    .shot.city img {
+      width: 100.73452256%;
+      left: -0.36726128%;
+      top: -7.66355140%;
+    }
+
+    .shot.space { aspect-ratio: 3756 / 2228; }
+
+    .shot.space img {
+      width: 102.23642173%;
+      left: -2.23642173%;
+      top: -7.71992819%;
+    }
+
+    .shot.role { aspect-ratio: 3756 / 2136; }
+
+    .shot.role img {
+      width: 102.23642173%;
+      left: -2.23642173%;
+      top: -12.35955056%;
+    }
+
+    .shot.mac { aspect-ratio: 3752 / 2178; }
+
+    .shot.mac img {
+      width: 102.34541578%;
+      left: -0.07995736%;
+      top: -10.00918274%;
+    }
+
+    .file-info {
+      font-size: 14px;
+      color: #a4b5cb;
+      margin-top: 18px;
+      line-height: 1.7;
+    }
+
+    kbd {
+      font: inherit;
+      font-size: 13px;
+      border: 1px solid #ffffff30;
+      border-radius: 5px;
+      background: #0b1423;
+      padding: 3px 8px;
+      margin-right: 7px;
+      line-height: 2.7;
+    }
+
+    details {
+      border-bottom: 1px solid #ffffff22;
+      padding: 20px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    details p { font-size: 16px; }
+
+    footer {
+      padding: 35px 5%;
+      text-align: center;
+      border-top: 1px solid #ffffff22;
+      color: #9aabbc;
+      line-height: 1.8;
+    }
+
+    dialog {
+      width: min(1150px, 96vw);
+      max-height: 94dvh;
+      padding: 18px;
+      border: 1px solid #ffffff35;
+      border-radius: 18px;
+      background: #0b1423;
+      color: var(--text);
+      overflow: auto;
+    }
+
+    dialog::backdrop { background: #030710ec; }
+
+    .viewer-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 16px;
+    }
+
+    .viewer-bar button {
+      padding: 9px 16px;
+      background: #ffffff12;
+      color: white;
+      border: 1px solid #ffffff40;
+      border-radius: 8px;
+    }
+
+    .viewer-bar p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    #viewer-media .plain-shot {
+      aspect-ratio: auto;
+      height: auto;
+    }
+
+    #viewer-caption {
+      font-size: 16px;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 850px) {
+      .games { grid-template-columns: 1fr; }
+
+      .game-cover,
+      .cover-shot {
+        height: auto;
+        aspect-ratio: 16 / 9;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .wrap { padding: 50px 6%; }
+      .header-inner { padding: 18px 6%; }
+
+      .game-nav {
+        gap: 8px;
+        font-size: 15px;
+      }
+
+      .hero { min-height: 460px; }
+
+      .gallery,
+      .gallery.space-gallery,
+      .feature-grid,
+      .downloads,
+      .controls-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .panel { padding: 22px; }
+      .btn { padding: 14px 18px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
+    }
+
+.cover-subcraftica{background:radial-gradient(circle at 25% 25%,#288d98,#032437 70%)}.cover-subcraftica span{font-size:5rem}
+</style>
+</head>
+
+<body id="start">
+  <header>
+    <div class="header-inner">
+      <nav class="game-nav" aria-label="Spiele">
+        <a href="#damiancraft">Damiancraft</a>
+        <span class="separator" aria-hidden="true">/</span>
+        <a href="#bankingcity">Damiancity</a>
+        <span class="separator" aria-hidden="true">/</span>
+        <a href="#amongus">3D Among Us</a><span class="separator" aria-hidden="true">/</span><a href="#subcraftica">Subcraftica</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">
+          Willkommen auf damiancraft.com
+        </div>
+
+        <h1>VIER SPIELE.<br>DEIN ABENTEUER.</h1>
+
+        <p>
+          Baue deine eigene Welt, entdecke eine ganze Stadt
+          oder finde den Impostor im Raumschiff.
+          Hier warten Damians Spiele auf dich.
+        </p>
+
+        <a class="btn" href="#spiele">SPIEL AUSWÄHLEN</a>
+        <a class="btn alt" href="#download">
+          DAMIANCRAFT HERUNTERLADEN
+        </a>
+      </div>
+    </section>
+
+    <section id="spiele" class="wrap">
+      <div class="eyebrow">Was möchtest du spielen?</div>
+      <h2>Wähle dein Spiel</h2>
+      <p>
+        Vier verschiedene Welten.
+        Such dir dein nächstes Abenteuer aus.
+      </p>
+
+      <div class="games">
+
+        <article class="game-card" id="subcraftica">
+          <div class="game-cover cover-subcraftica"><span aria-hidden="true">🌊</span></div>
+          <div class="game-content">
+            <span class="badge">Im Browser spielen · Subcraftica</span>
+            <h3>Subcraftica</h3>
+            <p>Tauche in eine fremde Ozeanwelt ein. Sammle Rohstoffe, fertige Werkzeuge und baue deine eigene Unterwasserbasis. Mit Survival, Creative, Peaceful und Hardcore.</p>
+            <a class="btn" href="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/">SUBCRAFTICA SPIELEN</a>
+          </div>
+        </article>
+<article class="game-card">
+          <img
+            class="game-cover"
+            src="assets/forest.jpg"
+            alt="Waldlandschaft in Damiancraft"
+            loading="lazy"
+            decoding="async"
+          >
+
+          <div class="game-content">
+            <span class="badge">Windows &amp; Mac · Beta</span>
+            <h3>Damiancraft</h3>
+
+            <p>
+              Erkunde Wälder und Berge, entdecke Dimensionen
+              und baue deine eigene Welt.
+            </p>
+
+            <a class="btn" href="#download">HERUNTERLADEN</a>
+            <a class="file-info" href="#damiancraft">
+              Spiel entdecken →
+            </a>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="cover-shot">
+            <div class="shot city">
+              <img
+                src="assets/njk.png"
+                alt="Straße mit Hochhäusern, Bewohnern und Verkehr in Damiancity"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </div>
+
+          <div class="game-content">
+            <span class="badge">Im Browser spielen · V20</span>
+            <h3>Damiancity</h3>
+
+            <p>
+              Erkunde die Stadt, fahre Auto oder Velo
+              und probiere verschiedene Jobs aus.
+            </p>
+
+            <a class="btn" href="/banking-city/">JETZT SPIELEN</a>
+            <a class="file-info" href="#bankingcity">
+              Spiel und Bilder entdecken →
+            </a>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="cover-shot">
+            <div class="shot space">
+              <img
+                src="assets/Untitled.png"
+                alt="Bunte Crew im Warteschiff von SUS STATION"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </div>
+
+          <div class="game-content">
+            <span class="badge">
+              Solo &amp; Online · Im Browser
+            </span>
+
+            <h3>3D Among Us</h3>
+
+            <p>
+              Erledige Aufgaben, stelle Verdächtige zur Rede
+              und entlarve den Impostor.
+            </p>
+
+            <a
+              class="btn"
+              href="https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/"
+            >
+              JETZT SPIELEN
+            </a>
+
+            <a class="file-info" href="#amongus">
+              Spiel und Bilder entdecken →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="damiancraft" class="detail">
+      <div class="wrap">
+        <div class="eyebrow">Entdecke Damiancraft</div>
+        <h2>Deine Welt. Dein Abenteuer.</h2>
+
+        <img
+          class="logo"
+          src="assets/logo.png"
+          alt="Damiancraft Logo"
+          loading="lazy"
+        >
+
+        <p>
+          Entdecke Welten, baue deine Ideen und erlebe
+          ein Voxel-Abenteuer, das Damian mit Godot
+          und KI-Unterstützung entwickelt.
+        </p>
+
+        <a class="btn" href="#download">ZUM DOWNLOAD</a>
+
+        <div class="gallery" aria-label="Spielbilder aus Damiancraft">
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/forest.jpg"
+              aria-label="Wald vergrößern"
+            >
+              <img
+                class="plain-shot"
+                src="assets/forest.jpg"
+                alt="Wald in Damiancraft"
+                loading="lazy"
+              >
+            </a>
+
+            <figcaption>
+              <strong>Ab ins Grüne</strong>
+              Entdecke die Wälder deiner Welt.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/mountains.jpg"
+              aria-label="Berge vergrößern"
+            >
+              <img
+                class="plain-shot"
+                src="assets/mountains.jpg"
+                alt="Berge in Damiancraft"
+                loading="lazy"
+              >
+            </a>
+
+            <figcaption>
+              <strong>Hoch hinaus</strong>
+              Erkunde Berge und weite Landschaften.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/portal.jpg"
+              aria-label="Portal vergrößern"
+            >
+              <img
+                class="plain-shot"
+                src="assets/portal.jpg"
+                alt="Portal in Damiancraft"
+                loading="lazy"
+              >
+            </a>
+
+            <figcaption>
+              <strong>Neue Dimensionen</strong>
+              Finde heraus, wohin dich das Portal führt.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="wrap">
+      <div class="eyebrow">Damiancraft 0.1 Beta</div>
+      <h2>Für deinen Computer herunterladen</h2>
+      <p>Wähle die passende Version für deinen Computer.</p>
+
+      <div class="downloads">
+        <article class="panel">
+          <h3>Windows</h3>
+
+          <p>
+            Lade die ZIP-Datei herunter und entpacke sie vollständig.
+            Öffne den entpackten Ordner und starte die EXE-Datei.
+            Lass alle enthaltenen Spieldateien zusammen.
+          </p>
+
+          <a
+            class="btn"
+            href="https://github.com/jpk-hash/damiancraft-downloads/releases/download/v0.1/Damiancraft_0.1_Beta.exe.2.1.zip"
+          >
+            FÜR WINDOWS HERUNTERLADEN
+          </a>
+
+          <div class="file-info">
+            Version 0.1 Beta · ZIP · ca. 35 MB
+          </div>
+        </article>
+
+        <article class="panel">
+          <h3>Mac</h3>
+
+          <p>
+            Lade die DMG-Datei herunter und öffne sie.
+            Kopiere die enthaltene Damiancraft-App
+            in deinen Programme-Ordner.
+          </p>
+
+          <a
+            class="btn"
+            href="https://github.com/jpk-hash/damiancraft-downloads/releases/download/v0.1/Damiancraft_0.1_Beta.4.dmg"
+          >
+            FÜR MAC HERUNTERLADEN
+          </a>
+
+          <div class="file-info">
+            Version 0.1 Beta · DMG · ca. 68,7 MB
+          </div>
+        </article>
+      </div>
+
+      <p class="file-info">
+        Damiancraft befindet sich in der Beta und wird weiterentwickelt.
+        Die Downloads werden auf GitHub bereitgestellt.
+      </p>
+    </section>
+
+    <section id="bankingcity" class="detail city-section">
+      <div class="wrap">
+        <div class="eyebrow">
+          Damiancity · Im Browser spielen
+        </div>
+
+        <h2>Eine Stadt. Deine Geschichte.</h2>
+
+        <p>
+          Spaziere durch die Straßen, fahre mit Auto oder Velo
+          und probiere verschiedene Jobs aus.
+          Zwischen Hochhäusern, Bewohnern und neuen Orten
+          entscheidest du selbst, was du als Nächstes machen möchtest.
+        </p>
+
+        <a class="btn" href="/banking-city/">
+          JETZT DAMIANCITY SPIELEN
+        </a>
+
+        <div class="feature-grid">
+          <article class="panel">
+            <h3>Die Stadt entdecken</h3>
+            <p>
+              Erkunde Straßen und Gebäude.
+              Nimm den Lift nach oben und genieße
+              den Blick über die Hochhäuser.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Auto und Velo fahren</h3>
+            <p>
+              Wechsle vom Spaziergang auf ein Fahrzeug
+              und entdecke die Stadt aus einer neuen Perspektive.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Jobs ausprobieren</h3>
+            <p>
+              Besuche das Job-Center: Kurierdienst, Bankpraktikum,
+              Café-Service, Stadtpflege, Bibliotheksdienst
+              oder Tierbetreuung warten auf dich.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Menschen und Hunde</h3>
+            <p>
+              Triff die Bewohner der Stadt und entdecke
+              sechs verschiedene Hundetypen.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Mit dem Bus durch die Stadt</h3>
+            <p>
+              Steig in den M10-Bus ein, such dir einen Sitzplatz
+              und lass die Straßen an dir vorbeiziehen.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Alles im Stadtmenü</h3>
+            <p>
+              Öffne den Stadtplan, entdecke Jobs oder rufe
+              dein Handy mit Fahr-Aufträgen und Rennen auf.
+            </p>
+          </article>
+        </div>
+
+        <h3 class="gallery-title">GTA 7 (Hunde Version) in Bildern</h3>
+
+        <p>
+          Direkt aus dem Spiel.
+          Klicke auf ein Bild für die Großansicht.
+        </p>
+
+        <div class="gallery" aria-label="Spielbilder aus Damiancity">
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/njk.png"
+              aria-label="Straßenszene vergrößern"
+            >
+              <span class="shot city">
+                <img
+                  src="assets/njk.png"
+                  alt="Straße mit hohen Gebäuden, Bewohnern, Hunden und einem Auto"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Mitten in GTA 7 (Hunde version)</strong>
+              Erkunde die Straßen zwischen Bewohnern und Hochhäusern.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/jnkjn.png"
+              aria-label="Busfahrt vergrößern"
+            >
+              <span class="shot city">
+                <img
+                  src="assets/jnkjn.png"
+                  alt="Fahrt im M10-Bus mit Fahrgästen durch die Stadt"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Nächster Halt: Abenteuer</strong>
+              Fahre im M10-Bus durch die Stadt.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/niiu.png"
+              aria-label="Hochhaus vergrößern"
+            >
+              <span class="shot city">
+                <img
+                  src="assets/niiu.png"
+                  alt="Blick nach oben an der Fassade eines Hochhauses"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Ganz schön hoch</strong>
+              Entdecke die Skyline aus neuen Blickwinkeln.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/noin.png"
+              aria-label="Stadtmenü vergrößern"
+            >
+              <span class="shot city">
+                <img
+                  src="assets/noin.png"
+                  alt="Stadtmenü mit Stadtplan, Bus, Jobs, Handy und weiteren Möglichkeiten"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Was machst du als Nächstes?</strong>
+              Deine Möglichkeiten findest du im Stadtmenü.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/pl.png"
+              aria-label="Job-Center vergrößern"
+            >
+              <span class="shot city">
+                <img
+                  src="assets/pl.png"
+                  alt="Job-Center mit Kurierdienst, Bankpraktikum und weiteren Berufen"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Dein nächster Job</strong>
+              Such dir Arbeit aus und verdiene Geld in der Stadt.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/pooaoaps.avif"
+              aria-label="Eingangsbereich vergrößern"
+            >
+              <span class="shot city">
+                <img
+                  src="assets/pooaoaps.avif"
+                  alt="Eingangsbereich mit Lift in Damiancity"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Gebäude erkunden</strong>
+              Entdecke die Innenräume der Stadt.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/atrf.png"
+              aria-label="Liftmenü vergrößern"
+            >
+              <span class="shot city">
+                <img
+                  src="assets/atrf.png"
+                  alt="Liftmenü mit Stockwerksauswahl in Damiancity"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Welches Stockwerk?</strong>
+              Wähle dein Ziel im Liftmenü.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/jes%20sir.avif"
+              aria-label="Stadtaussicht vergrößern"
+            >
+              <span class="shot city">
+                <img
+                  src="assets/jes%20sir.avif"
+                  alt="Blick vom Balkon über die Hochhäuser in Damiancity"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Über den Dächern</strong>
+              Sieh dir GTA 7 von oben an.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="panel">
+          <h3>So startest du</h3>
+
+          <p>
+            Öffne das Spiel auf einem Computer mit Tastatur und Maus.
+            Beim ersten Start lädt der Browser die Spieldateien.
+          </p>
+
+          <div class="controls-grid">
+            <p>
+              <kbd>W A S D</kbd> Laufen<br>
+              <kbd>Shift</kbd> Rennen<br>
+              <kbd>Leertaste</kbd> Springen<br>
+              <kbd>H</kbd> Ansicht wechseln
+            </p>
+
+            <p>
+              <kbd>E / F</kbd> Benutzen<br>
+              <kbd>G</kbd> Auto betreten oder verlassen<br>
+              <kbd>Tab</kbd> Stadtmenü<br>
+              <kbd>M</kbd> Handy
+            </p>
+          </div>
+
+          <p class="file-info">
+            Damiancity V20 · WebGL 2 · Direkt im Browser.
+            Hinweise zur aktuellen Steuerung findest du auch im Spiel.
+          </p>
+
+          <a class="btn" href="/banking-city/">
+            STADT BETRETEN
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="amongus" class="detail space-section">
+      <div class="wrap">
+        <div class="eyebrow">
+          3D Among Us · SUS STATION
+        </div>
+
+        <h2>Trau niemandem.<br>Erlebe alles in 3D.</h2>
+
+        <p>
+          Erledige Aufgaben, beobachte die Crew und finde den Impostor.
+          Oder werde selbst zum Impostor und versuche,
+          unentdeckt zu bleiben.
+          Spiele allein mit 14 Bots oder online mit deinen Freunden.
+        </p>
+
+        <a
+          class="btn"
+          href="https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/"
+        >
+          JETZT 3D AMONG US SPIELEN
+        </a>
+
+        <div class="feature-grid">
+          <article class="panel">
+            <h3>Drei große Maps</h3>
+            <p>
+              Erkunde The Skeld, MIRA HQ und Polus mit zusätzlichen
+              Räumen und breiten Verbindungen.
+              Die Schiffskarte hilft dir bei der Orientierung.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Solo und Multiplayer</h3>
+            <p>
+              Spiele mit 14 Bots oder erstelle eine Online-Lobby
+              für 3–8 Spieler. Im Warteschiff sammelt sich die Crew,
+              bevor die Runde startet.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Notfallsitzungen und Chat</h3>
+            <p>
+              Melde einen Fund, vergleiche Aussagen und stimme ab.
+              Nach der Alarm-Animation bleiben 30 Sekunden
+              für Chat und Abstimmung.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Beans und Zubehör</h3>
+            <p>
+              Ein Sieg bringt 100 Beans.
+              Aufgaben bringen zusätzliche Beans.
+              Kaufe im Shop Hüte und statte deinen Astronauten aus.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Wachsame Bots</h3>
+            <p>
+              Die Bots erledigen Aufgaben, reagieren auf Beobachtungen
+              und weichen einander aus.
+              Bei Meetings sorgen ihre Ausreden auch mal für Chaos.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Kameras und Lüftung</h3>
+            <p>
+              Beobachte die Crew am SECURITY-Terminal.
+              Als Impostor kannst du Lüftungsschächte nutzen –
+              solange dich niemand dabei sieht.
+            </p>
+          </article>
+        </div>
+
+        <h3 class="gallery-title">Ein Blick an Bord</h3>
+
+        <p>
+          Vom Startmenü bis zum gemeldeten Fund:
+          echte Bilder aus SUS STATION.
+          Zum Vergrößern anklicken.
+        </p>
+
+        <div
+          class="gallery space-gallery"
+          aria-label="Spielbilder aus SUS STATION"
+        >
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/oi.png"
+              aria-label="Startmenü vergrößern"
+            >
+              <span class="shot space">
+                <img
+                  src="assets/oi.png"
+                  alt="SUS STATION Startmenü mit Solo, Online und drei Maps"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Dein nächster Einsatz</strong>
+              Wähle Solo oder Online und suche dir eine Map aus.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/Untitled.png"
+              aria-label="Warteschiff vergrößern"
+            >
+              <span class="shot space">
+                <img
+                  src="assets/Untitled.png"
+                  alt="Bunte Astronauten mit Hüten im Warteschiff vor dem Rundenstart"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Alle an Bord?</strong>
+              Im Warteschiff wartet die Crew gemeinsam auf den Rundenstart.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/iojoij.png"
+              aria-label="Notfallsitzung vergrößern"
+            >
+              <span class="shot mac">
+                <img
+                  src="assets/iojoij.png"
+                  alt="Abstimmung im Meeting mit Crewmitgliedern und Bestätigung einer Stimme"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Wer ist der Impostor?</strong>
+              Vergleiche Aussagen und gib deine Stimme im Meeting ab.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/uhiu.png"
+              aria-label="Cafeteria vergrößern"
+            >
+              <span class="shot space">
+                <img
+                  src="assets/uhiu.png"
+                  alt="Cafeteria mit Tischen und Notfallknopf in der 3D Map"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Treffpunkt Cafeteria</strong>
+              Hier steht der Notfallknopf. Wem kannst du vertrauen?
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/hoih.png"
+              aria-label="Lager vergrößern"
+            >
+              <span class="shot space">
+                <img
+                  src="assets/hoih.png"
+                  alt="Paul, Ben und Leon bei einer Aufgabe im Lager"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Die Crew bei der Arbeit</strong>
+              Beobachte die anderen und erledige deine Aufgaben.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/ii9.png"
+              aria-label="Impostor-Rolle vergrößern"
+            >
+              <span class="shot role">
+                <img
+                  src="assets/ii9.png"
+                  alt="Rollenanzeige Impostor mit orangefarbenem Astronauten"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Deine geheime Rolle</strong>
+              Als Impostor täuschst du die Crew und bleibst unentdeckt.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/dfghjk.png"
+              aria-label="Reaktoraufgabe vergrößern"
+            >
+              <span class="shot mac">
+                <img
+                  src="assets/dfghjk.png"
+                  alt="Reaktor-Sequenz mit vier Feldern zum Merken und Wiederholen"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Reaktor stabilisieren</strong>
+              Merke dir die Reihenfolge und wiederhole die Sequenz.
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a
+              class="zoom"
+              href="assets/u%cc%88.png"
+              aria-label="Gemeldeten Fund vergrößern"
+            >
+              <span class="shot mac">
+                <img
+                  src="assets/u%cc%88.png"
+                  alt="Rote Dead Body Reported Animation nach einem gemeldeten Fund"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+            </a>
+
+            <figcaption>
+              <strong>Ein Fund wurde gemeldet</strong>
+              Zeit für Aussagen, Verdächtigungen und die nächste Abstimmung.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="panel">
+          <h3>Deine Mission</h3>
+
+          <p>
+            <strong>Crewmate:</strong>
+            Erledige die Aufgaben oder wähle den Impostor raus.
+            <strong>Impostor:</strong>
+            Täusche die Crew, schalte Gegner aus und nutze Sabotagen.
+          </p>
+
+          <div class="controls-grid">
+            <p>
+              <kbd>W A S D</kbd> Bewegen<br>
+              <kbd>Maus</kbd> Umsehen<br>
+              <kbd>Shift</kbd> Sprinten<br>
+              <kbd>E</kbd> Interagieren oder melden
+            </p>
+
+            <p>
+              <kbd>M</kbd> Schiffskarte<br>
+              <kbd>N</kbd> Notizbuch<br>
+              <kbd>R</kbd> Ausschalten als Impostor<br>
+              <kbd>Q</kbd> Sabotage als Impostor
+            </p>
+          </div>
+
+          <p class="file-info">
+            Beans und Käufe bleiben im selben Browser gespeichert.
+            Für Online-Runden teilst du den Lobby-Code
+            oder Einladungslink.
+            Sobald die geplante Crew da und bereit ist,
+            kann der Host starten.
+          </p>
+
+          <a
+            class="btn"
+            href="https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/"
+          >
+            CREW BEITRETEN
+          </a>
+        </div>
+
+        <p class="file-info">
+          SUS STATION ist ein eigener 3D-Nachbau
+          und kein offizielles Among-Us-Spiel.
+        </p>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="faq-title">
+      <div class="eyebrow">Vor dem Start</div>
+      <h2 id="faq-title">Noch eine Frage?</h2>
+
+      <details>
+        <summary>Welche Spiele laufen im Browser?</summary>
+        <p>
+          Damiancity und SUS STATION startest du direkt
+          über die Spielbuttons.
+          Damiancraft lädst du für Windows oder Mac herunter.
+        </p>
+      </details>
+
+      <details>
+        <summary>Wie spiele ich SUS STATION mit Freunden?</summary>
+        <p>
+          Öffne Online und erstelle eine Lobby.
+          Teile den Code oder Einladungslink,
+          lege die Spielerzahl fest und wartet,
+          bis alle da und bereit sind.
+          Danach startet der Host die Runde.
+        </p>
+      </details>
+
+      <details>
+        <summary>Kann ich auch allein spielen?</summary>
+        <p>
+          Ja. In SUS STATION wählst du Solo
+          und spielst mit 14 Bots.
+          Damiancraft und Damiancity kannst du ebenfalls
+          allein entdecken.
+        </p>
+      </details>
+
+      <details>
+        <summary>Was brauche ich zum Spielen?</summary>
+        <p>
+          Für die 3D-Browserspiele nutzt du am besten
+          einen Computer mit Tastatur, Maus und aktuellem Browser.
+          Damiancity benötigt WebGL 2.
+          Beim ersten Start kann das Laden etwas dauern.
+        </p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 DAMIANCRAFT · Spiele von Damian
+    <br>
+    Mit KI-Unterstützung entwickelt
+    <br>
+    <a href="#start">Zurück nach oben ↑</a>
+  </footer>
+
+  <dialog id="viewer" aria-label="Vergrößertes Spielbild">
+    <div class="viewer-bar">
+      <p>Spielbild · Großansicht</p>
+
+      <button type="button" id="viewer-close" autofocus>
+        Schließen ×
+      </button>
+    </div>
+
+    <div id="viewer-media"></div>
+    <p id="viewer-caption"></p>
+  </dialog>
+
+  <script>
+    const viewer = document.getElementById('viewer');
+    const media = document.getElementById('viewer-media');
+    const caption = document.getElementById('viewer-caption');
+
+    document.querySelectorAll('a.zoom').forEach(link => {
+      link.addEventListener('click', event => {
+        if (
+          event.button !== 0 ||
+          event.ctrlKey ||
+          event.metaKey ||
+          event.shiftKey ||
+          event.altKey
+        ) {
+          return;
+        }
+
+        if (typeof viewer.showModal !== 'function') {
+          return;
+        }
+
+        event.preventDefault();
+
+        const picture = link.firstElementChild.cloneNode(true);
+
+        const img = picture.matches('img')
+          ? picture
+          : picture.querySelector('img');
+
+        img.loading = 'eager';
+        media.replaceChildren(picture);
+
+        const figcaption = link
+          .closest('figure')
+          .querySelector('figcaption');
+
+        caption.textContent = Array
+          .from(
+            figcaption.childNodes,
+            node => node.textContent.trim()
+          )
+          .filter(Boolean)
+          .join(' ');
+
+        viewer.showModal();
+      });
+    });
+
+    document
+      .getElementById('viewer-close')
+      .addEventListener('click', () => {
+        viewer.close();
+      });
+
+    viewer.addEventListener('click', event => {
+      if (event.target !== viewer) {
+        return;
+      }
+
+      const rect = viewer.getBoundingClientRect();
+
+      if (
+        event.clientX < rect.left ||
+        event.clientX > rect.right ||
+        event.clientY < rect.top ||
+        event.clientY > rect.bottom
+      ) {
+        viewer.close();
+      }
+    });
+  </script>
+</body>
+</html>
