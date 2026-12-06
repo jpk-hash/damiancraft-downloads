@@ -1,5 +1,5 @@
 GRAND CITY DOG 1 (GCD 1)
-Eigenstaendige Hundeversion von Damiancity. Damiancity bleibt ein separates Spiel.
+Eigenstaendige Hundeversion von GTA 7. GTA 7 bleibt ein separates Spiel.
 
 Browser: https://jpk-hash.github.io/damiancraft-downloads/gcd1/
 Godot: Projektdatei project.godot mit Godot 4.5.1 oder neuer importieren; F5 starten.

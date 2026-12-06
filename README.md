@@ -1,15 +1,15 @@
-# Damiancraft, Damiancity, Grand City Dog 1 und Subcraftica
+# Damiancraft, GTA 7, Grand City Dog 1 und Subcraftica
 
 Die bisherigen Damiancraft-Downloads bleiben unter [Releases](https://github.com/jpk-hash/damiancraft-downloads/releases) erreichbar.
 
 ## Browser-Spiele
 
-- [Damiancity V20](https://jpk-hash.github.io/damiancraft-downloads/damiancity/): bisheriges Stadtspiel.
+- [GTA 7 V20](https://jpk-hash.github.io/damiancraft-downloads/damiancity/): bisheriges Stadtspiel.
 - [Grand City Dog 1 / GCD 1](https://jpk-hash.github.io/damiancraft-downloads/gcd1/): eigenständige Hundeversion in dritter Person.
 - [Subcraftica](https://jpk-hash.github.io/damiancraft-downloads/subcraftica/): Unterwasser-Survival mit Crafting, Erkundung und Habitatbau.
 - [Alle Spiele](https://jpk-hash.github.io/damiancraft-downloads/).
 
-GCD 1 übernimmt die vorhandene Stadt, Fahrzeuge, Waffen, Autodiebstahl, Polizeiverfolgung, Jobs, Busse, Lifte und die Garage. Dazu kommen sechs wählbare Hunderassen mit Vorschau, vierbeinige Laufanimationen, Bellen, Schnüffeln, Sprintausdauer sowie Kameras und Fahrzeugdarstellung für den Hund. Waffen sind am Geschirr befestigt. Die Hundeversion hat eigene Spielstände und verändert Damiancity nicht.
+GCD 1 übernimmt die vorhandene Stadt, Fahrzeuge, Waffen, Autodiebstahl, Polizeiverfolgung, Jobs, Busse, Lifte und die Garage. Dazu kommen sechs wählbare Hunderassen mit Vorschau, vierbeinige Laufanimationen, Bellen, Schnüffeln, Sprintausdauer sowie Kameras und Fahrzeugdarstellung für den Hund. Waffen sind am Geschirr befestigt. Die Hundeversion hat eigene Spielstände und verändert GTA 7 nicht.
 
 Die Spiele benötigen einen Desktop-Browser mit WebGL 2, Tastatur und Maus. Der Export ist ohne Threads gebaut und benötigt keine COOP/COEP-Header. Spielstände liegen lokal im jeweiligen Browserprofil; es gibt keine Onlinekonten.
 
@@ -60,3 +60,9 @@ Die Infomaniak-Vorlage `docs/setup/damiancraft-index-mit-subcraftica.html` basie
 `docs/setup/damiancraft-modern.html` ist die vorbereitete Startseite fuer Infomaniak. [Installation und echter Datei-Download](https://jpk-hash.github.io/damiancraft-downloads/setup/website-update.html). Sie basiert auf der Live-Seite, behaelt alle vier Spiele und vorhandenen Galerien bei und ergaenzt einen kompakten responsiven Aufbau, dezente Animationen mit Reduced-Motion-Unterstuetzung, ein DC-Favicon, komprimierte Bilder, einen kurzen In-Game-Kameraeinblick, Feedback und eine als Vorschlag gekennzeichnete Roadmap. Die neue HTML-Datei ist kleiner als die vorherige; Medien, CSS und JavaScript liegen auf GitHub Pages. Die Infomaniak-Datei muss der Hosting-Eigentuemer ersetzen.
 
 [Download-Hilfe](https://jpk-hash.github.io/damiancraft-downloads/downloads/) nennt die tatsaechlich veroeffentlichte 0.1 Beta, Dateigroessen, Installationsschritte und SHA-256-Pruefsummen. Weder die Spiel-Releases noch die Browser-Spiele wurden geaendert. 27 Browserchecks decken die Layouts 390/768/1440 Pixel, Video-Wiedergabe, Bilder, Zoom-Dialog, Dateidownload, Linkziele, Reduced Motion und Nutzung ohne JavaScript ab.
+
+## Anzeigename GTA 7
+
+Die Stadtversion wird auf den Webseiten und in ihrem Browser-Spiel als GTA 7 angezeigt. Bestehende URLs, Dateinamen, Spielstand-Namensraeume und Migrationspfade bleiben aus Kompatibilitaetsgruenden erhalten.
+
+Der neue [Game-Showcase](https://jpk-hash.github.io/damiancraft-downloads/showcase/) ist ein 32-Sekunden-Zusammenschnitt aus Spielaufnahmen und animierten Screenshots, mit eigener Instrumentalmusik. Er zeigt Damiancraft, GTA 7, SUS STATION, Subcraftica und die separate Hundeversion Grand City Dog 1.
