@@ -486,3 +486,6 @@
 .video-shell{position:relative}.video-start{position:absolute;inset:0;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(0deg,#07101a65,#07101a20);color:white;font-size:11px;font-weight:800;letter-spacing:1px}.video-start span{display:grid;place-items:center;width:60px;height:60px;padding-left:4px;border-radius:50%;background:#adf26b;color:#101d0d;font-size:24px;box-shadow:0 0 35px #adf26b35;transition:transform .2s}.video-start:hover span{transform:scale(1.08)}.video-start[hidden]{display:none}
 
 .video-start span::before{content:"";display:block;width:0;height:0;border-top:9px solid transparent;border-bottom:9px solid transparent;border-left:14px solid #101d0d}
+
+/* Portrait cinematic reel; preserve the complete frame. */
+.film-card.reel-card{width:100%;max-width:315px;justify-self:center}.film-card.reel-card video{aspect-ratio:9/16;object-fit:contain}.reel-card .film-caption{padding:12px;gap:8px}.reel-card .film-caption strong{font-size:13px}.reel-card .film-caption small{font-size:11px}.reel-player{max-width:405px;margin:24px auto}.reel-player video{aspect-ratio:9/16;object-fit:contain}

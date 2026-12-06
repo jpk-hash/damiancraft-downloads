@@ -68,3 +68,7 @@ Die Stadtversion wird auf den Webseiten und in ihrem Browser-Spiel als GTA 7 ang
 Der neue [Game-Showcase](https://jpk-hash.github.io/damiancraft-downloads/showcase/) ist ein 32-Sekunden-Zusammenschnitt aus Spielaufnahmen und animierten Screenshots, mit eigener Instrumentalmusik. Er zeigt Damiancraft, GTA 7, SUS STATION, Subcraftica und die separate Hundeversion Grand City Dog 1.
 
 Beat Edit 02 ersetzt auf der Showcase-Seite und in der vorbereiteten Infomaniak-Startseite den ersten Film: 25,6 Sekunden, 26 auf 150 BPM geschnittene Einstellungen, große Spieltitel und eine neue originale elektronische Tonspur. Die erste Filmdatei bleibt als bestehender Download erreichbar.
+
+VFX Reel 03 ersetzt den eingebetteten Film: 18,75 Sekunden im Hochformat (720x1280, 24 fps), ausschließlich bewegte In-Engine-Aufnahmen, inszenierte Garage mit am 3D-Rad befestigtem Neon, kurze Flammen-Sequenz, dezente Übergänge und eigene 128-BPM-Musik. Keine Bildschirmfoto-Slides oder großen Titelkarten. Die VFX sind Filmgestaltung, keine neuen Spielfunktionen. Frühere Filmdateien bleiben erreichbar; die Infomaniak-Startseite muss weiterhin manuell ersetzt werden.
+
+Validierung fuer Reel 03: 31 Browserchecks bestanden, einschließlich Portrait-Wiedergabe mit Ton im Startseiten- und Einzelplayer, korrektem Bildformat, Mobile-Layouts, allen Galeriebildern, echtem index.html-Download und unveraenderten Spiel-/Release-Links.
