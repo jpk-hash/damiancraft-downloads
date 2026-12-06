@@ -54,3 +54,9 @@ Projektile unterscheiden Kopf, Koerper und Beine, erzeugen kurze begrenzte Blute
 Unter `docs/subcraftica/` liegt das bereitgestellte HTML-Spiel mit lokal gebuendelten Schriftarten. Der Spiel-JavaScript-Code bleibt unveraendert; Claude und externe APIs werden nicht benoetigt. Ein vollstaendiger Hosting-Download liegt als `SUBCRAFTICA_WEB.zip` bei.
 
 Die Infomaniak-Vorlage `docs/setup/damiancraft-index-mit-subcraftica.html` basiert auf der am 6. Dezember 2026 gelesenen Live-Startseite von damiancraft.com. Sie ergaenzt Subcraftica und behaelt bestehende Links und Bilder bei. Die Hosting-Eigentuemer muessen die vorbereitete index.html selbst bei Infomaniak hochladen; GitHub Pages veroeffentlicht das Spiel und den aktualisierten Spiele-Hub automatisch.
+
+## Website-Update vom 6. Dezember 2026
+
+`docs/setup/damiancraft-modern.html` ist die vorbereitete Startseite fuer Infomaniak. [Installation und echter Datei-Download](https://jpk-hash.github.io/damiancraft-downloads/setup/website-update.html). Sie basiert auf der Live-Seite, behaelt alle vier Spiele und vorhandenen Galerien bei und ergaenzt einen kompakten responsiven Aufbau, dezente Animationen mit Reduced-Motion-Unterstuetzung, ein DC-Favicon, komprimierte Bilder, einen kurzen In-Game-Kameraeinblick, Feedback und eine als Vorschlag gekennzeichnete Roadmap. Die neue HTML-Datei ist kleiner als die vorherige; Medien, CSS und JavaScript liegen auf GitHub Pages. Die Infomaniak-Datei muss der Hosting-Eigentuemer ersetzen.
+
+[Download-Hilfe](https://jpk-hash.github.io/damiancraft-downloads/downloads/) nennt die tatsaechlich veroeffentlichte 0.1 Beta, Dateigroessen, Installationsschritte und SHA-256-Pruefsummen. Weder die Spiel-Releases noch die Browser-Spiele wurden geaendert. 27 Browserchecks decken die Layouts 390/768/1440 Pixel, Video-Wiedergabe, Bilder, Zoom-Dialog, Dateidownload, Linkziele, Reduced Motion und Nutzung ohne JavaScript ab.

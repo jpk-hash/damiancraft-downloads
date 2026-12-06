@@ -3,521 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Damiancraft, Damiancity und SUS STATION: Entdecke Damians Spiele, sieh echte Spielbilder an und starte dein Abenteuer.">
-<title>Damiancraft · GTA 7 (Hunde Version) · 3D Among Us · Subcraftica</title>
-<style>
-    :root {
-      color-scheme: dark;
-      --bg: #0b1220;
-      --panel: #152238;
-      --lime: #a4ed63;
-      --text: #f1f7ff;
-      --muted: #c4d0df;
-    }
-
-    * { box-sizing: border-box; }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 120px;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    }
-
-    a { color: inherit; }
-    button { font: inherit; cursor: pointer; }
-
-    a:focus-visible,
-    button:focus-visible,
-    summary:focus-visible {
-      outline: 3px solid var(--lime);
-      outline-offset: 5px;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: #0b1220f5;
-      border-bottom: 1px solid #ffffff22;
-    }
-
-    .header-inner {
-      max-width: 1200px;
-      margin: auto;
-      padding: 22px 5%;
-    }
-
-    .game-nav {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px 16px;
-      font-size: clamp(16px, 2.3vw, 23px);
-      font-weight: 800;
-    }
-
-    .game-nav a { text-decoration: none; }
-
-    .game-nav a:hover,
-    .game-nav a:first-child {
-      color: var(--lime);
-    }
-
-    .separator { color: #61738b; }
-
-    .wrap {
-      width: min(1200px, 100%);
-      margin: auto;
-      padding: 70px 5%;
-    }
-
-    .hero {
-      min-height: 540px;
-      display: flex;
-      align-items: center;
-      background:
-        radial-gradient(
-          ellipse at 85% 25%,
-          #213e5355,
-          transparent 60%
-        ),
-        radial-gradient(
-          ellipse at 20% 95%,
-          #57843130,
-          transparent 65%
-        ),
-        #091321;
-    }
-
-    .eyebrow {
-      color: var(--lime);
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      font-size: clamp(42px, 7vw, 80px);
-      line-height: 1.05;
-      margin: 18px 0;
-    }
-
-    h2 {
-      font-size: clamp(30px, 4vw, 44px);
-      margin: 12px 0 20px;
-      line-height: 1.2;
-    }
-
-    h3 {
-      font-size: 24px;
-      margin: 0 0 14px;
-    }
-
-    p {
-      color: var(--muted);
-      font-size: 18px;
-      line-height: 1.7;
-    }
-
-    .hero p { max-width: 680px; }
-
-    .btn {
-      display: inline-block;
-      padding: 15px 22px;
-      margin: 10px 10px 0 0;
-      background: var(--lime);
-      color: #10200c;
-      border: 1px solid transparent;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 800;
-      text-align: center;
-      transition: transform .15s, background .15s;
-    }
-
-    .btn:hover {
-      background: #bcff83;
-      transform: translateY(-2px);
-    }
-
-    .btn.alt {
-      background: #ffffff12;
-      border-color: #ffffff40;
-      color: var(--text);
-    }
-
-    .btn.alt:hover { background: #ffffff25; }
-
-    .games {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-      margin-top: 32px;
-    }
-
-    .game-card {
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      border: 1px solid #ffffff22;
-      border-radius: 20px;
-      background: var(--panel);
-    }
-
-    .game-cover {
-      display: block;
-      width: 100%;
-      height: 190px;
-      object-fit: cover;
-    }
-
-    .cover-shot {
-      height: 190px;
-      overflow: hidden;
-      display: grid;
-      align-items: center;
-      background: #080f1a;
-    }
-
-    .game-content {
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      align-items: flex-start;
-    }
-
-    .game-content p {
-      font-size: 16px;
-      margin-top: 0;
-    }
-
-    .game-content .btn { margin-top: auto; }
-
-    .badge {
-      color: var(--lime);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      margin-bottom: 12px;
-      text-transform: uppercase;
-    }
-
-    .detail { border-top: 1px solid #ffffff18; }
-
-    .city-section {
-      background: linear-gradient(
-        150deg,
-        #11212d,
-        #0b1220 65%
-      );
-    }
-
-    .space-section {
-      background:
-        radial-gradient(
-          ellipse at 100% 10%,
-          #31213d55,
-          transparent 60%
-        ),
-        #0a111f;
-    }
-
-    .logo {
-      display: block;
-      width: min(420px, 100%);
-      max-height: 170px;
-      object-fit: contain;
-      object-position: left;
-      margin-bottom: 24px;
-    }
-
-    .gallery,
-    .feature-grid,
-    .downloads,
-    .controls-grid {
-      display: grid;
-      gap: 20px;
-    }
-
-    .gallery {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      margin: 28px 0 40px;
-    }
-
-    .gallery.space-gallery {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .feature-grid,
-    .downloads,
-    .controls-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      margin: 30px 0;
-    }
-
-    .panel {
-      background: var(--panel);
-      border: 1px solid #ffffff22;
-      padding: 28px;
-      border-radius: 18px;
-    }
-
-    .panel p { font-size: 16px; }
-    .feature-grid h3 { font-size: 22px; }
-    .feature-grid p { margin-bottom: 0; }
-    .gallery-title { margin-top: 45px; }
-
-    .shot-card {
-      margin: 0;
-      background: #111c2d;
-      border: 1px solid #ffffff22;
-      border-radius: 16px;
-      overflow: hidden;
-    }
-
-    .shot-card > a {
-      display: block;
-      text-decoration: none;
-    }
-
-    .shot-card figcaption {
-      padding: 16px 18px;
-      font-size: 14px;
-      line-height: 1.6;
-      color: var(--muted);
-    }
-
-    .shot-card strong {
-      display: block;
-      color: var(--text);
-      font-size: 16px;
-      margin-bottom: 4px;
-    }
-
-    .plain-shot {
-      display: block;
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
-    }
-
-    /* Zeigt nur den Spielbereich der Original-Screenshots. */
-
-    .shot {
-      position: relative;
-      display: block;
-      overflow: hidden;
-      width: 100%;
-      background: #080f1a;
-    }
-
-    .shot img {
-      position: absolute;
-      display: block;
-      max-width: none;
-      height: auto;
-      border: 0;
-      border-radius: 0;
-    }
-
-    .shot.city { aspect-ratio: 3812 / 2140; }
-
-    .shot.city img {
-      width: 100.73452256%;
-      left: -0.36726128%;
-      top: -7.66355140%;
-    }
-
-    .shot.space { aspect-ratio: 3756 / 2228; }
-
-    .shot.space img {
-      width: 102.23642173%;
-      left: -2.23642173%;
-      top: -7.71992819%;
-    }
-
-    .shot.role { aspect-ratio: 3756 / 2136; }
-
-    .shot.role img {
-      width: 102.23642173%;
-      left: -2.23642173%;
-      top: -12.35955056%;
-    }
-
-    .shot.mac { aspect-ratio: 3752 / 2178; }
-
-    .shot.mac img {
-      width: 102.34541578%;
-      left: -0.07995736%;
-      top: -10.00918274%;
-    }
-
-    .file-info {
-      font-size: 14px;
-      color: #a4b5cb;
-      margin-top: 18px;
-      line-height: 1.7;
-    }
-
-    kbd {
-      font: inherit;
-      font-size: 13px;
-      border: 1px solid #ffffff30;
-      border-radius: 5px;
-      background: #0b1423;
-      padding: 3px 8px;
-      margin-right: 7px;
-      line-height: 2.7;
-    }
-
-    details {
-      border-bottom: 1px solid #ffffff22;
-      padding: 20px 0;
-    }
-
-    summary {
-      cursor: pointer;
-      font-size: 18px;
-      font-weight: 700;
-    }
-
-    details p { font-size: 16px; }
-
-    footer {
-      padding: 35px 5%;
-      text-align: center;
-      border-top: 1px solid #ffffff22;
-      color: #9aabbc;
-      line-height: 1.8;
-    }
-
-    dialog {
-      width: min(1150px, 96vw);
-      max-height: 94dvh;
-      padding: 18px;
-      border: 1px solid #ffffff35;
-      border-radius: 18px;
-      background: #0b1423;
-      color: var(--text);
-      overflow: auto;
-    }
-
-    dialog::backdrop { background: #030710ec; }
-
-    .viewer-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      margin-bottom: 16px;
-    }
-
-    .viewer-bar button {
-      padding: 9px 16px;
-      background: #ffffff12;
-      color: white;
-      border: 1px solid #ffffff40;
-      border-radius: 8px;
-    }
-
-    .viewer-bar p {
-      margin: 0;
-      font-size: 14px;
-    }
-
-    #viewer-media .plain-shot {
-      aspect-ratio: auto;
-      height: auto;
-    }
-
-    #viewer-caption {
-      font-size: 16px;
-      margin-bottom: 0;
-    }
-
-    @media (max-width: 850px) {
-      .games { grid-template-columns: 1fr; }
-
-      .game-cover,
-      .cover-shot {
-        height: auto;
-        aspect-ratio: 16 / 9;
-      }
-
-      .gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 600px) {
-      .wrap { padding: 50px 6%; }
-      .header-inner { padding: 18px 6%; }
-
-      .game-nav {
-        gap: 8px;
-        font-size: 15px;
-      }
-
-      .hero { min-height: 460px; }
-
-      .gallery,
-      .gallery.space-gallery,
-      .feature-grid,
-      .downloads,
-      .controls-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .panel { padding: 22px; }
-      .btn { padding: 14px 18px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .btn { transition: none; }
-    }
-
-.cover-subcraftica{background:radial-gradient(circle at 25% 25%,#288d98,#032437 70%)}.cover-subcraftica span{font-size:5rem}
-</style>
-</head>
-<body id="start">
+<meta name="description" content="Vier Spiele von Damian: Damiancraft 0.1 Beta für Windows und Mac, Damiancity, SUS STATION und Subcraftica im Browser. Mit Spielbildern, Downloads und Anleitungen.">
+<title>Damiancraft – Browser-Spiele &amp; Downloads</title>
+<link rel="canonical" href="https://damiancraft.com/">
+<meta name="theme-color" content="#0a111d">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_CH"><meta property="og:site_name" content="Damiancraft">
+<meta property="og:title" content="Damiancraft – Vier Welten. Dein Abenteuer.">
+<meta property="og:description" content="Spiele Damiancity, SUS STATION und Subcraftica im Browser oder lade Damiancraft 0.1 Beta für Windows und Mac herunter.">
+<meta property="og:url" content="https://damiancraft.com/"><meta property="og:image" content="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/d2f15e15c5d8.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/favicon.svg">
+<link rel="apple-touch-icon" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/site-v3.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Spiele von Damian","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoGame","name":"Damiancraft","url":"https://damiancraft.com/#damiancraft"}},{"@type":"ListItem","position":2,"item":{"@type":"VideoGame","name":"Damiancity","url":"https://jpk-hash.github.io/damiancraft-downloads/damiancity/"}},{"@type":"ListItem","position":3,"item":{"@type":"VideoGame","name":"SUS STATION","url":"https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/"}},{"@type":"ListItem","position":4,"item":{"@type":"VideoGame","name":"Subcraftica","url":"https://jpk-hash.github.io/damiancraft-downloads/subcraftica/"}}]}</script></head>
+<body id="start"><a class="skip-link" href="#spiele">Direkt zu den Spielen</a>
 <header>
-<div class="header-inner">
+<div class="header-inner"><a class="brand" href="#start" aria-label="Damiancraft Startseite"><img src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/favicon.svg" width="32" height="32" alt=""><span>DAMIANCRAFT</span></a>
 <nav class="game-nav" aria-label="Spiele">
 <a href="#damiancraft">Damiancraft</a>
 <span class="separator" aria-hidden="true">/</span>
-<a href="#bankingcity">Damiancity</a>
+<a href="#bankingcity">GTA 7</a>
 <span class="separator" aria-hidden="true">/</span>
 <a href="#amongus">3D Among Us</a><span class="separator" aria-hidden="true">/</span><a href="#subcraftica-details">Subcraftica</a>
 </nav>
 </div>
 </header>
-<main>
-<section class="hero">
-<div class="wrap">
-<div class="eyebrow">
-Willkommen auf damiancraft.com
-</div>
-<h1>VIER SPIELE.<br>DEIN ABENTEUER.</h1>
-<p>
-Baue deine eigene Welt, entdecke eine ganze Stadt
-oder finde den Impostor im Raumschiff.
-Hier warten Damians Spiele auf dich.
-</p>
-<a class="btn" href="#spiele">SPIEL AUSWÄHLEN</a>
-<a class="btn alt" href="#download">
-DAMIANCRAFT HERUNTERLADEN
-</a>
-</div>
-</section>
+<main id="inhalt">
+<section class="hero" aria-labelledby="hero-title"><div class="wrap hero-layout"><div>
+<span class="status-pill"><span class="status-dot" aria-hidden="true"></span>UNABHÄNGIGE SPIELE VON DAMIAN</span>
+<h1 id="hero-title">Vier Welten.<br><em>Dein Abenteuer.</em></h1>
+<p>Baue deine eigene Welt, entdecke die Stadt, finde den Impostor oder tauche in einen fremden Ozean. Dein nächstes Abenteuer beginnt hier.</p>
+<a class="btn" href="#spiele">SPIEL AUSWÄHLEN</a><a class="btn alt" href="#download">DAMIANCRAFT LADEN</a>
+<div class="hero-stats"><div><strong>4</strong>eigene Spielwelten</div><div><strong>3</strong>direkt im Browser</div><div><strong>0.1 Beta</strong>Damiancraft</div></div></div>
+<div class="film-card" id="gameplay"><div class="video-shell"><video id="game-film" controls playsinline preload="none" poster="https://jpk-hash.github.io/damiancraft-downloads/site-assets/damiancraft-poster.webp" aria-label="In-Game-Einblick in Damiancraft 0.1 Beta">
+<source src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/damiancraft-preview.mp4" type="video/mp4"><p>Dein Browser unterstützt dieses Video nicht. <a href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/damiancraft-preview.mp4">Video öffnen</a>.</p></video><button class="video-start" id="video-start" hidden aria-label="Damiancraft In-Game-Video abspielen"><span aria-hidden="true"></span>IN-GAME-VIDEO ANSEHEN</button></div>
+<div class="film-caption"><div><strong>Damiancraft in Bewegung</strong><small>Ein Blick in die veröffentlichte 0.1 Beta · ohne Ton</small></div><span class="film-label">IN-GAME</span></div></div></div></section>
 <section id="spiele" class="wrap">
 <div class="eyebrow">Was möchtest du spielen?</div>
 <h2>Wähle dein Spiel</h2>
@@ -529,14 +50,14 @@ Such dir dein nächstes Abenteuer aus.
 <article class="game-card" id="subcraftica">
 <img
 class="game-cover"
-src="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/subcraftica-logo.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/beb4d1d6a0cc.webp"
 alt="Subcraftica"
 style="width:100%;object-fit:cover;display:block;"
->
+width="1000" height="563">
 <div class="game-content">
 <span class="badge">Im Browser spielen · Subcraftica</span>
 <h3>Subcraftica</h3>
-<p>Tauche in eine fremde Ozeanwelt ein. Sammle Rohstoffe, fertige Werkzeuge und baue deine eigene Unterwasserbasis. Mit Survival, Creative, Peaceful und Hardcore.</p>
+<p>Tauche in eine fremde Ozeanwelt ein. Sammle Rohstoffe,furze auf Karl, fertige Werkzeuge und baue deine eigene Unterwasserbasis. Mit Survival, Creative, Peaceful und Hardcore.</p>
 <a class="btn" href="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/">SUBCRAFTICA SPIELEN</a>
 <a class="file-info" href="#subcraftica-details">Spiel und Bilder entdecken →</a>
 </div>
@@ -544,11 +65,11 @@ style="width:100%;object-fit:cover;display:block;"
 <article class="game-card">
 <img
 class="game-cover"
-src="assets/forest.jpg"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/d2f15e15c5d8.webp"
 alt="Waldlandschaft in Damiancraft"
 loading="lazy"
 decoding="async"
->
+width="1440" height="900">
 <div class="game-content">
 <span class="badge">Windows &amp; Mac · Beta</span>
 <h3>Damiancraft</h3>
@@ -566,11 +87,11 @@ Spiel entdecken →
 <div class="cover-shot">
 <div class="shot city">
 <img
-src="assets/njk.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/ab57173066fa.webp"
 alt="Straße mit Hochhäusern, Bewohnern und Verkehr in Damiancity"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </div>
 </div>
 <div class="game-content">
@@ -590,11 +111,11 @@ Spiel und Bilder entdecken →
 <div class="cover-shot">
 <div class="shot space">
 <img
-src="assets/Untitled.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/1033a282df47.webp"
 alt="Bunte Crew im Warteschiff von SUS STATION"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </div>
 </div>
 <div class="game-content">
@@ -625,10 +146,10 @@ Spiel und Bilder entdecken →
 <h2>Deine Welt. Dein Abenteuer.</h2>
 <img
 class="logo"
-src="assets/logo.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/3d41295fe575.webp"
 alt="Damiancraft Logo"
 loading="lazy"
->
+width="857" height="150">
 <p>
 Entdecke Welten, baue deine Ideen und erlebe
 ein Voxel-Abenteuer, das Damian mit Godot
@@ -639,15 +160,15 @@ und KI-Unterstützung entwickelt.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/forest.jpg"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/d2f15e15c5d8.webp"
 aria-label="Wald vergrößern"
 >
 <img
 class="plain-shot"
-src="assets/forest.jpg"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/d2f15e15c5d8.webp"
 alt="Wald in Damiancraft"
 loading="lazy"
->
+width="1440" height="900">
 </a>
 <figcaption>
 <strong>Ab ins Grüne</strong>
@@ -657,15 +178,15 @@ Entdecke die Wälder deiner Welt.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/mountains.jpg"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/98da45682b87.webp"
 aria-label="Berge vergrößern"
 >
 <img
 class="plain-shot"
-src="assets/mountains.jpg"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/98da45682b87.webp"
 alt="Berge in Damiancraft"
 loading="lazy"
->
+width="597" height="335">
 </a>
 <figcaption>
 <strong>Hoch hinaus</strong>
@@ -675,15 +196,15 @@ Erkunde Berge und weite Landschaften.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/portal.jpg"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/4401ec6c405a.webp"
 aria-label="Portal vergrößern"
 >
 <img
 class="plain-shot"
-src="assets/portal.jpg"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/4401ec6c405a.webp"
 alt="Portal in Damiancraft"
 loading="lazy"
->
+width="299" height="168">
 </a>
 <figcaption>
 <strong>Neue Dimensionen</strong>
@@ -693,51 +214,7 @@ Finde heraus, wohin dich das Portal führt.
 </div>
 </div>
 </section>
-<section id="download" class="wrap">
-<div class="eyebrow">Damiancraft 0.1 Beta</div>
-<h2>Für deinen Computer herunterladen</h2>
-<p>Wähle die passende Version für deinen Computer.</p>
-<div class="downloads">
-<article class="panel">
-<h3>Windows</h3>
-<p>
-Lade die ZIP-Datei herunter und entpacke sie vollständig.
-Öffne den entpackten Ordner und starte die EXE-Datei.
-Lass alle enthaltenen Spieldateien zusammen.
-</p>
-<a
-class="btn"
-href="https://github.com/jpk-hash/damiancraft-downloads/releases/download/v0.1/Damiancraft_0.1_Beta.exe.2.1.zip"
->
-FÜR WINDOWS HERUNTERLADEN
-</a>
-<div class="file-info">
-Version 0.1 Beta · ZIP · ca. 35 MB
-</div>
-</article>
-<article class="panel">
-<h3>Mac</h3>
-<p>
-Lade die DMG-Datei herunter und öffne sie.
-Kopiere die enthaltene Damiancraft-App
-in deinen Programme-Ordner.
-</p>
-<a
-class="btn"
-href="https://github.com/jpk-hash/damiancraft-downloads/releases/download/v0.1/Damiancraft_0.1_Beta.4.dmg"
->
-FÜR MAC HERUNTERLADEN
-</a>
-<div class="file-info">
-Version 0.1 Beta · DMG · ca. 68,7 MB
-</div>
-</article>
-</div>
-<p class="file-info">
-Damiancraft befindet sich in der Beta und wird weiterentwickelt.
-Die Downloads werden auf GitHub bereitgestellt.
-</p>
-</section>
+<section id="download" class="wrap" aria-labelledby="download-title"><div class="section-top"><div><div class="eyebrow">DAMIANCRAFT · OFFIZIELLE DOWNLOADS</div><h2 id="download-title">Deine Welt wartet.</h2></div><p>Aktuell veröffentlicht: <strong>0.1 Beta</strong>. Für Windows und macOS. Wähle die Datei für deinen Computer.</p></div><div class="downloads"><article class="panel"><div class="eyebrow">DAMIANCRAFT 0.1 BETA</div><h3>Windows</h3><div class="download-meta"><span>0.1 Beta</span><span>ZIP</span><span>36.7 MB</span></div><ol class="install-steps"><li>ZIP-Datei herunterladen und vollständig entpacken.</li><li>Die EXE im entpackten Ordner starten. Alle Spieldateien zusammenlassen.</li></ol><a class="btn" href="https://github.com/jpk-hash/damiancraft-downloads/releases/download/v0.1/Damiancraft_0.1_Beta.exe.2.1.zip">FÜR WINDOWS HERUNTERLADEN</a><p class="file-info">Veröffentlicht am 11. November 2026 · Download über GitHub</p></article><article class="panel"><div class="eyebrow">DAMIANCRAFT 0.1 BETA</div><h3>Mac</h3><div class="download-meta"><span>0.1 Beta</span><span>DMG</span><span>72.0 MB</span></div><ol class="install-steps"><li>DMG-Datei herunterladen und öffnen.</li><li>Damiancraft in den Programme-Ordner kopieren und von dort starten.</li></ol><a class="btn" href="https://github.com/jpk-hash/damiancraft-downloads/releases/download/v0.1/Damiancraft_0.1_Beta.4.dmg">FÜR MAC HERUNTERLADEN</a><p class="file-info">Veröffentlicht am 11. November 2026 · Download über GitHub</p></article></div><p class="download-note">Die Beta kann Fehler enthalten. Konkrete Mindestanforderungen sind im Release nicht angegeben. <a href="https://jpk-hash.github.io/damiancraft-downloads/downloads/">Installation, Dateiprüfung und Versionsverlauf →</a></p></section>
 <section id="bankingcity" class="detail city-section">
 <div class="wrap">
 <div class="eyebrow">
@@ -751,7 +228,7 @@ Zwischen Hochhäusern, Bewohnern und neuen Orten
 entscheidest du selbst, was du als Nächstes machen möchtest.
 </p>
 <a class="btn" href="/banking-city/">
-JETZT DAMIANCITY SPIELEN
+JETZT GTA 7 SPIELEN
 </a>
 <div class="feature-grid">
 <article class="panel">
@@ -808,16 +285,16 @@ Klicke auf ein Bild für die Großansicht.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/njk.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/ab57173066fa.webp"
 aria-label="Straßenszene vergrößern"
 >
 <span class="shot city">
 <img
-src="assets/njk.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/ab57173066fa.webp"
 alt="Straße mit hohen Gebäuden, Bewohnern, Hunden und einem Auto"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -828,16 +305,16 @@ Erkunde die Straßen zwischen Bewohnern und Hochhäusern.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/jnkjn.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/2610e92a4501.webp"
 aria-label="Busfahrt vergrößern"
 >
 <span class="shot city">
 <img
-src="assets/jnkjn.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/2610e92a4501.webp"
 alt="Fahrt im M10-Bus mit Fahrgästen durch die Stadt"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -848,16 +325,16 @@ Fahre im M10-Bus durch die Stadt.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/niiu.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/1815e8a9fdaa.webp"
 aria-label="Hochhaus vergrößern"
 >
 <span class="shot city">
 <img
-src="assets/niiu.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/1815e8a9fdaa.webp"
 alt="Blick nach oben an der Fassade eines Hochhauses"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -868,16 +345,16 @@ Entdecke die Skyline aus neuen Blickwinkeln.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/noin.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/7c3a11ee44a1.webp"
 aria-label="Stadtmenü vergrößern"
 >
 <span class="shot city">
 <img
-src="assets/noin.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/7c3a11ee44a1.webp"
 alt="Stadtmenü mit Stadtplan, Bus, Jobs, Handy und weiteren Möglichkeiten"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -888,16 +365,16 @@ Deine Möglichkeiten findest du im Stadtmenü.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/pl.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/1d38fb540b71.webp"
 aria-label="Job-Center vergrößern"
 >
 <span class="shot city">
 <img
-src="assets/pl.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/1d38fb540b71.webp"
 alt="Job-Center mit Kurierdienst, Bankpraktikum und weiteren Berufen"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -908,16 +385,16 @@ Such dir Arbeit aus und verdiene Geld in der Stadt.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/pooaoaps.avif"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/a31e50df3afc.webp"
 aria-label="Eingangsbereich vergrößern"
 >
 <span class="shot city">
 <img
-src="assets/pooaoaps.avif"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/a31e50df3afc.webp"
 alt="Eingangsbereich mit Lift in Damiancity"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -928,16 +405,16 @@ Entdecke die Innenräume der Stadt.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/atrf.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/aeed0f318bf6.webp"
 aria-label="Liftmenü vergrößern"
 >
 <span class="shot city">
 <img
-src="assets/atrf.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/aeed0f318bf6.webp"
 alt="Liftmenü mit Stockwerksauswahl in Damiancity"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -948,16 +425,16 @@ Wähle dein Ziel im Liftmenü.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/jes%20sir.avif"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/7ec2b75cbb65.webp"
 aria-label="Stadtaussicht vergrößern"
 >
 <span class="shot city">
 <img
-src="assets/jes%20sir.avif"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/7ec2b75cbb65.webp"
 alt="Blick vom Balkon über die Hochhäuser in Damiancity"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -987,7 +464,7 @@ Beim ersten Start lädt der Browser die Spieldateien.
 </p>
 </div>
 <p class="file-info">
-Damiancity V20 · WebGL 2 · Direkt im Browser.
+GTA 7 · WebGL 2 · Direkt im Browser.
 Hinweise zur aktuellen Steuerung findest du auch im Spiel.
 </p>
 <a class="btn" href="/banking-city/">
@@ -1011,12 +488,12 @@ STADT BETRETEN
 <article class="panel"><h3>Vier Modi und dein Spielstand</h3><p>Wähle Survival, Creative, Peaceful oder Hardcore. Dein Fortschritt wird in deinem Browser gespeichert. Im Hardcore-Modus geht der Spielstand beim Tod verloren.</p></article>
 </div><h3 class="gallery-title">Ein Blick unter die Oberfläche</h3><p>Echte Screenshots aus Subcraftica – vom Startmenü bis zum Habitat-Builder. Zum Vergrößern anklicken. Die Spielwelt hat einen eigenen Voxel-Stil.</p>
 <div class="gallery space-gallery" aria-label="Spielbilder aus Subcraftica">
-<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/menu.webp" aria-label="Dein Abenteuer beginnt vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/menu.webp" alt="Das Startmenü von Subcraftica mit Unterwasserwelt und Rettungskapsel" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Dein Abenteuer beginnt</strong>Starte ein neues Abenteuer oder setze deinen gespeicherten Spielstand fort.</figcaption></figure>
-<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/ocean.webp" aria-label="Unter der Oberfläche vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/ocean.webp" alt="Unterwasseransicht aus Subcraftica mit Korallen und Ozeanlandschaft" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Unter der Oberfläche</strong>Erkunde die Ozeanwelt aus der Ich-Perspektive und halte nach Rohstoffen Ausschau.</figcaption></figure>
-<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/pod.webp" aria-label="Dein erster Zufluchtsort vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/pod.webp" alt="Innenraum der Rettungskapsel in Subcraftica" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Dein erster Zufluchtsort</strong>Die Rettungskapsel ist dein Ausgangspunkt nach der Bruchlandung.</figcaption></figure>
-<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/crafting.webp" aria-label="Aus Rohstoffen wird Ausrüstung vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/crafting.webp" alt="Inventar und Fabricator mit Rezepten in Subcraftica" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Aus Rohstoffen wird Ausrüstung</strong>Im Fabricator stellst du Werkzeuge, Vorräte und neue Ausrüstung her.</figcaption></figure>
-<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/building.webp" aria-label="Plane deine Unterwasserbasis vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/building.webp" alt="Baumenü des Habitat-Builders in Subcraftica" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Plane deine Unterwasserbasis</strong>Wähle Bauteile für dein eigenes Habitat unter Wasser.</figcaption></figure>
-<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/map.webp" aria-label="Behalte den Überblick vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/subcraftica/screenshots/map.webp" alt="Die Weltkarte von Subcraftica" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Behalte den Überblick</strong>Die Karte hilft bei der Orientierung auf deinen Expeditionen.</figcaption></figure>
+<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/19b2db2d47d6.webp" aria-label="Dein Abenteuer beginnt vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/19b2db2d47d6.webp" alt="Das Startmenü von Subcraftica mit Unterwasserwelt und Rettungskapsel" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Dein Abenteuer beginnt</strong>Starte ein neues Abenteuer oder setze deinen gespeicherten Spielstand fort.</figcaption></figure>
+<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/e4c779ea027e.webp" aria-label="Unter der Oberfläche vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/e4c779ea027e.webp" alt="Unterwasseransicht aus Subcraftica mit Korallen und Ozeanlandschaft" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Unter der Oberfläche</strong>Erkunde die Ozeanwelt aus der Ich-Perspektive und halte nach Rohstoffen Ausschau.</figcaption></figure>
+<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/a612975253c6.webp" aria-label="Dein erster Zufluchtsort vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/a612975253c6.webp" alt="Innenraum der Rettungskapsel in Subcraftica" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Dein erster Zufluchtsort</strong>Die Rettungskapsel ist dein Ausgangspunkt nach der Bruchlandung.</figcaption></figure>
+<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/2ef499197665.webp" aria-label="Aus Rohstoffen wird Ausrüstung vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/2ef499197665.webp" alt="Inventar und Fabricator mit Rezepten in Subcraftica" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Aus Rohstoffen wird Ausrüstung</strong>Im Fabricator stellst du Werkzeuge, Vorräte und neue Ausrüstung her.</figcaption></figure>
+<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/ff7721c61481.webp" aria-label="Plane deine Unterwasserbasis vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/ff7721c61481.webp" alt="Baumenü des Habitat-Builders in Subcraftica" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Plane deine Unterwasserbasis</strong>Wähle Bauteile für dein eigenes Habitat unter Wasser.</figcaption></figure>
+<figure class="shot-card"><a class="zoom" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/fba37f0ac6b3.webp" aria-label="Behalte den Überblick vergrößern"><img class="plain-shot" src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/fba37f0ac6b3.webp" alt="Die Weltkarte von Subcraftica" loading="lazy" decoding="async" width="1120" height="700" style="height:auto;"></a><figcaption><strong>Behalte den Überblick</strong>Die Karte hilft bei der Orientierung auf deinen Expeditionen.</figcaption></figure>
 </div>
 <article class="panel"><h3>So steuerst du dein Abenteuer</h3>
 <div class="controls-grid"><p><kbd>W A S D</kbd> Schwimmen und laufen<br><kbd>Maus</kbd> Umsehen<br><kbd>Space</kbd> Aufsteigen · <kbd>Z / Ctrl</kbd> Abtauchen<br><kbd>Shift</kbd> Sprinten</p>
@@ -1105,16 +582,16 @@ aria-label="Spielbilder aus SUS STATION"
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/oi.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/7815b55c7628.webp"
 aria-label="Startmenü vergrößern"
 >
 <span class="shot space">
 <img
-src="assets/oi.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/7815b55c7628.webp"
 alt="SUS STATION Startmenü mit Solo, Online und drei Maps"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -1125,16 +602,16 @@ Wähle Solo oder Online und suche dir eine Map aus.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/Untitled.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/1033a282df47.webp"
 aria-label="Warteschiff vergrößern"
 >
 <span class="shot space">
 <img
-src="assets/Untitled.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/1033a282df47.webp"
 alt="Bunte Astronauten mit Hüten im Warteschiff vor dem Rundenstart"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -1145,16 +622,16 @@ Im Warteschiff wartet die Crew gemeinsam auf den Rundenstart.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/iojoij.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/2b1c4785febb.webp"
 aria-label="Notfallsitzung vergrößern"
 >
 <span class="shot mac">
 <img
-src="assets/iojoij.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/2b1c4785febb.webp"
 alt="Abstimmung im Meeting mit Crewmitgliedern und Bestätigung einer Stimme"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -1165,16 +642,16 @@ Vergleiche Aussagen und gib deine Stimme im Meeting ab.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/uhiu.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/84d672c82b62.webp"
 aria-label="Cafeteria vergrößern"
 >
 <span class="shot space">
 <img
-src="assets/uhiu.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/84d672c82b62.webp"
 alt="Cafeteria mit Tischen und Notfallknopf in der 3D Map"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -1185,16 +662,16 @@ Hier steht der Notfallknopf. Wem kannst du vertrauen?
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/hoih.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/3facca8be2c2.webp"
 aria-label="Lager vergrößern"
 >
 <span class="shot space">
 <img
-src="assets/hoih.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/3facca8be2c2.webp"
 alt="Paul, Ben und Leon bei einer Aufgabe im Lager"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -1205,16 +682,16 @@ Beobachte die anderen und erledige deine Aufgaben.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/ii9.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/f028bc9dd989.webp"
 aria-label="Impostor-Rolle vergrößern"
 >
 <span class="shot role">
 <img
-src="assets/ii9.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/f028bc9dd989.webp"
 alt="Rollenanzeige Impostor mit orangefarbenem Astronauten"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -1225,16 +702,16 @@ Als Impostor täuschst du die Crew und bleibst unentdeckt.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/dfghjk.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/dc330e885efe.webp"
 aria-label="Reaktoraufgabe vergrößern"
 >
 <span class="shot mac">
 <img
-src="assets/dfghjk.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/dc330e885efe.webp"
 alt="Reaktor-Sequenz mit vier Feldern zum Merken und Wiederholen"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -1245,16 +722,16 @@ Merke dir die Reihenfolge und wiederhole die Sequenz.
 <figure class="shot-card">
 <a
 class="zoom"
-href="assets/u%cc%88.png"
+href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/7e7833ab9582.webp"
 aria-label="Gemeldeten Fund vergrößern"
 >
 <span class="shot mac">
 <img
-src="assets/u%cc%88.png"
+src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/images/7e7833ab9582.webp"
 alt="Rote Dead Body Reported Animation nach einem gemeldeten Fund"
 loading="lazy"
 decoding="async"
->
+width="1920" height="1200">
 </span>
 </a>
 <figcaption>
@@ -1305,13 +782,15 @@ und kein offizielles Among-Us-Spiel.
 </p>
 </div>
 </section>
-<section class="wrap" aria-labelledby="faq-title">
+<section id="roadmap" class="wrap" aria-labelledby="roadmap-title"><div class="eyebrow">WEITERENTWICKLUNG</div><h2 id="roadmap-title">Was schon da ist. Was kommen könnte.</h2><p>Der aktuelle Stand ist bestätigt. Die nächsten Schritte sind Vorschläge für die Entwicklung – keine angekündigten Versionen oder festen Termine.</p><div class="roadmap-grid"><article class="panel"><div class="stage">VERFÜGBAR</div><h3>0.1 Beta</h3><p>Die veröffentlichte Damiancraft-Version. Für Windows und macOS über GitHub erhältlich.</p></article><article class="panel"><div class="stage idea">VORGESCHLAGEN · ALS NÄCHSTES</div><h3>Stabilität &amp; Feinschliff</h3><p>Fehler sammeln, Laden und Bedienung verbessern und die wichtigsten Probleme zuerst angehen.</p></article><article class="panel"><div class="stage idea">IDEEN · NOCH OHNE TERMIN</div><h3>Mehr Möglichkeiten</h3><p>Neue Blöcke und Spielmechaniken gemeinsam mit dem Feedback der Spieler priorisieren.</p></article></div></section>
+<section id="changelog" class="wrap" aria-labelledby="changelog-title"><div class="eyebrow">TRANSPARENT BLEIBEN</div><h2 id="changelog-title">Was ist neu?</h2><div class="log-list"><article class="log-row"><time datetime="2026-12-06">6. Dezember 2026</time><div><strong>Website-Update vorbereitet</strong><p>Kompakteres Design, Spielvideo, schnellere Bilder, Website-Icon sowie klarere Downloads und Installationshilfen. Die Spieldateien bleiben unverändert.</p></div></article><article class="log-row"><time datetime="2026-11-11">11. November 2026</time><div><strong>Damiancraft 0.1 Beta veröffentlicht</strong><p>Windows-ZIP und Mac-DMG auf GitHub. Im Release wurde kein detailliertes Änderungsprotokoll hinterlegt.</p></div></article></div><p class="file-info"><a href="https://github.com/jpk-hash/damiancraft-downloads/releases">Veröffentlichungen auf GitHub ansehen →</a></p></section>
+<section id="feedback" class="wrap"><div class="feedback-panel"><div><div class="eyebrow">DEINE IDEEN ZÄHLEN</div><h2>Was sollen wir besser machen?</h2><p>Melde einen Fehler oder schlage etwas vor. Nenne bitte Spiel, Browser oder Betriebssystem und die Schritte, mit denen das Problem auftritt.</p></div><a class="btn" href="https://github.com/jpk-hash/damiancraft-downloads/issues/new">FEEDBACK AUF GITHUB ↗</a></div><p class="file-info">Feedback ist öffentlich. Zum Schreiben brauchst du ein GitHub-Konto.</p></section><section class="wrap" aria-labelledby="faq-title">
 <div class="eyebrow">Vor dem Start</div>
 <h2 id="faq-title">Noch eine Frage?</h2>
 <details>
 <summary>Welche Spiele laufen im Browser?</summary>
 <p>
-Damiancity und SUS STATION startest du direkt
+Damiancity, SUS STATION und Subcraftica startest du direkt
 über die Spielbuttons.
 Damiancraft lädst du für Windows oder Mac herunter.
 </p>
@@ -1347,7 +826,7 @@ Beim ersten Start kann das Laden etwas dauern.
 </section>
 </main>
 <footer>
-© 2026 DAMIANCRAFT · Spiele von Damian
+© 2026 DAMIANCRAFT · Spiele von Damian<div class="footer-links"><a href="https://jpk-hash.github.io/damiancraft-downloads/downloads/">Downloads &amp; Installation</a><a href="#roadmap">Roadmap</a><a href="#changelog">Änderungen</a><a href="#feedback">Feedback</a></div>
 <br>
 Mit KI-Unterstützung entwickelt
 <br>
@@ -1363,76 +842,6 @@ Schließen ×
 <div id="viewer-media"></div>
 <p id="viewer-caption"></p>
 </dialog>
-<script>
-    const viewer = document.getElementById('viewer');
-    const media = document.getElementById('viewer-media');
-    const caption = document.getElementById('viewer-caption');
-
-    document.querySelectorAll('a.zoom').forEach(link => {
-      link.addEventListener('click', event => {
-        if (
-          event.button !== 0 ||
-          event.ctrlKey ||
-          event.metaKey ||
-          event.shiftKey ||
-          event.altKey
-        ) {
-          return;
-        }
-
-        if (typeof viewer.showModal !== 'function') {
-          return;
-        }
-
-        event.preventDefault();
-
-        const picture = link.firstElementChild.cloneNode(true);
-
-        const img = picture.matches('img')
-          ? picture
-          : picture.querySelector('img');
-
-        img.loading = 'eager';
-        media.replaceChildren(picture);
-
-        const figcaption = link
-          .closest('figure')
-          .querySelector('figcaption');
-
-        caption.textContent = Array
-          .from(
-            figcaption.childNodes,
-            node => node.textContent.trim()
-          )
-          .filter(Boolean)
-          .join(' ');
-
-        viewer.showModal();
-      });
-    });
-
-    document
-      .getElementById('viewer-close')
-      .addEventListener('click', () => {
-        viewer.close();
-      });
-
-    viewer.addEventListener('click', event => {
-      if (event.target !== viewer) {
-        return;
-      }
-
-      const rect = viewer.getBoundingClientRect();
-
-      if (
-        event.clientX < rect.left ||
-        event.clientX > rect.right ||
-        event.clientY < rect.top ||
-        event.clientY > rect.bottom
-      ) {
-        viewer.close();
-      }
-    });
-  </script>
+<script defer src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/site-v3.js"></script>
 </body>
 </html>

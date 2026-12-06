@@ -1,0 +1,6 @@
+Website refresh prepared 2026-12-06.
+Images: existing images provided on damiancraft.com; same aspect ratios, compressed as WebP.
+Damiancraft video: actual 0.1 Beta game resources from published Windows release, rendered with Godot 4.5.1 movie capture at 24 fps, camera pan in existing game world, no audio. Not a performance benchmark or a staged new game feature. The game downloads were not modified.
+DC favicon: original vector initials mark created for this website.
+Download metadata and SHA-256: release v0.1, checked on 2026-12-06.
+Roadmap: future items are proposals, not committed releases or dates.
