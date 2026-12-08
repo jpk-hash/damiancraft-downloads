@@ -3,7 +3,7 @@ SUBCRAFTICA – STANDALONE BROWSER GAME
 Play: https://jpk-hash.github.io/damiancraft-downloads/subcraftica/
 
 The game runs without Claude, an AI account, API keys or a game server.
-The uploaded gameplay JavaScript is unchanged. Fonts are bundled locally.
+The original gameplay is preserved; rendering now includes an edge-aware resolve and more restrained underwater caustics. Fonts are bundled locally.
 
 HOSTING
 Extract SUBCRAFTICA_WEB.zip. Upload index.html and the assets folder together.

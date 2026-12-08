@@ -1,4 +1,4 @@
-Game: user-provided Subcraftica.html; gameplay JavaScript retained unchanged.
+Game: user-provided Subcraftica.html; gameplay retained; postprocess edge resolve and caustic intensity refined on 2026-12-08.
 Exo 2: https://fonts.google.com/specimen/Exo+2
 Chakra Petch: https://fonts.google.com/specimen/Chakra+Petch
 Font files: downloaded from Google Fonts and bundled unchanged.

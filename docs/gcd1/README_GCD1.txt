@@ -56,7 +56,7 @@ Godot Engine: MIT-Lizenz. Lizenzhinweise liegen im Webexport bei.
 STADT- UND TREFFERUPDATE
 Autoinnenraeume und Lichtknoten werden vorbereitet und wiederverwendet.
 Sechs Ladentypen mit Produkten, kleinen/grossen Innenraeumen und GPS-Verzeichnis im TAB-Menue.
-64 verteilte Autos und 184 Grundbewohner; Fussgaenger bleiben ueberwiegend auf den Gehwegen.
+90 verteilte Autos und 240 Grundbewohner; Fussgaenger bleiben ueberwiegend auf den Gehwegen.
 Kopf-, Koerper- und Beintreffer, kurzer NPC-Knockback und kleine, kurz sichtbare Bluteffekte.
 Fahrzeugtreffer koennen NPCs wegschleudern. Der eigene Hund erhaelt keinen Treffer-Knockback.
 
@@ -95,3 +95,10 @@ Der private Schluessel wird lokal geprueft und nicht an den Raumdienst uebertrag
 
 ARSENAL-UPDATE
 6: Raketenwerfer, 8: RPG, 9: AK 14. Direkt im Ausruestungsmenue und ueber die Zahlentasten verfuegbar. R laedt nach; rechts zielen, links schiessen; AK 14 mit Dauerfeuer. Raketen detonieren an Hindernissen; Waende blockieren Explosionsschaden. Holz-, Metall- und Kunststoffoberflaechen sind unterschiedlich gestaltet. Die AK 14 ist eine fiktive Spielwaffe.
+
+STADT-, SOUND- UND FAHNDUNGSUPDATE (8. Dezember 2026)
+240 Bewohner, 90 Autos, 36 Velos sowie Roller. Velofahrer koennen getroffen werden und fallen physisch vom Velo. Das Velo bleibt stehen.
+Fahndung bis fuenf Sterne, steigende Eskalation bei wiederholten Straftaten, ab Stufe 3 ein Helikopter, ab 4 SWAT-Einheiten und ab 5 zwei Helikopter. Sichtschutz hilft beim Entkommen. Luftunterstuetzung endet mit der Fahndung.
+Sichtbare Raketen mit Triebwerksflamme und begrenztem Rauch-Pool, texturierte Aufprallexplosionen und raeumlicher Explosionssound.
+Neue Sounds fuer Pistole, Gewehre, Schrotflinte, Raketenstart, Explosion, Nachladen, Motor, Fahrzeugaufprall, Schritte und Helikopter. Begrenzte Tonueberlagerung und Master-Limiter.
+Verfeinerte Waffenoberflaechen, Schatten und dezente Farbkorrektur. Grafikprofil Details nutzt 4x MSAA; Schnell bleibt verfuegbar.
