@@ -92,3 +92,6 @@ BESITZER-ANMELDUNG OHNE DATEI
 Einstellungen > Besitzer-Schluessel laden: vollstaendigen kopierten Schluessel direkt einfuegen und Anmelden klicken.
 Eine gespeicherte JSON-Datei ist dafuer nicht mehr erforderlich; die Dateiauswahl bleibt als Alternative erhalten.
 Der private Schluessel wird lokal geprueft und nicht an den Raumdienst uebertragen.
+
+ARSENAL-UPDATE
+6: Raketenwerfer, 8: RPG, 9: AK 14. Direkt im Ausruestungsmenue und ueber die Zahlentasten verfuegbar. R laedt nach; rechts zielen, links schiessen; AK 14 mit Dauerfeuer. Raketen detonieren an Hindernissen; Waende blockieren Explosionsschaden. Holz-, Metall- und Kunststoffoberflaechen sind unterschiedlich gestaltet. Die AK 14 ist eine fiktive Spielwaffe.
