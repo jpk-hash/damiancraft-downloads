@@ -102,3 +102,7 @@ Fahndung bis fuenf Sterne, steigende Eskalation bei wiederholten Straftaten, ab 
 Sichtbare Raketen mit Triebwerksflamme und begrenztem Rauch-Pool, texturierte Aufprallexplosionen und raeumlicher Explosionssound.
 Neue Sounds fuer Pistole, Gewehre, Schrotflinte, Raketenstart, Explosion, Nachladen, Motor, Fahrzeugaufprall, Schritte und Helikopter. Begrenzte Tonueberlagerung und Master-Limiter.
 Verfeinerte Waffenoberflaechen, Schatten und dezente Farbkorrektur. Grafikprofil Details nutzt 4x MSAA; Schnell bleibt verfuegbar.
+
+LEISTUNGSUPDATE (8. Dezember 2026)
+Ferne Fahrzeuge folgen ihren Strassenrouten ohne staendige Kollisionsabfragen; nahe Fahrzeuge behalten volle Physik. Versteckte Fahrzeuge und Personen blockieren nicht unsichtbar. Kuerzere profilabhaengige Verkehrs-Sichtweite, weniger Animationsarbeit in der Ferne, alle Stadtbewohner/Fahrzeuge bleiben erhalten.
+Neue Browser starten im Profil Schnell. Automatische Leistungsanpassung senkt nach anhaltend niedriger Bildrate nur die 3D-Aufloesung, Kantenglaettung, Schatten und Sichtweite; Menues bleiben scharf. Bei dauerhaft freier Leistung wird die Qualitaet schrittweise wiederhergestellt. Im Einstellungsmenue abschaltbar. Bestehende Grafikprofile und Spielstaende bleiben erhalten.
