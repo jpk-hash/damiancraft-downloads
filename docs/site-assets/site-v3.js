@@ -112,3 +112,11 @@ if (film && filmStart) {
     catch { filmStart.hidden = false; }
   });
 }
+
+/* Upgrade the existing Infomaniak homepage without uploading more media there.
+   Other routes and the legacy page stay intact if the portal cannot load. */
+if (/^(www\.)?damiancraft\.com$/.test(location.hostname) && /^\/(index\.html)?$/.test(location.pathname) && !document.querySelector('[data-portal]')) {
+  const portalScript=document.createElement('script');
+  portalScript.src='https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v1.js?v=1';
+  document.head.append(portalScript);
+}

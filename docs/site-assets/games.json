@@ -1,0 +1,110 @@
+{
+  "games": [
+    {
+      "id": "subcraftica",
+      "title": "Subcraftica",
+      "subtitle": "Ein Ozean voller Abenteuer.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
+      "image": "images/beb4d1d6a0cc.webp",
+      "preview": "previews/subcraftica.mp4",
+      "categories": [
+        "abenteuer",
+        "bauen"
+      ],
+      "platform": "browser",
+      "badge": "Abtauchen!",
+      "accent": "#00b6c6",
+      "description": "Tauche in eine fremde Ozeanwelt ein, sammle Rohstoffe und baue deine eigene Unterwasserbasis. Wähle Survival, Creative, Peaceful oder Hardcore.",
+      "controls": "Tastatur und Maus · Die Steuerung findest du im Spiel.",
+      "gallery": [
+        "images/e4c779ea027e.webp",
+        "images/a612975253c6.webp"
+      ]
+    },
+    {
+      "id": "gta7-dog",
+      "title": "GTA 7 · Hundeversion",
+      "subtitle": "Vier Pfoten. Eine ganze Stadt.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/gcd1/",
+      "image": "gta7-dog/front.webp",
+      "preview": "previews/gta7-dog.mp4",
+      "categories": [
+        "action",
+        "abenteuer",
+        "mehrspieler"
+      ],
+      "platform": "browser",
+      "badge": "Auf vier Pfoten",
+      "accent": "#ff865c",
+      "description": "Grand City Dog 1: Erkunde die Stadt als Hund aus der dritten Person. Entdecke Aufträge, Fahrzeuge und Läden oder eröffne ein Online-Revier mit Freunden. Mit Waffen, Verfolgungen und fünf Fahndungsstufen.",
+      "controls": "WASD laufen · Shift rennen · J bellen · G Fahrzeug · Tab Menü · T Chat",
+      "gallery": [
+        "gta7-dog/walk.webp",
+        "gta7-dog/menu.webp"
+      ]
+    },
+    {
+      "id": "sus-station",
+      "title": "3D Among Us",
+      "subtitle": "Wem kannst du vertrauen?",
+      "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
+      "image": "previews/sus-cover.webp",
+      "preview": "previews/sus-station.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Mit Freunden",
+      "accent": "#c2ed68",
+      "description": "SUS STATION: Erledige Aufgaben, finde den Impostor und stimme mit der Crew ab. Spiele solo mit Bots oder teile den Lobby-Code mit deinen Freunden. Mit klassischen Runden und weiteren Spielmodi.",
+      "controls": "WASD bewegen · E benutzen · M Karte · Weitere Tasten im Spiel.",
+      "gallery": [
+        "images/1033a282df47.webp",
+        "images/84d672c82b62.webp"
+      ]
+    },
+    {
+      "id": "damiancraft",
+      "title": "Damiancraft",
+      "subtitle": "Deine Welt. Deine Regeln.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/downloads/",
+      "image": "images/d2f15e15c5d8.webp",
+      "preview": "previews/damiancraft.mp4",
+      "categories": [
+        "bauen",
+        "abenteuer"
+      ],
+      "platform": "download",
+      "badge": "Windows & Mac",
+      "accent": "#a6cd63",
+      "description": "Erkunde Wälder und Berge, entdecke Dimensionen und baue deine eigene Welt. Damiancraft 0.1 Beta ist ein Downloadspiel für Windows und Mac.",
+      "controls": "Für Computer · Installation und Download findest du unten.",
+      "gallery": [
+        "images/98da45682b87.webp",
+        "images/4401ec6c405a.webp"
+      ]
+    },
+    {
+      "id": "gta7-human",
+      "title": "GTA 7 · Menschenversion",
+      "subtitle": "Deine Runde durch die Stadt.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/damiancity/",
+      "image": "gta7/street.webp",
+      "preview": "previews/gta7-human.mp4",
+      "categories": [
+        "action",
+        "abenteuer"
+      ],
+      "platform": "browser",
+      "badge": "Die Menschenversion",
+      "accent": "#b3a1ed",
+      "description": "Die separate Stadtversion mit menschlicher Spielfigur. Erkunde Straßen und Gebäude, probiere Jobs aus und fahre mit Auto oder Velo durch die Stadt.",
+      "controls": "WASD bewegen · E/F benutzen · Tab Stadtmenü",
+      "gallery": [
+        "gta7/jobs.webp",
+        "gta7/tower.webp"
+      ]
+    }
+  ]
+}
