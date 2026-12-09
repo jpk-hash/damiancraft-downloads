@@ -117,6 +117,6 @@ if (film && filmStart) {
    Other routes and the legacy page stay intact if the portal cannot load. */
 if (/^(www\.)?damiancraft\.com$/.test(location.hostname) && /^\/(index\.html)?$/.test(location.pathname) && !document.querySelector('[data-portal]')) {
   const portalScript=document.createElement('script');
-  portalScript.src='https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v1.js?v=1';
+  portalScript.src='https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v2.js?v=2';
   document.head.append(portalScript);
 }
