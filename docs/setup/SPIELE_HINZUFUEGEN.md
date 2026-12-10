@@ -1,10 +1,10 @@
-# Weitere Spiele hinzufügen
+# Weitere Spiele zu Webgames hinzufügen
 
 Die neue Startseite liest ihre Spielkarten aus `docs/site-assets/games.json`. Du brauchst keine neue Karte in HTML zu programmieren.
 
 1. Lege dein fertiges Browserspiel in einem eigenen Ordner an, zum Beispiel `docs/mein-spiel/index.html`. Lade alle dazugehörigen Dateien mit hoch. Bestehende Spieleordner nicht überschreiben.
 2. Lege ein Vorschaubild unter `docs/site-assets/images/` ab. WebP oder JPEG mit etwa 640 × 360 Pixeln reicht für die Karte.
-3. Lege einen kurzen Gameplay-Clip unter `docs/site-assets/previews/` ab. Empfehlung: MP4/H.264, 3–6 Sekunden, ohne Ton, 640 × 360 Pixel, möglichst unter 1 MB.
+3. Lege einen kurzen Gameplay-Clip unter `docs/site-assets/previews/` ab. Empfehlung: MP4/H.264, 3–6 Sekunden, ohne Ton, 30 Bilder pro Sekunde. Für kleine Karten sind 480 × 270 Pixel im H.264-Baseline-Format ausreichend. Eine größere Variante kann zusätzlich unter `previewLarge` verlinkt werden.
 4. Ergänze in der Liste `games` in `docs/site-assets/games.json` einen Eintrag nach dem folgenden Muster. Zwischen den Einträgen muss ein Komma stehen. Die `id` muss neu und eindeutig sein.
 5. Speichere die Änderungen auf GitHub im Branch `main`. Nach erfolgreichem Pages-Deployment die Startseite neu laden. Die neue Karte erscheint automatisch – auch auf der bestehenden Infomaniak-Startseite.
 

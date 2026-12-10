@@ -6,7 +6,7 @@
       "subtitle": "Ein Ozean voller Abenteuer.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
       "image": "images/beb4d1d6a0cc.webp",
-      "preview": "previews/subcraftica.mp4",
+      "preview": "previews-v3/subcraftica.mp4",
       "categories": [
         "abenteuer",
         "bauen"
@@ -19,7 +19,8 @@
       "gallery": [
         "images/e4c779ea027e.webp",
         "images/a612975253c6.webp"
-      ]
+      ],
+      "previewLarge": "previews-v3/subcraftica-large.mp4"
     },
     {
       "id": "gta7-dog",
@@ -27,7 +28,7 @@
       "subtitle": "Vier Pfoten. Eine ganze Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/gcd1/",
       "image": "gta7-dog/front.webp",
-      "preview": "previews/gta7-dog.mp4",
+      "preview": "previews-v3/gta7-dog.mp4",
       "categories": [
         "action",
         "abenteuer",
@@ -49,7 +50,7 @@
       "subtitle": "Wem kannst du vertrauen?",
       "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
       "image": "previews/sus-cover.webp",
-      "preview": "previews/sus-station.mp4",
+      "preview": "previews-v3/sus-station.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -70,7 +71,7 @@
       "subtitle": "Deine Welt. Deine Regeln.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/downloads/",
       "image": "images/d2f15e15c5d8.webp",
-      "preview": "previews/damiancraft.mp4",
+      "preview": "previews-v3/damiancraft.mp4",
       "categories": [
         "bauen",
         "abenteuer"
@@ -91,7 +92,7 @@
       "subtitle": "Deine Runde durch die Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/damiancity/",
       "image": "gta7/street.webp",
-      "preview": "previews/gta7-human.mp4",
+      "preview": "previews-v3/gta7-human.mp4",
       "categories": [
         "action",
         "abenteuer"
