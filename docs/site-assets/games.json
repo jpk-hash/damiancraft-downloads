@@ -23,6 +23,49 @@
       "previewLarge": "previews-v3/subcraftica-large.mp4"
     },
     {
+      "id": "worldglitch",
+      "title": "WORLDGLITCH",
+      "subtitle": "Die Welt spielt nach neuen Regeln.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/worldglitch/",
+      "image": "new-games/worldglitch-cover.webp",
+      "preview": "new-games/worldglitch-preview.mp4",
+      "categories": [
+        "abenteuer",
+        "bauen",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Neu · Solo",
+      "accent": "#34d8e4",
+      "description": "Erkunde eine fremde Welt, sammle Rohstoffe, baue eine Basis und überlebe ihre Reality Glitches. Wähle Survival, Creative oder weitere Spielmodi. Auf Webgames läuft die Solo-Version; Multiplayer benötigt einen separat laufenden Spielserver.",
+      "controls": "WASD bewegen · Maus umsehen · E benutzen · Tab Inventar und Crafting",
+      "gallery": [
+        "new-games/worldglitch-gameplay.webp",
+        "new-games/worldglitch-menu.webp"
+      ]
+    },
+    {
+      "id": "aftershift",
+      "title": "AFTERSHIFT",
+      "subtitle": "Die Stadt verändert sich um Mitternacht.",
+      "url": "https://aftershift-field-build.valiantglobe.chatgpt.site/?webgames=1",
+      "image": "new-games/aftershift-cover.webp",
+      "preview": "new-games/aftershift-preview.mp4",
+      "categories": [
+        "abenteuer",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Neu · Solo",
+      "accent": "#ed794d",
+      "description": "Erkunde eine Stadt am Rand des Zusammenbruchs, sammle Vorräte und folge den Funksignalen. Bereite dich auf Mitternacht vor und finde einen Weg hinaus. Die verlinkte Browserversion ist ein Solo-Spiel.",
+      "controls": "Tastatur und Maus · Die Tastenbelegung findest du unter Controls im Spiel.",
+      "gallery": [
+        "new-games/aftershift-gameplay.webp",
+        "new-games/aftershift-menu.webp"
+      ]
+    },
+    {
       "id": "gta7-dog",
       "title": "GTA 7 · Hundeversion",
       "subtitle": "Vier Pfoten. Eine ganze Stadt.",
