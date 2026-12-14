@@ -6,7 +6,7 @@
       "subtitle": "Ein Ozean voller Abenteuer.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
       "image": "images/beb4d1d6a0cc.webp",
-      "preview": "previews-v3/subcraftica.mp4",
+      "preview": "previews-v4/subcraftica.mp4",
       "categories": [
         "abenteuer",
         "bauen"
@@ -20,15 +20,15 @@
         "images/e4c779ea027e.webp",
         "images/a612975253c6.webp"
       ],
-      "previewLarge": "previews-v3/subcraftica-large.mp4"
+      "previewLarge": "previews-v4/subcraftica-large.mp4"
     },
     {
       "id": "worldglitch",
       "title": "WORLDGLITCH",
       "subtitle": "Die Welt spielt nach neuen Regeln.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/worldglitch/",
-      "image": "new-games/worldglitch-cover.webp",
-      "preview": "new-games/worldglitch-preview.mp4",
+      "image": "logos-v1/worldglitch.webp",
+      "preview": "previews-v4/worldglitch.mp4",
       "categories": [
         "abenteuer",
         "bauen",
@@ -49,8 +49,8 @@
       "title": "AFTERSHIFT",
       "subtitle": "Die Stadt verändert sich um Mitternacht.",
       "url": "https://aftershift-field-build.valiantglobe.chatgpt.site/?webgames=1",
-      "image": "new-games/aftershift-cover.webp",
-      "preview": "new-games/aftershift-preview.mp4",
+      "image": "logos-v1/aftershift.webp",
+      "preview": "previews-v4/aftershift.mp4",
       "categories": [
         "abenteuer",
         "action"
@@ -70,8 +70,8 @@
       "title": "GTA 7 · Hundeversion",
       "subtitle": "Vier Pfoten. Eine ganze Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/gcd1/",
-      "image": "gta7-dog/front.webp",
-      "preview": "previews-v3/gta7-dog.mp4",
+      "image": "logos-v1/gta7-dog.webp",
+      "preview": "previews-v4/gta7-dog.mp4",
       "categories": [
         "action",
         "abenteuer",
@@ -92,8 +92,8 @@
       "title": "3D Among Us",
       "subtitle": "Wem kannst du vertrauen?",
       "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
-      "image": "previews/sus-cover.webp",
-      "preview": "previews-v3/sus-station.mp4",
+      "image": "logos-v1/sus-station.webp",
+      "preview": "previews-v4/sus-station.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -113,8 +113,8 @@
       "title": "Damiancraft",
       "subtitle": "Deine Welt. Deine Regeln.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/downloads/",
-      "image": "images/d2f15e15c5d8.webp",
-      "preview": "previews-v3/damiancraft.mp4",
+      "image": "logos-v1/damiancraft.webp",
+      "preview": "previews-v4/damiancraft.mp4",
       "categories": [
         "bauen",
         "abenteuer"
@@ -134,8 +134,8 @@
       "title": "GTA 7 · Menschenversion",
       "subtitle": "Deine Runde durch die Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/damiancity/",
-      "image": "gta7/street.webp",
-      "preview": "previews-v3/gta7-human.mp4",
+      "image": "logos-v1/gta7-human.webp",
+      "preview": "previews-v4/gta7-human.mp4",
       "categories": [
         "action",
         "abenteuer"
