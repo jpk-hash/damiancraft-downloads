@@ -55,3 +55,22 @@ or promise of runtime game performance. Silent previews use H.264 Baseline, no B
 short GOPs, faststart and a short loop blend. The 24-second trailer uses real gameplay
 only, cuts at bass transients, and the unchanged licensed Phonk by APALONBeats soundtrack
 from phonk-edit-v6.mp4 (source and license above). Illustrated logos are not gameplay.
+
+2026-12-15 — Fang mich! and Revolut support
+Fang mich! supplied by the owner as Fang-mich.zip; original ZIP is preserved in
+/fang-mich/Fang-mich.zip. Published HTML differs only in two relative download URLs.
+Embedded three.js, PeerJS, font and other license notices are retained in the HTML.
+The logo in logos-v1/fang-mich.webp is an original AI-generated title illustration,
+not a screenshot. fang-mich-media/menu.webp is an actual menu screenshot;
+fang-mich-media/gameplay.webp and the silent preview are in-engine recordings of
+an actual solo round with five bots. A recording-only camera follows a bot;
+production gameplay and graphics code are unchanged. The updated v5 trailer includes
+all eight games and retains the same licensed Phonk by APALONBeats audio.
+Solo was verified in a browser. A PeerJS room could be created; a second browser
+could not complete the direct connection in this Cloud environment. Public online
+play depends on PeerJS/WebRTC and the players' networks; no dedicated game server
+is deployed on GitHub Pages. The owner's original server package is downloadable.
+
+Donation destination explicitly provided by the owner: https://revolut.me/juliok8s.
+The website only links to this public Revolut page in a new tab; it neither collects
+payment details nor performs a transfer. No amount is prefilled.

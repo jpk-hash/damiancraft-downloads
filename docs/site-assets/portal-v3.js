@@ -8,7 +8,7 @@ if(!document.querySelector('[data-portal]')){
  try{
   const response=await fetch('https://jpk-hash.github.io/damiancraft-downloads/setup/damiancraft-modern.html',{cache:'no-cache'});if(!response.ok)return;
   const page=new DOMParser().parseFromString(await response.text(),'text/html');if(!page.body.matches('[data-portal]'))return;
-  const css=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v3.css?v=4';
+  const css=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v3.css?v=7';
   await new Promise((resolve,reject)=>{css.onload=resolve;css.onerror=reject;document.head.append(css)});
   page.body.querySelectorAll('script').forEach(s=>s.remove());
   document.head.querySelectorAll('style,link[rel=stylesheet]').forEach(n=>{if(n!==css)n.remove()});
@@ -120,10 +120,10 @@ document.addEventListener('click',e=>{
 });
 $('#surprise').addEventListener('click',()=>{const choices=filtered().filter(g=>g.platform==='browser');if(!choices.length)return;const g=choices[Math.floor(Math.random()*choices.length)];remember(g);location.assign(g.url)});
 $('#clear-recent').addEventListener('click',()=>{recent=[];save('recent',[]);renderRecent();toast('Verlauf auf diesem Gerät gelöscht')});
-$('#show-trailer').addEventListener('click',()=>open(`<video class="dialog-trailer" controls playsinline preload="metadata" poster="${BASE}webgames-trailer-v4-poster.webp" src="${BASE}webgames-trailer-v4.mp4"></video><div class="dialog-body"><h2 id="dialog-title">Webgames · Der Trailer</h2><p>Neue Spielszenen, saubere Cuts und Phonk. Sieben Spiele in 24 Sekunden.</p><p><small>Musik: „Phonk“ von APALONBeats · <a href="https://pixabay.com/music/phonk-phonk-633765/" target="_blank" rel="noopener noreferrer">Quelle & Lizenz</a></small></p></div>`));
+$('#show-trailer').addEventListener('click',()=>open(`<video class="dialog-trailer" controls playsinline preload="metadata" poster="${BASE}webgames-trailer-v5-poster.webp" src="${BASE}webgames-trailer-v5.mp4"></video><div class="dialog-body"><h2 id="dialog-title">Webgames · Der Trailer</h2><p>Neue Spielszenen, saubere Cuts und Phonk. Acht Spiele in 24 Sekunden.</p><p><small>Musik: „Phonk“ von APALONBeats · <a href="https://pixabay.com/music/phonk-phonk-633765/" target="_blank" rel="noopener noreferrer">Quelle & Lizenz</a></small></p></div>`));
 $('#privacy-button').addEventListener('click',()=>open('<div class="dialog-body" style="padding-top:38px"><h2 id="dialog-title">Bleibt auf deinem Gerät.</h2><p>Die Merkliste und deine zuletzt geöffneten Spiele werden nur im lokalen Speicher dieses Browsers gespeichert. Dafür brauchst du kein Konto.</p><p>Spielstände gehören zum jeweiligen Spiel. Online-Spiele und externe Zahlungsanbieter können eigene Dienste verwenden. Videovorschauen laufen ohne Ton und laden erst, wenn du sie anforderst.</p><button class="primary-button" id="clear-local">Merkliste & Verlauf löschen</button></div>'));
 content.addEventListener('click',e=>{if(e.target.closest('#clear-local')){favorites.clear();recent=[];save('favorites',[]);save('recent',[]);render();dialog.close();toast('Merkliste und Verlauf gelöscht. Spielstände bleiben erhalten.')}});
 function hashRoute(){const map={'#amongus':'sus-station','#bankingcity':'gta7-dog','#damiancraft':'damiancraft','#subcraftica-details':'subcraftica','#worldglitch':'worldglitch','#aftershift':'aftershift'};if(location.hash==='#download')downloads();else if(map[location.hash]){const g=games.find(g=>g.id===map[location.hash]);if(g)showGame(g)}}
 window.addEventListener('hashchange',hashRoute);render();hashRoute();document.body.dataset.catalogReady='1';
-try{const response=await fetch(BASE+'support-config.json',{cache:'no-store'});if(response.ok){const config=await response.json(),url=safeURL(config.url);if(url){$('#support-button').href=url;$('#support').hidden=false}}}catch{}
+try{const response=await fetch(BASE+'support-config.json',{cache:'no-store'});if(response.ok){const config=await response.json(),url=safeURL(config.url);if(url){$('#support-button').href=url;if(typeof config.label==='string'&&config.label.length<=60)$('#support-button').textContent=config.label;$('#support').hidden=false}}}catch{}
 })().catch(()=>{});

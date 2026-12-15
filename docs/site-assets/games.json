@@ -23,6 +23,27 @@
       "previewLarge": "previews-v4/subcraftica-large.mp4"
     },
     {
+      "id": "fang-mich",
+      "title": "Fang mich!",
+      "subtitle": "Sechs Enten. Eine wilde Verfolgung.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/fang-mich/",
+      "image": "logos-v1/fang-mich.webp",
+      "preview": "previews-v4/fang-mich.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Neu · Entenjagd",
+      "accent": "#f5bd36",
+      "description": "Lauf als Ente vor dem Fänger davon und weiche im letzten Moment aus. Entdecke drei 50 × 50 Meter große Welten und spiele 60-Sekunden-Runden allein gegen ein bis fünf Bots. Online können bis zu sechs Enten per Raumcode zusammenspielen; dafür wird eine direkte WebRTC-Verbindung über PeerJS benötigt.",
+      "controls": "WASD laufen · Shift sprinten · Leertaste springen · E Schub · L Maus fixieren · Auch mit Touch-Steuerung.",
+      "gallery": [
+        "fang-mich-media/gameplay.webp",
+        "fang-mich-media/menu.webp"
+      ]
+    },
+    {
       "id": "worldglitch",
       "title": "WORLDGLITCH",
       "subtitle": "Die Welt spielt nach neuen Regeln.",

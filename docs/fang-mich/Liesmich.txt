@@ -1,0 +1,34 @@
+FANG MICH!   /   CATCH ME!
+
+Deutsch
+
+Öffne index.html in einem aktuellen Browser. Wähle eine der drei 50 × 50 m großen Welten und unter „Solo spielen“ einen bis fünf Bots. In einem Online-Raum kann der Gastgeber die freien Plätze mit Bots auffüllen. Insgesamt spielen bis zu sechs Enten mit.
+
+Mit WASD läufst du, mit Shift sprintest du, mit der Leertaste springst du und mit E bekommst du einen Schub. Ein Klick ins Spiel oder L fixiert die Maus. Esc gibt sie wieder frei. Blockiert eine Vorschau die Sperre, öffne das Spiel in einem eigenen Browser-Tab. Ohne Sperre kannst du die Kamera durch Mausbewegung steuern und am Bildrand weiterdrehen. Weiche dem Fänger im letzten Moment seitlich aus. Rennt er knapp vorbei, sieht er „GA SCHLAFÄ“. Bei einem Bot erscheint der Text über seinem Kopf.
+
+Für ein direktes Onlinespiel öffnet jeder dieselbe Spieldatei auf dem eigenen Gerät.
+Wählt „Online spielen“. Eine Person klickt auf „Raum erstellen“, alle anderen geben den sechsstelligen Raumcode ein. Der Gastgeber wählt vorher die Welt und startet die Runde. Lasst den Tab geöffnet. Teilt den Code nur mit Freunden. Für den Verbindungsaufbau verwendet das Spiel PeerJS und WebRTC.
+
+Eigener Server im gleichen WLAN
+1. Installiere Node.js 20 oder neuer auf dem Computer, der das Spiel bereitstellt.
+2. Öffne im entpackten Ordner ein Terminal und starte „node server.cjs“.
+3. Öffne http://localhost:3000 im Browser. Im selben WLAN nutzen Gäste die lokale IPv4-Adresse des Computers, z. B. http://192.168.1.20:3000.
+4. Alle öffnen das Spiel über diesen Server. Klickt auf „Online spielen“. Der Raumcode beginnt für diese Serverräume mit 0. Mit Strg+C beendest du den Server.
+
+Für das Spiel über einen eigenen HTTPS-Server muss auch der WebSocket-Pfad /raum erreichbar sein. Der mitgelieferte Server ist für private Spielrunden ausgelegt. Für die lokale Version sind keine weiteren Paketinstallationen nötig.
+
+English
+
+Open index.html in a current browser. Choose a 50 × 50 m world and select one to five bots under Play solo. Online hosts can fill unused slots with bots, up to six ducks total.
+
+Use WASD to move, Shift to sprint, Space to jump and E to dash. Click the game or press L to lock the mouse. Press Esc to release it. If a preview blocks pointer lock, open the game in a new browser tab. Without lock, move the mouse to look around and keep turning at the edge. Dodge sideways at the last second. When the tagger runs past you, they see “GA SCHLAFÄ”. If a bot misses you, the message appears over its head.
+
+To play online directly, everyone opens a copy of the game file on their own device. Choose Play online. One player creates the room and shares the six-digit code. The others enter the code and join. The host chooses the world before creating the room and starts the match. Keep the tab open. Only share the code with friends. The game uses PeerJS and WebRTC for direct connections.
+
+Hosting on the same Wi-Fi
+1. Install Node.js 20 or newer on one computer.
+2. Open a terminal in the extracted folder and run node server.cjs
+3. Open http://localhost:3000 on that computer. Other devices use the computer's local IPv4 address, e.g. http://192.168.1.20:3000.
+4. Everyone opens the game through this server and chooses Play online. Server rooms use codes starting with 0. Stop the server with Ctrl+C.
+
+If using your own HTTPS server, enable WebSockets for /raum. This server is designed for private matches. No extra packages are needed.
