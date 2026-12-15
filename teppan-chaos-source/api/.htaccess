@@ -1,0 +1,26 @@
+# Teppan Chaos API - optional hardening (the API works without mod_rewrite).
+Options -Indexes
+
+# Deny sensitive files
+<FilesMatch "(^config\.php$|^config\.sample\.php$|\.sqlite.*$|\.sql$|\.sh$|\.md$|^\.)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Some CGI/FastCGI setups strip the Authorization header; pass it through.
+<IfModule mod_setenvif.c>
+    SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+</IfModule>
+
+# Deny lib/, data/ and tests/ directories
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(lib|data|tests)(/|$) - [F,L]
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+</IfModule>

@@ -6,6 +6,7 @@ Die bisherigen Damiancraft-Downloads bleiben unter [Releases](https://github.com
 
 - [GTA 7 V20](https://jpk-hash.github.io/damiancraft-downloads/damiancity/): bisheriges Stadtspiel.
 - [Grand City Dog 1 / GCD 1](https://jpk-hash.github.io/damiancraft-downloads/gcd1/): eigenständige Hundeversion in dritter Person.
+- [Teppan Chaos](https://jpk-hash.github.io/damiancraft-downloads/teppan-chaos/): chaotisches 3D-Koch- und Trollspiel in der Ego-Sicht, auf Handy, Tablet und Computer. Einrichtung von Konten und Multiplayer: [`docs/setup/TEPPAN_CHAOS.md`](docs/setup/TEPPAN_CHAOS.md).
 - [Subcraftica](https://jpk-hash.github.io/damiancraft-downloads/subcraftica/): Unterwasser-Survival mit Crafting, Erkundung und Habitatbau.
 - [Alle Spiele](https://jpk-hash.github.io/damiancraft-downloads/).
 

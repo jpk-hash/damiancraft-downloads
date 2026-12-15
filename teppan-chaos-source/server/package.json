@@ -1,0 +1,19 @@
+{
+  "name": "teppan-chaos-server",
+  "version": "1.0.0",
+  "description": "Server-authoritative multiplayer server for Teppan Chaos (rooms, 30 Hz sim, 10 Hz snapshots).",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "ISC"
+}
