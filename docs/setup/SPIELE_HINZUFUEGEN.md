@@ -39,3 +39,8 @@ Für eine vollständige Umstellung, einschließlich der statischen HTML-Inhalte 
 ## Spenden
 
 Der Spendenbereich bleibt verborgen, bis ein öffentlicher HTTPS-Zahlungslink des Eigentümers in `docs/site-assets/support-config.json` hinterlegt ist. Niemals Passwörter, private Schlüssel oder Kontozugangsdaten in den Katalog schreiben.
+
+Mit `"featured": true` kann genau ein Spiel als hervorgehobenes Titelspiel markiert werden.
+Es bekommt auf kleinen Bildschirmen die breite erste Karte. Ohne diese Angabe bleibt
+Subcraftica das Titelspiel. Der goldene Spendenlink in der festen oberen Leiste
+und der Spendenbereich verwenden denselben freigegebenen Revolut-Link.

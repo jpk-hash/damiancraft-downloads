@@ -74,3 +74,15 @@ is deployed on GitHub Pages. The owner's original server package is downloadable
 Donation destination explicitly provided by the owner: https://revolut.me/juliok8s.
 The website only links to this public Revolut page in a new tab; it neither collects
 payment details nor performs a transfer. No amount is prefilled.
+
+2026-12-15 — Teppan Chaos and more visible donations
+Static Teppan Chaos game and its screenshots/preview clips supplied by the owner on
+branch claude/teppan-chaos, commit 568128b0c896cf351307e580a2f039525651baf4.
+Runtime files are preserved unchanged; vendored three.js MIT notices are retained.
+Original full source, optional account API, multiplayer server and tests remain on
+that branch. This publication deploys the static solo/bot game, not those services.
+logos-v1/teppan-chaos.webp is an original AI-generated title illustration; it is not
+a gameplay screenshot. The gallery and preview clips are the supplied gameplay media.
+The gold sticky-header donation button and the existing support panel both lead to
+the owner's approved Revolut URL, https://revolut.me/juliok8s. No payment is performed
+by the website or by this update. Existing games and their saves are retained.

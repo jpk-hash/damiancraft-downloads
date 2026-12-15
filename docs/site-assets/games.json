@@ -1,6 +1,28 @@
 {
   "games": [
     {
+      "id": "teppan-chaos",
+      "title": "Teppan Chaos",
+      "subtitle": "Kochen. Servieren. Trollen.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/teppan-chaos/",
+      "image": "logos-v1/teppan-chaos.webp",
+      "preview": "previews/teppan-chaos.mp4",
+      "categories": [
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Neu · Chaos",
+      "accent": "#ff7a2f",
+      "description": "Du bist Chef am heißen Teppan-Grill! Die Gäste sagen dir, was sie wollen – du brutzelst, wendest und servierst. Oder du trollst sie: Essen werfen, mit dem Pfannenwender klatschen, Soße spritzen und den Zwiebel-Vulkan zünden. Ein Tag dauert rund 6 Minuten. In der Ego-Sicht, mit Bot-Köchen, Münzen und Shop für Hüte und Pfannenwender. Läuft auf Handy, Tablet und Computer, auf Deutsch und Englisch.",
+      "controls": "Tippen/Klicken kochen · Ziehen werfen und servieren · Q W E R Trolle · 1–8 Zutaten · V Kamera",
+      "gallery": [
+        "images/teppan-chaos-gameplay.webp",
+        "images/teppan-chaos-handy.webp"
+      ],
+      "previewLarge": "previews/teppan-chaos-large.mp4",
+      "featured": true
+    },
+    {
       "id": "subcraftica",
       "title": "Subcraftica",
       "subtitle": "Ein Ozean voller Abenteuer.",
