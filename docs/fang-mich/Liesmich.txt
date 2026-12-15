@@ -2,9 +2,14 @@ FANG MICH!   /   CATCH ME!
 
 Deutsch
 
-Öffne index.html in einem aktuellen Browser. Wähle eine der drei 50 × 50 m großen Welten und unter „Solo spielen“ einen bis fünf Bots. In einem Online-Raum kann der Gastgeber die freien Plätze mit Bots auffüllen. Insgesamt spielen bis zu sechs Enten mit.
+Öffne index.html in einem aktuellen Browser. Wähle eine der sechs 50 × 50 m großen Welten und unter „Solo spielen“ einen bis fünf Bots. In einem Online-Raum kann der Gastgeber die freien Plätze mit Bots auffüllen. Insgesamt spielen bis zu sechs Enten mit.
 
 Mit WASD läufst du, mit Shift sprintest du, mit der Leertaste springst du und mit E bekommst du einen Schub. Ein Klick ins Spiel oder L fixiert die Maus. Esc gibt sie wieder frei. Blockiert eine Vorschau die Sperre, öffne das Spiel in einem eigenen Browser-Tab. Ohne Sperre kannst du die Kamera durch Mausbewegung steuern und am Bildrand weiterdrehen. Weiche dem Fänger im letzten Moment seitlich aus. Rennt er knapp vorbei, sieht er „GA SCHLAFÄ“. Bei einem Bot erscheint der Text über seinem Kopf.
+
+Parkour und Belohnungen
+Drücke zweimal die Leertaste für einen Doppelsprung. Mit C rutschst du in Laufrichtung. Spring neben einer Wand mit Pfeilen hoch und laufe parallel zu ihr. Spring beim Wallrun noch einmal, um dich abzustoßen. Beim „Ankle Breaker“ läuft das Spiel kurz in Zeitlupe und du hörst einen Sound, wenn der Ton an ist.
+
+Für abgeschlossene Runden erhältst du XP und Münzen. Alle 100 XP steigst du ein Level auf. Öffne „Skins“, um Farben, Accessoires und Erfolge anzusehen. Der Spielstand liegt im aktuellen Browser. Beim Wechsel zwischen der Webseite und der heruntergeladenen Datei wird er nicht übertragen. Im privaten Modus kann er beim Schließen des Browsers verloren gehen.
 
 Für ein direktes Onlinespiel öffnet jeder dieselbe Spieldatei auf dem eigenen Gerät.
 Wählt „Online spielen“. Eine Person klickt auf „Raum erstellen“, alle anderen geben den sechsstelligen Raumcode ein. Der Gastgeber wählt vorher die Welt und startet die Runde. Lasst den Tab geöffnet. Teilt den Code nur mit Freunden. Für den Verbindungsaufbau verwendet das Spiel PeerJS und WebRTC.
@@ -19,9 +24,14 @@ Für das Spiel über einen eigenen HTTPS-Server muss auch der WebSocket-Pfad /ra
 
 English
 
-Open index.html in a current browser. Choose a 50 × 50 m world and select one to five bots under Play solo. Online hosts can fill unused slots with bots, up to six ducks total.
+Open index.html in a current browser. Choose one of six 50 × 50 m worlds and select one to five bots under Play solo. Online hosts can fill unused slots with bots, up to six ducks total.
 
 Use WASD to move, Shift to sprint, Space to jump and E to dash. Click the game or press L to lock the mouse. Press Esc to release it. If a preview blocks pointer lock, open the game in a new browser tab. Without lock, move the mouse to look around and keep turning at the edge. Dodge sideways at the last second. When the tagger runs past you, they see “GA SCHLAFÄ”. If a bot misses you, the message appears over its head.
+
+Parkour and rewards
+Press Space twice to double jump. Press C to slide. Jump alongside a wall marked with arrows and move parallel to it. Jump again to kick off the wall. An ankle breaker triggers brief slow motion and an audio cue when sound is enabled.
+
+Finish rounds for XP and coins. Every 100 XP grants a level. Choose Skins to see colours, accessories and achievements. Progress is saved locally in your browser. It does not transfer between the website and the downloaded file. Private browsing may clear it when you exit.
 
 To play online directly, everyone opens a copy of the game file on their own device. Choose Play online. One player creates the room and shares the six-digit code. The others enter the code and join. The host chooses the world before creating the room and starts the match. Keep the tab open. Only share the code with friends. The game uses PeerJS and WebRTC for direct connections.
 

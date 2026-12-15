@@ -48,7 +48,7 @@
       "id": "fang-mich",
       "title": "Fang mich!",
       "subtitle": "Sechs Enten. Eine wilde Verfolgung.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/fang-mich/",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/fang-mich/?v=2",
       "image": "logos-v1/fang-mich.webp",
       "preview": "previews-v4/fang-mich.mp4",
       "categories": [
@@ -56,10 +56,10 @@
         "action"
       ],
       "platform": "browser",
-      "badge": "Neu · Entenjagd",
+      "badge": "Update · 6 Welten",
       "accent": "#f5bd36",
-      "description": "Lauf als Ente vor dem Fänger davon und weiche im letzten Moment aus. Entdecke drei 50 × 50 Meter große Welten und spiele 60-Sekunden-Runden allein gegen ein bis fünf Bots. Online können bis zu sechs Enten per Raumcode zusammenspielen; dafür wird eine direkte WebRTC-Verbindung über PeerJS benötigt.",
-      "controls": "WASD laufen · Shift sprinten · Leertaste springen · E Schub · L Maus fixieren · Auch mit Touch-Steuerung.",
+      "description": "Lauf als Ente vor dem Fänger davon und weiche im letzten Moment aus. Entdecke sechs 50 × 50 Meter große Welten: Entenpark, Süßigkeitenland, Mondstation, Schule, Wasserpark und Riesenschlafzimmer. Nutze Doppelsprung, Rutschen und Wallruns. Verdiene in 60-Sekunden-Runden XP und Münzen und schalte Skins, Zubehör und Erfolge frei. Solo mit ein bis fünf Bots; online bis zu sechs Enten per PeerJS/WebRTC, abhängig von der Netzwerkverbindung. Fortschritt wird lokal im Browser gespeichert.",
+      "controls": "WASD laufen · Shift sprinten · Leertaste doppelt: Doppelsprung · C rutschen · E Schub · L Maus fixieren · Touch-Steuerung verfügbar.",
       "gallery": [
         "fang-mich-media/gameplay.webp",
         "fang-mich-media/menu.webp"

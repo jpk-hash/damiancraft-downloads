@@ -86,3 +86,15 @@ a gameplay screenshot. The gallery and preview clips are the supplied gameplay m
 The gold sticky-header donation button and the existing support panel both lead to
 the owner's approved Revolut URL, https://revolut.me/juliok8s. No payment is performed
 by the website or by this update. Existing games and their saves are retained.
+
+2026-12-15 — Fang mich! update supplied as Fang-mich(1).zip
+The new original archive replaces /fang-mich/Fang-mich.zip without changing its public
+filename. The provided HTML and Liesmich are updated. Only the same two hosting links
+(/download and /server.zip) are adapted to relative GitHub Pages URLs. Embedded license
+notices are retained. The game now contains six maps, double jump, sliding, wallrunning,
+XP, coins, skins and achievements. The catalog description and controls reflect this.
+The launch URL gains ?v=2 so players open the updated HTML; storage stays on the same
+origin. Existing language and bot-count preference keys remain. The new progress key
+is fangmich-profile-v2. Desktop tests covered six map names, double jump, sliding,
+round rewards and profile persistence. This update does not deploy an online server.
+Touch verification also confirmed the new slide button and two-tap jump input.

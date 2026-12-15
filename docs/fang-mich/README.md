@@ -3,7 +3,7 @@
 3D-Entenfangspiel aus dem vom Eigentümer bereitgestellten Archiv `Fang-mich.zip`.
 
 - Im Browser: `https://jpk-hash.github.io/damiancraft-downloads/fang-mich/`
-- Solo: drei Welten, ein bis fünf Bots, Runden von 60 Sekunden.
+- Solo: sechs Welten, ein bis fünf Bots, Runden von 60 Sekunden.
 - Online: direkte PeerJS/WebRTC-Verbindungen mit bis zu sechs Spielern. Benötigt
   einen erreichbaren PeerJS-Signalisierungsdienst und eine Netzwerkverbindung,
   die WebRTC zulässt. GitHub Pages führt keinen eigenen WebSocket-Spielserver aus.
@@ -17,7 +17,19 @@ damit sie innerhalb des GitHub-Pages-Unterordners funktionieren.
 
 ## Prüfung
 
-Solo wurde im Browser mit sechs Enten (fünf Bots) gespielt. Ein PeerJS-Raum konnte
+Die vorherige Version wurde im Browser mit sechs Enten (fünf Bots) gespielt. Ein PeerJS-Raum konnte
 angelegt werden; der Beitritt eines zweiten Browsers ließ sich in der Cloud-
 Testumgebung nicht bestätigen. Daher ist die direkte Online-Verbindung hier nicht
 als erfolgreich getestet ausgewiesen. Es wurde kein eigener Server veröffentlicht.
+
+## Update: sechs Welten und Parkour
+
+Aktualisiert aus dem vom Eigentümer bereitgestellten Archiv `Fang-mich(1).zip`.
+Es ergänzt drei Welten, Doppelsprung, Rutschen, Wallruns und lokale XP, Münzen,
+Skins und Erfolge. Das aktuelle Originalarchiv ist unter dem bisherigen Downloadnamen
+`Fang-mich.zip` erreichbar. Die Spieladresse und vorhandene Browsereinstellungen bleiben
+erhalten; das neue Profil wird unter `fangmich-profile-v2` im selben Browser gespeichert.
+
+Geprüft in dieser Version: Auswahl aller sechs Welten, Doppelsprung und Rutschen
+über Tastatur und Touch-Buttons, Rundenergebnis mit XP/Münzen sowie Speichern und
+Neuladen des Profils. Sprache und Bot-Auswahl werden weiterhin berücksichtigt.
