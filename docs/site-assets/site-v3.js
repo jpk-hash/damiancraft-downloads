@@ -1,8 +1,15 @@
-
-    const viewer = document.getElementById('viewer');
+/* Mount the portal before enabling legacy-page interactions. The head stylesheet
+   supplies the pre-paint loading view; this script handles completion and failure. */
+(()=>{'use strict';
+const root=document.documentElement;
+function enhanceLegacy(){
+ if(root.dataset.webgamesLegacyReady)return;
+ root.dataset.webgamesLegacyReady='1';
+const viewer = document.getElementById('viewer');
     const media = document.getElementById('viewer-media');
     const caption = document.getElementById('viewer-caption');
 
+    if (viewer && media && caption) {
     document.querySelectorAll('a.zoom').forEach(link => {
       link.addEventListener('click', event => {
         if (
@@ -69,6 +76,8 @@
       }
     });
 
+    }
+
 // Progressive enhancement: the complete page also works without JavaScript.
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 if ('IntersectionObserver' in window && !reduceMotion.matches) {
@@ -112,11 +121,25 @@ if (film && filmStart) {
     catch { filmStart.hidden = false; }
   });
 }
-
-/* Upgrade the existing Infomaniak homepage without uploading more media there.
-   Other routes and the legacy page stay intact if the portal cannot load. */
-if (/^(www\.)?damiancraft\.com$/.test(location.hostname) && /^\/(index\.html)?$/.test(location.pathname) && !document.querySelector('[data-portal]')) {
-  const portalScript=document.createElement('script');
-  portalScript.src='https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v3.js?v=9';
-  document.head.append(portalScript);
 }
+const homepage=/^(www\.)?damiancraft\.com$/.test(location.hostname)&&/^\/(index\.html)?$/.test(location.pathname);
+if(document.querySelector('[data-portal]'))return;
+if(!homepage){root.dataset.portalFallback='1';enhanceLegacy();return;}
+if(root.dataset.portalLoading==='1')return;
+root.dataset.portalLoading='1';document.body.setAttribute('aria-busy','true');
+let settled=false,watchdog;
+const clean=()=>{clearTimeout(watchdog);document.removeEventListener('webgames:portal-mounted',mounted);document.removeEventListener('webgames:portal-failed',failed);root.removeAttribute('data-portal-loading');document.body.removeAttribute('aria-busy')};
+function mounted(){if(settled)return;settled=true;clean();root.removeAttribute('data-portal-fallback')}
+function failed(){
+ if(settled)return;
+ if(document.querySelector('body[data-portal]')){mounted();return}
+ settled=true;clean();root.dataset.portalFallback='1';enhanceLegacy();
+}
+document.addEventListener('webgames:portal-mounted',mounted);
+document.addEventListener('webgames:portal-failed',failed);
+watchdog=setTimeout(failed,10000);
+const script=document.createElement('script');
+script.src='https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v3.js?v=10';
+script.onerror=failed;
+document.head.append(script);
+})();

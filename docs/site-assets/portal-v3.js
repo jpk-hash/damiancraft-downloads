@@ -5,18 +5,21 @@ const asset=p=>new URL(p,BASE).href;
 const safeURL=s=>{try{const u=new URL(s);return u.protocol==='https:'?u.href:null}catch{return null}};
 if(!document.querySelector('[data-portal]')){
  if(!/^(www\.)?damiancraft\.com$/.test(location.hostname)||!/^\/(index\.html)?$/.test(location.pathname))return;
+ let portalStyle;
  try{
-  const response=await fetch('https://jpk-hash.github.io/damiancraft-downloads/setup/damiancraft-modern.html',{cache:'no-cache'});if(!response.ok)return;
-  const page=new DOMParser().parseFromString(await response.text(),'text/html');if(!page.body.matches('[data-portal]'))return;
-  const css=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v3.css?v=9';
+  const response=await fetch('https://jpk-hash.github.io/damiancraft-downloads/setup/damiancraft-modern.html',{cache:'no-cache'});if(!response.ok)throw Error('Portal page unavailable');
+  const page=new DOMParser().parseFromString(await response.text(),'text/html');if(!page.body.matches('[data-portal]'))throw Error('Invalid portal page');
+  const css=portalStyle=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v3.css?v=10';
   await new Promise((resolve,reject)=>{css.onload=resolve;css.onerror=reject;document.head.append(css)});
+  if(document.documentElement.dataset.portalFallback==='1'){css.remove();return}
   page.body.querySelectorAll('script').forEach(s=>s.remove());
   document.head.querySelectorAll('style,link[rel=stylesheet]').forEach(n=>{if(n!==css)n.remove()});
   document.body.className='portal';document.body.dataset.portal='1';
   document.body.replaceChildren(...Array.from(page.body.childNodes,n=>document.importNode(n,true)));
   document.title=page.title;const desc=document.querySelector('meta[name=description]');if(desc)desc.content=page.querySelector('meta[name=description]').content;
   for(const selector of ['link[rel=icon]','link[rel=apple-touch-icon]','meta[name=theme-color]','meta[property="og:title"]','meta[property="og:site_name"]']){document.head.querySelectorAll(selector).forEach(n=>n.remove());page.head.querySelectorAll(selector).forEach(n=>document.head.append(document.importNode(n,true)))}
- }catch{return}
+  document.dispatchEvent(new Event('webgames:portal-mounted'));
+ }catch{portalStyle?.remove();document.dispatchEvent(new Event('webgames:portal-failed'));return}
 }
 if(document.body.dataset.portalReady)return;document.body.dataset.portalReady='1';
 const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));

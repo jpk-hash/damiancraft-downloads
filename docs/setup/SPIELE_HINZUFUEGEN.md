@@ -44,3 +44,13 @@ Mit `"featured": true` kann genau ein Spiel als hervorgehobenes Titelspiel marki
 Es bekommt auf kleinen Bildschirmen die breite erste Karte. Ohne diese Angabe bleibt
 Subcraftica das Titelspiel. Der goldene Spendenlink in der festen oberen Leiste
 und der Spendenbereich verwenden denselben freigegebenen Revolut-Link.
+
+
+## Start auf der bestehenden Infomaniak-Seite
+
+Die im alten HTML verlinkte `site-v3.css` stellt vor dem ersten Bild eine neutrale
+Webgames-Ladeansicht dar. `site-v3.js` lädt das Portal und aktiviert die alte Seite
+nur bei einem Fehler als Rückfallebene. Ohne JavaScript wird sie nach acht Sekunden
+wieder sichtbar. Ein hängender Portal-Aufruf wird nach zehn Sekunden abgebrochen.
+Die vollständige `damiancraft-modern.html` kann weiterhin die alte Infomaniak-
+`index.html` ersetzen; damit entfällt dieser nachträgliche Seitenwechsel vollständig.

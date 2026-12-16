@@ -117,3 +117,16 @@ rendered game canvas. Offline video capture cadence does not measure live game s
 Clips are silent H.264 Baseline, no B-frames, with faststart and short GOPs. Original
 simulation checks passed; both games started and paused/resumed on emulated mobile.
 Existing games, local saves and the owner's approved Revolut link are retained.
+
+
+2026-12-16 — Initial homepage flash fix
+The existing Infomaniak HTML still supplies the old layout before the portal script.
+Its render-blocking site-v3.css now provides a neutral Webgames view before the first
+paint. Deferred startup mounts the current portal before binding legacy interactions.
+A completed mount clears loading state immediately. Script, page and stylesheet errors
+restore the usable legacy page; a 10-second watchdog handles hung requests and prevents
+late responses from swapping the page afterward. Without JavaScript, visibility-only
+CSS timers restore the original content after eight seconds, also with reduced motion.
+No deliberate minimum wait is added. Checks covered delayed JavaScript, HTML and CSS,
+first loading view, no exposed old header, failure recovery, no-JavaScript recovery,
+watchdog, late responses, direct modern HTML, shared download stylesheet and portal UI.

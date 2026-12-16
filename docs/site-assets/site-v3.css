@@ -489,3 +489,20 @@
 
 /* Portrait cinematic reel; preserve the complete frame. */
 .film-card.reel-card{width:100%;max-width:315px;justify-self:center}.film-card.reel-card video{aspect-ratio:9/16;object-fit:contain}.reel-card .film-caption{padding:12px;gap:8px}.reel-card .film-caption strong{font-size:13px}.reel-card .film-caption small{font-size:11px}.reel-player{max-width:405px;margin:24px auto}.reel-player video{aspect-ratio:9/16;object-fit:contain}
+
+/* The existing Infomaniak HTML links this stylesheet in <head>, so this view is
+   available before the first paint, even while the deferred bootstrap downloads. */
+/* These zero-duration timers only change visibility; reduced motion still needs the fallback. */
+@keyframes webgames-legacy-reveal{to{opacity:1;visibility:visible;pointer-events:auto}}
+@keyframes webgames-loader-hide{to{opacity:0;visibility:hidden}}
+@keyframes webgames-legacy-scroll{to{overflow:auto}}
+body#start:not([data-portal]){background:#0f1019;overflow:hidden;animation:webgames-legacy-scroll 0s 8s forwards!important}
+body#start:not([data-portal])>*{opacity:0;visibility:hidden;pointer-events:none;animation:webgames-legacy-reveal 0s 8s forwards!important}
+body#start:not([data-portal])::before{content:"webgames.";position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:#0f1019;color:#bba0ff;font:800 clamp(32px,6vw,46px)/1.2 system-ui,sans-serif;letter-spacing:-1.5px;animation:webgames-loader-hide 0s 8s forwards!important}
+body#start:not([data-portal])::after{content:"Spiele werden geladen …";position:fixed;left:0;right:0;top:calc(50% + 45px);z-index:100001;text-align:center;color:#b7adc8;font:14px/1.5 system-ui,sans-serif;animation:webgames-loader-hide 0s 8s forwards!important}
+html[data-portal-loading="1"] body#start:not([data-portal]){overflow:hidden;animation:none!important}
+html[data-portal-loading="1"] body#start:not([data-portal])>*{opacity:0;visibility:hidden;pointer-events:none;animation:none!important}
+html[data-portal-loading="1"] body#start:not([data-portal])::before,html[data-portal-loading="1"] body#start:not([data-portal])::after{opacity:1;visibility:visible;animation:none!important}
+html[data-portal-fallback="1"] body#start:not([data-portal]){overflow:auto;animation:none!important}
+html[data-portal-fallback="1"] body#start:not([data-portal])>*{opacity:1;visibility:visible;pointer-events:auto;animation:none!important}
+html[data-portal-fallback="1"] body#start:not([data-portal])::before,html[data-portal-fallback="1"] body#start:not([data-portal])::after{content:none;animation:none!important}
