@@ -4,6 +4,8 @@
 
 Open **index.html** in a recent browser with WebGL 2 and graphics acceleration. All art, sounds, scripts, fonts and Three.js are embedded. Choose **Race Solo → Store Race**, select 1–7 bot opponents and press **Start Race**. Hold W or the green pedal when the lights change. The first cart through checkout wins.
 
+For a visual map picker, open **maps.html** next to index.html. Select any screenshot to open the matching solo setup. The local server also serves it at http://localhost:3000/maps.html. If you only need the offline game, index.html works independently.
+
 ## Choose a mode
 
 | Mode | Objective |
