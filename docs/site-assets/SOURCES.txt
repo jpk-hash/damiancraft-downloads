@@ -130,3 +130,5 @@ CSS timers restore the original content after eight seconds, also with reduced m
 No deliberate minimum wait is added. Checks covered delayed JavaScript, HTML and CSS,
 first loading view, no exposed old header, failure recovery, no-JavaScript recovery,
 watchdog, late responses, direct modern HTML, shared download stylesheet and portal UI.
+
+Cheese Heist caught scene: owner-uploaded Gulp.mp4, unchanged 6.016-second 768x432 H.264/AAC clip. Added only for the local mouse being caught by a cat; original source ZIP retained alongside updated source and game ZIP. Cat capture counter added to shared simulation; no gameplay footage generated or replaced.
