@@ -8,7 +8,7 @@ if(!document.querySelector('[data-portal]')){
  try{
   const response=await fetch('https://jpk-hash.github.io/damiancraft-downloads/setup/damiancraft-modern.html',{cache:'no-cache'});if(!response.ok)return;
   const page=new DOMParser().parseFromString(await response.text(),'text/html');if(!page.body.matches('[data-portal]'))return;
-  const css=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v3.css?v=8';
+  const css=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v3.css?v=9';
   await new Promise((resolve,reject)=>{css.onload=resolve;css.onerror=reject;document.head.append(css)});
   page.body.querySelectorAll('script').forEach(s=>s.remove());
   document.head.querySelectorAll('style,link[rel=stylesheet]').forEach(n=>{if(n!==css)n.remove()});

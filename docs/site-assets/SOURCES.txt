@@ -98,3 +98,22 @@ origin. Existing language and bot-count preference keys remain. The new progress
 is fangmich-profile-v2. Desktop tests covered six map names, double jump, sliding,
 round rewards and profile persistence. This update does not deploy an online server.
 Touch verification also confirmed the new slide button and two-tap jump input.
+
+2026-12-16 — Cheese Heist and Shopping Cart Chaos
+Cheese Heist 2.1 / The Crown Job supplied by the owner in Xo58n-7g.zip. Published
+standalone HTML and the downloadable original ZIP are unchanged. Supplied three.js
+and Lilita One license files are retained in /cheese-heist/.
+Shopping Cart Chaos supplied as full HTML inside Spiel.rtf. Only RTF formatting was
+removed, including restoration of escaped braces, backslashes, Unicode and line breaks.
+The recovered game includes its original embedded ZIP, source/server package, fonts,
+three.js code and license notices. Both games are published as static solo/bot games;
+no multiplayer server is deployed by this update.
+logos-v1/cheese-heist.webp and logos-v1/shopping-cart-chaos.webp are original AI-generated
+promotional title illustrations, not gameplay screenshots. new-games-2/ contains actual
+menu and gameplay screenshots. previews-v4/ contains new 30fps fixed-step in-engine
+recordings from normal solo play. Shopping Cart Chaos uses its normal first-person
+camera; Cheese Heist uses its normal mouse view. HUD is excluded by capturing the
+rendered game canvas. Offline video capture cadence does not measure live game speed.
+Clips are silent H.264 Baseline, no B-frames, with faststart and short GOPs. Original
+simulation checks passed; both games started and paused/resumed on emulated mobile.
+Existing games, local saves and the owner's approved Revolut link are retained.

@@ -1,6 +1,49 @@
 {
   "games": [
     {
+      "id": "cheese-heist",
+      "title": "Cheese Heist",
+      "subtitle": "Käse klauen. Katze austricksen.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/",
+      "image": "logos-v1/cheese-heist.webp",
+      "preview": "previews-v4/cheese-heist.mp4",
+      "categories": [
+        "action",
+        "abenteuer"
+      ],
+      "platform": "browser",
+      "badge": "Neu · Kronenraub",
+      "accent": "#f5c544",
+      "description": "Schleiche als Maus durch riesige Räume, sammle Käse und bringe ihn sicher nach Hause. Wecke die Katze möglichst nicht! Im Kronenraub sammelst du drei goldene Schlüssel, öffnest den Tresor und fliehst mit der Krone. Mit sieben Karten, einer Kampagne, Bot-Gegnern, Gadgets und lokalem Fortschritt. Auf Webgames läuft die Solo-Version; private Online-Runden benötigen den mitgelieferten eigenen Node.js-Server.",
+      "controls": "WASD bewegen · Maus umsehen · Shift sprinten · Strg schleichen · C rutschen · Leertaste doppelt springen · E sammeln · Q werfen · R Gadget · P Menü",
+      "gallery": [
+        "new-games-2/cheese-heist-gameplay.webp",
+        "new-games-2/cheese-heist-menu.webp"
+      ],
+      "featured": true,
+      "previewLarge": "previews-v4/cheese-heist-large.mp4"
+    },
+    {
+      "id": "shopping-cart-chaos",
+      "title": "Shopping Cart Chaos",
+      "subtitle": "Einkaufswagen auf der Überholspur.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/shopping-cart-chaos/",
+      "image": "logos-v1/shopping-cart-chaos.webp",
+      "preview": "previews-v4/shopping-cart-chaos.mp4",
+      "categories": [
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Neu · Einkaufsrennen",
+      "accent": "#37d1d5",
+      "description": "Rase mit einem Einkaufswagen durch Supermärkte, Einkaufszentren und andere verrückte Rennstrecken. Nutze Turbo, drifte durch Kurven und sammle Obst-Power-ups. Wähle Store Race, Turbo Rush, Chaos Race, Time Trial oder Grocery Grab. Mit sieben Rennstrecken, fünf Sammel-Karten, Bot-Gegnern, Garage und Fahrer-Skins. Auf Webgames läuft die Solo-Version; Online-Räume benötigen einen eigenen Spielserver.",
+      "controls": "W/S Gas und Bremse · A/D lenken · Shift Turbo · C oder Strg driften · Leertaste springen · E Power-up · V Kamera · Escape Pause · Touch-Steuerung verfügbar",
+      "gallery": [
+        "new-games-2/shopping-cart-chaos-gameplay.webp",
+        "new-games-2/shopping-cart-chaos-menu.webp"
+      ]
+    },
+    {
       "id": "teppan-chaos",
       "title": "Teppan Chaos",
       "subtitle": "Kochen. Servieren. Trollen.",
@@ -19,8 +62,7 @@
         "images/teppan-chaos-gameplay.webp",
         "images/teppan-chaos-handy.webp"
       ],
-      "previewLarge": "previews/teppan-chaos-large.mp4",
-      "featured": true
+      "previewLarge": "previews/teppan-chaos-large.mp4"
     },
     {
       "id": "subcraftica",
