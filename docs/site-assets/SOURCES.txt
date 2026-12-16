@@ -134,3 +134,5 @@ watchdog, late responses, direct modern HTML, shared download stylesheet and por
 Cheese Heist caught scene: owner-uploaded Gulp.mp4, unchanged 6.016-second 768x432 H.264/AAC clip. Added only for the local mouse being caught by a cat; original source ZIP retained alongside updated source and game ZIP. Cat capture counter added to shared simulation; no gameplay footage generated or replaced.
 
 Cheese Heist version 3: full-viewport caught scene retaining the entire user video, 1.5x wider/deeper maps, aligned room art and objectives/minimap, AI and playable cats phase through furniture, momentum and sprint-direction jukes with 25-point reward/cooldown/stumble. Shared client/server simulation and updated source archive. Bundled Lilita One font restored via the build script; font license retained.
+
+Cheese Heist version 4 correction: cat/furniture collisions restored with a body-sized radius in shared movement and obstacle queries; AI follows paths around obstacles with steering momentum. Playable cats collide too. Full-viewport caught scene, larger maps and sprint jukes retained. Updated help text, source archive and private-server simulation.
