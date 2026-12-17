@@ -14,4 +14,16 @@ await become('authenticated','00000000-0000-0000-0000-000000000002');assert.equa
 await become('postgres');try{await db.query("insert into webgames_private.portal_owner values(false,'00000000-0000-0000-0000-000000000003')");assert.fail()}catch(e){assert.equal(e.code,'23514','cannot create a second owner slot')}
 await db.query("update webgames_private.portal_owner set user_id='00000000-0000-0000-0000-000000000003'");await become('authenticated','00000000-0000-0000-0000-000000000003');assert.equal(await scalar('select public.is_portal_admin() as value'),false,'unconfirmed email cannot administer');await denied('select public.portal_admin_overview()');
 await become('postgres');await db.query("update webgames_private.portal_owner set user_id='00000000-0000-0000-0000-000000000002'");try{await db.exec(fs.readFileSync(R+'002-bind-owner.sql','utf8').replace('OWNER_VERIFIED_EMAIL','first@example.invalid'));assert.fail()}catch(e){assert.match(e.message,/already bound/);await db.exec('rollback')}
-console.log('PASS PostgreSQL security: no first-user admin, owner-only access, metadata forgery blocked, owner changes blocked, anon denied, unique owner, verified email required, no silent owner takeover');await db.close();})().catch(e=>{console.error(e);process.exit(1)});
+await become('postgres');
+await db.exec("delete from webgames_private.portal_owner; delete from webgames_private.portal_owner_reservation; update auth.users set email_confirmed_at=null where id='00000000-0000-0000-0000-000000000002';");
+await db.exec(fs.readFileSync(R+'002-bind-owner.sql','utf8').replace('OWNER_VERIFIED_EMAIL','owner@example.invalid'));
+await become('authenticated','00000000-0000-0000-0000-000000000002');
+assert.equal(await scalar('select public.is_portal_admin() as value'),false,'reservation alone grants no admin rights');
+await denied('select * from webgames_private.portal_owner_reservation');
+await become('postgres');await db.exec("update auth.users set email_confirmed_at=now() where id='00000000-0000-0000-0000-000000000002'");
+await become('authenticated','00000000-0000-0000-0000-000000000002');
+assert.equal(await scalar('select public.is_portal_admin() as value'),true,'confirmed reserved email binds owner automatically');
+await become('postgres');await db.exec("update auth.users set email='owner@example.invalid',email_confirmed_at=now() where id='00000000-0000-0000-0000-000000000003'");
+await become('authenticated','00000000-0000-0000-0000-000000000003');
+assert.equal(await scalar('select public.is_portal_admin() as value'),false,'later confirmation cannot steal a bound owner UUID');
+console.log('PASS PostgreSQL security: no first-user admin, owner-only access, metadata forgery blocked, owner changes blocked, anon denied, unique owner, verified email required, reserved-email activation, no silent owner takeover');await db.close();})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,7 +1,8 @@
 # Webgames: Anmeldung und genau ein Admin
 
-**Status:** Implementierung vorbereitet. `auth-config.json` bleibt ausgeschaltet,
-bis ein eigener Supabase-Dienst eingerichtet und geprüft ist. Die GitHub-Pages-
+**Status:** Kostenloses Supabase-Projekt `Webgames Accounts` ist erstellt
+(`fymcaziswvpzchcpkgya`, Zürich). Die Datenbank-Einrichtung wurde abgebrochen;
+`auth-config.json` bleibt bis zur vollständigen Einrichtung ausgeschaltet. Die GitHub-Pages-
 Website allein kann keine Benutzer sicher anmelden oder Adminrechte vergeben.
 
 ## Enthalten
@@ -25,6 +26,10 @@ Website allein kann keine Benutzer sicher anmelden oder Adminrechte vergeben.
    verbinden oder anlegen. Ein vorhandenes fremdes Projekt nicht ungeprüft
    verwenden. Es ist kein kostenpflichtiges Hosting für das Portal nötig.
 2. In der SQL-Verwaltung als Datenbank-Eigentümer `001-owner-auth.sql` ausführen.
+   Danach den E-Mail-Platzhalter in `002-bind-owner.sql` privat ersetzen und das
+   Skript ausführen. Die Adresse wird reserviert; nur ein durch Supabase bestätigtes
+   Konto mit dieser Adresse wird automatisch an die einzige Admin-UUID gebunden.
+   Die echte E-Mail-Adresse gehört nicht ins öffentliche Repo.
 3. Unter Authentication E-Mail-/Passwort-Registrierung und **Confirm email**
    aktivieren. Sichere E-Mail-Änderungen aktivieren. Passwort-Mindestlänge auf
    mindestens 10 Zeichen setzen. Die serverseitige Rate-Limit-Konfiguration
@@ -43,10 +48,9 @@ Website allein kann keine Benutzer sicher anmelden oder Adminrechte vergeben.
    öffentlichen Publishable-/Anon-Key** eintragen und `enabled` auf `true`
    setzen. Ein `service_role`-Key, ein Secret-Key, Datenbank-/SMTP-Passwörter
    oder persönliche Zugangstokens dürfen niemals in diese Datei oder ins Repo.
-7. Website veröffentlichen. Der Besitzer erstellt sein Konto und bestätigt die
-   E-Mail-Adresse. Den Platzhalter in `002-bind-owner.sql` privat durch genau
-   diese Adresse ersetzen und das SQL als Datenbank-Eigentümer ausführen.
-   Keine echte private E-Mail-Adresse in das öffentliche Repo committen.
+7. Nach erfolgreich geprüfter Einrichtung die Website veröffentlichen. Der Besitzer
+   erstellt sein Konto und bestätigt die E-Mail-Adresse. Der private Trigger bindet
+   die UUID einmalig; eine spätere Registrierung kann sie nicht übernehmen.
 8. Der Besitzer meldet sich erneut an: Der Button zeigt „Admin“. Mit einem
    zweiten normalen Konto müssen Admin-Button und Admin-API gesperrt sein.
    Abmeldung, Bestätigung und Passwort-Reset auf den echten erlaubten Domains
