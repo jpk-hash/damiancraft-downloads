@@ -9,7 +9,7 @@ if(!document.querySelector('[data-portal]')){
  try{
   const response=await fetch('https://jpk-hash.github.io/damiancraft-downloads/setup/damiancraft-modern.html',{cache:'no-cache'});if(!response.ok)throw Error('Portal page unavailable');
   const page=new DOMParser().parseFromString(await response.text(),'text/html');if(!page.body.matches('[data-portal]'))throw Error('Invalid portal page');
-  const css=portalStyle=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v3.css?v=10';
+  const css=portalStyle=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v3.css?v=11';
   await new Promise((resolve,reject)=>{css.onload=resolve;css.onerror=reject;document.head.append(css)});
   if(document.documentElement.dataset.portalFallback==='1'){css.remove();return}
   page.body.querySelectorAll('script').forEach(s=>s.remove());
@@ -24,6 +24,20 @@ if(!document.querySelector('[data-portal]')){
 if(document.body.dataset.portalReady)return;document.body.dataset.portalReady='1';
 const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
 const grid=$('#game-grid'),search=$('#game-search'),dialog=$('#game-dialog'),content=$('#dialog-content');
+
+// Accounts load independently so a provider outage never blocks the game portal.
+if(!document.querySelector('link[href*="account-v1.css"]')){const accountStyle=document.createElement('link');accountStyle.rel='stylesheet';accountStyle.href=BASE+'account-v1.css?v=1';document.head.append(accountStyle)}
+const accountButton=$('#account-button');let accountLoading=false;
+async function loadAccount(openAfter=false){
+ if(!accountButton||accountLoading||accountButton.dataset.accountMounted)return;
+ accountLoading=true;accountButton.disabled=true;
+ try{const module=await import(BASE+'account-v1.js?v=1');await module.mountAccount();if(openAfter)accountButton.click()}
+ catch{toast('Die Anmeldung ist gerade nicht erreichbar. Du kannst weiter ohne Konto spielen.');accountButton.addEventListener('click',loadAccountClick,{once:true})}
+ finally{accountLoading=false;accountButton.disabled=false}
+}
+function loadAccountClick(){loadAccount(true)}
+accountButton?.addEventListener('click',loadAccountClick,{once:true});
+try{if(localStorage.getItem('webgames-account-v1')||new URLSearchParams(location.search).has('code')||/^#access_token=/.test(location.hash))loadAccount()}catch{}
 const icons={heart:'<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>',play:'<path d="m8 5 11 7-11 7Z"/>',arrow:'<path d="M5 12h14m-6-6 6 6-6 6"/>'};
 const icon=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[n]}</svg>`;
 const read=(key)=>{try{const v=JSON.parse(localStorage.getItem('dc-portal-'+key));return Array.isArray(v)?v.filter(x=>typeof x==='string').slice(0,100):[]}catch{return[]}};
@@ -124,7 +138,7 @@ document.addEventListener('click',e=>{
 $('#surprise').addEventListener('click',()=>{const choices=filtered().filter(g=>g.platform==='browser');if(!choices.length)return;const g=choices[Math.floor(Math.random()*choices.length)];remember(g);location.assign(g.url)});
 $('#clear-recent').addEventListener('click',()=>{recent=[];save('recent',[]);renderRecent();toast('Verlauf auf diesem Gerät gelöscht')});
 $('#show-trailer').addEventListener('click',()=>open(`<video class="dialog-trailer" controls playsinline preload="metadata" poster="${BASE}webgames-trailer-v5-poster.webp" src="${BASE}webgames-trailer-v5.mp4"></video><div class="dialog-body"><h2 id="dialog-title">Webgames · Der Trailer</h2><p>Neue Spielszenen, saubere Cuts und Phonk. Acht Spiele in 24 Sekunden.</p><p><small>Musik: „Phonk“ von APALONBeats · <a href="https://pixabay.com/music/phonk-phonk-633765/" target="_blank" rel="noopener noreferrer">Quelle & Lizenz</a></small></p></div>`));
-$('#privacy-button').addEventListener('click',()=>open('<div class="dialog-body" style="padding-top:38px"><h2 id="dialog-title">Bleibt auf deinem Gerät.</h2><p>Die Merkliste und deine zuletzt geöffneten Spiele werden nur im lokalen Speicher dieses Browsers gespeichert. Dafür brauchst du kein Konto.</p><p>Spielstände gehören zum jeweiligen Spiel. Online-Spiele und externe Zahlungsanbieter können eigene Dienste verwenden. Videovorschauen laufen ohne Ton und laden erst, wenn du sie anforderst.</p><button class="primary-button" id="clear-local">Merkliste & Verlauf löschen</button></div>'));
+$('#privacy-button').addEventListener('click',()=>open('<div class="dialog-body" style="padding-top:38px"><h2 id="dialog-title">Bleibt auf deinem Gerät.</h2><p>Die Merkliste und deine zuletzt geöffneten Spiele werden nur im lokalen Speicher dieses Browsers gespeichert. Dafür brauchst du kein Konto.</p><p>Wenn du ein Konto erstellst, verarbeitet Supabase deine E-Mail-Adresse und Anmeldedaten. Die Sitzung wird in deinem Browser gespeichert. Abmelden kannst du dich über „Mein Konto“.</p><p>Spielstände gehören zum jeweiligen Spiel. Online-Spiele und externe Zahlungsanbieter können eigene Dienste verwenden. Videovorschauen laufen ohne Ton und laden erst, wenn du sie anforderst.</p><button class="primary-button" id="clear-local">Merkliste & Verlauf löschen</button></div>'));
 content.addEventListener('click',e=>{if(e.target.closest('#clear-local')){favorites.clear();recent=[];save('favorites',[]);save('recent',[]);render();dialog.close();toast('Merkliste und Verlauf gelöscht. Spielstände bleiben erhalten.')}});
 function hashRoute(){const map={'#amongus':'sus-station','#bankingcity':'gta7-dog','#damiancraft':'damiancraft','#subcraftica-details':'subcraftica','#worldglitch':'worldglitch','#aftershift':'aftershift'};if(location.hash==='#download')downloads();else if(map[location.hash]){const g=games.find(g=>g.id===map[location.hash]);if(g)showGame(g)}}
 window.addEventListener('hashchange',hashRoute);render();hashRoute();document.body.dataset.catalogReady='1';

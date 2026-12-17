@@ -139,7 +139,7 @@ document.addEventListener('webgames:portal-mounted',mounted);
 document.addEventListener('webgames:portal-failed',failed);
 watchdog=setTimeout(failed,10000);
 const script=document.createElement('script');
-script.src='https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v3.js?v=10';
+script.src='https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v3.js?v=11';
 script.onerror=failed;
 document.head.append(script);
 })();
