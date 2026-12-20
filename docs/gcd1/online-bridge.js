@@ -69,7 +69,8 @@ class Online {
  async copyInvite(){const u=new URL(location.href);u.searchParams.set('room',this.room);try{await navigator.clipboard.writeText(u.href);this.status('Einladungslink kopiert.');}catch{this.status('Dein Raumcode: '+this.room);}}
  startName(name){this.name=clean(name,20)||'Pfote '+random(2).toUpperCase();try{localStorage.setItem('gcd1-online-name',this.name);}catch{}return this.name;}
  async api(path,data={},token=this.token){
-  const response=await fetch('https://gcd1-online-revier.valiantglobe.chatgpt.site/api/'+path,{method:'POST',headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:JSON.stringify(data),signal:AbortSignal.timeout(14000)});
+  if(!window.WebgamesMultiplayer)try{await import("https://jpk-hash.github.io/damiancraft-downloads/site-assets/multiplayer-config.js?v=1")}catch{}
+  const response=await fetch((window.WebgamesMultiplayer?.enabled?window.WebgamesMultiplayer.baseUrl+'/v1/gcd/api/':'https://gcd1-online-revier.valiantglobe.chatgpt.site/api/')+path,{method:'POST',headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:JSON.stringify(data),signal:AbortSignal.timeout(90000)});
   let result;try{result=await response.json();}catch{throw Error('Der Raumdienst antwortet gerade nicht.');}
   if(!response.ok)throw Object.assign(Error(result.error||'Verbindung fehlgeschlagen.'),{status:response.status});return result;
  }

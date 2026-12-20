@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: webgames-multiplayer
+    runtime: node
+    plan: free
+    region: frankfurt
+    rootDir: multiplayer
+    buildCommand: npm ci --ignore-scripts --no-audit --no-fund
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22

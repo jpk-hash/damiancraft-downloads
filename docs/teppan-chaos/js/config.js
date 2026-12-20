@@ -200,4 +200,4 @@ export const API_URL = 'https://damiancraft.com/teppan-api/';
 // Multiplayer server WebSocket URL, e.g. 'wss://play.example.com/ws'. null = no server: the Multiplayer
 // screen shows the offline fallback ("play with bots") without opening any connection.
 // Test override: ?server=ws://127.0.0.1:8091/ws, or bare ?server = same host as the page (wss://<host>/ws).
-export const SERVER_URL = null;
+export const SERVER_URL = globalThis.WebgamesMultiplayer?.enabled ? globalThis.WebgamesMultiplayer.endpoint('teppan') : null;
