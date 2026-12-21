@@ -1,95 +1,9 @@
 {
   "games": [
     {
-      "id": "cheese-heist",
-      "title": "Cheese Heist",
-      "subtitle": "Käse klauen. Katze austricksen.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=5",
-      "image": "logos-v1/cheese-heist.webp",
-      "preview": "previews-v4/cheese-heist.mp4",
-      "categories": [
-        "action",
-        "abenteuer"
-      ],
-      "platform": "browser",
-      "badge": "Neu · Kronenraub",
-      "accent": "#f5c544",
-      "description": "Schleiche als Maus durch riesige Räume, sammle Käse und bringe ihn sicher nach Hause. Wecke die Katze möglichst nicht! Im Kronenraub sammelst du drei goldene Schlüssel, öffnest den Tresor und fliehst mit der Krone. Mit sieben Karten, einer Kampagne, Bot-Gegnern, Gadgets und lokalem Fortschritt. Spiele solo oder eröffne eine private Online-Runde und teile den Raumcode mit Freunden.",
-      "controls": "WASD bewegen · Maus umsehen · Shift sprinten · Strg schleichen · C rutschen · Leertaste doppelt springen · E sammeln · Q werfen · R Gadget · P Menü",
-      "gallery": [
-        "new-games-2/cheese-heist-gameplay.webp",
-        "new-games-2/cheese-heist-menu.webp"
-      ],
-      "featured": true,
-      "previewLarge": "previews-v4/cheese-heist-large.mp4"
-    },
-    {
-      "id": "shopping-cart-chaos",
-      "title": "Shopping Cart Chaos",
-      "subtitle": "Einkaufswagen auf der Überholspur.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/shopping-cart-chaos/?v=3",
-      "image": "logos-v1/shopping-cart-chaos.webp",
-      "preview": "previews-v4/shopping-cart-chaos.mp4",
-      "categories": [
-        "action"
-      ],
-      "platform": "browser",
-      "badge": "Update · Einkaufsrennen",
-      "accent": "#37d1d5",
-      "description": "Rase mit einem Einkaufswagen durch Supermärkte, Einkaufszentren und andere verrückte Rennstrecken. Nutze Turbo, drifte durch Kurven und sammle Obst-Power-ups. Wähle Store Race, Turbo Rush, Chaos Race, Time Trial oder Grocery Grab. Mit sieben Rennstrecken, fünf Sammel-Karten, Bot-Gegnern, Garage und Fahrer-Skins. Spiele solo oder fahre mit Freunden in einem Online-Raum. Raum erstellen, Code teilen und gemeinsam starten.",
-      "controls": "W/S Gas und Bremse · A/D lenken · Shift Turbo · C oder Strg driften · Leertaste springen · E Power-up · V Kamera · Escape Pause · Touch-Steuerung verfügbar",
-      "gallery": [
-        "new-games-2/shopping-cart-chaos-gameplay.webp",
-        "new-games-2/shopping-cart-chaos-menu.webp"
-      ]
-    },
-    {
-      "id": "teppan-chaos",
-      "title": "Teppan Chaos",
-      "subtitle": "Kochen. Servieren. Trollen.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/teppan-chaos/?v=mp1",
-      "image": "logos-v1/teppan-chaos.webp",
-      "preview": "previews/teppan-chaos.mp4",
-      "categories": [
-        "action"
-      ],
-      "platform": "browser",
-      "badge": "Neu · Chaos",
-      "accent": "#ff7a2f",
-      "description": "Du bist Chef am heißen Teppan-Grill! Die Gäste sagen dir, was sie wollen – du brutzelst, wendest und servierst. Oder du trollst sie: Essen werfen, mit dem Pfannenwender klatschen, Soße spritzen und den Zwiebel-Vulkan zünden. Ein Tag dauert rund 6 Minuten. In der Ego-Sicht, mit Bot-Köchen, Münzen und Shop für Hüte und Pfannenwender. Läuft auf Handy, Tablet und Computer, auf Deutsch und Englisch.",
-      "controls": "Tippen/Klicken kochen · Ziehen werfen und servieren · Q W E R Trolle · 1–8 Zutaten · V Kamera",
-      "gallery": [
-        "images/teppan-chaos-gameplay.webp",
-        "images/teppan-chaos-handy.webp"
-      ],
-      "previewLarge": "previews/teppan-chaos-large.mp4"
-    },
-    {
-      "id": "subcraftica",
-      "title": "Subcraftica",
-      "subtitle": "Ein Ozean voller Abenteuer.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
-      "image": "images/beb4d1d6a0cc.webp",
-      "preview": "previews-v4/subcraftica.mp4",
-      "categories": [
-        "abenteuer",
-        "bauen"
-      ],
-      "platform": "browser",
-      "badge": "Abtauchen!",
-      "accent": "#00b6c6",
-      "description": "Tauche in eine fremde Ozeanwelt ein, sammle Rohstoffe und baue deine eigene Unterwasserbasis. Wähle Survival, Creative, Peaceful oder Hardcore.",
-      "controls": "Tastatur und Maus · Die Steuerung findest du im Spiel.",
-      "gallery": [
-        "images/e4c779ea027e.webp",
-        "images/a612975253c6.webp"
-      ],
-      "previewLarge": "previews-v4/subcraftica-large.mp4"
-    },
-    {
       "id": "fang-mich",
       "title": "Fang mich!",
-      "subtitle": "Sechs Enten. Eine wilde Verfolgung.",
+      "subtitle": "Eine Minute. Sechs Enten. Totales Chaos.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/fang-mich/?v=3",
       "image": "logos-v1/fang-mich.webp",
       "preview": "previews-v4/fang-mich.mp4",
@@ -98,14 +12,136 @@
         "action"
       ],
       "platform": "browser",
-      "badge": "Update · 6 Welten",
+      "badge": "2–6 Spieler",
       "accent": "#f5bd36",
       "description": "Lauf als Ente vor dem Fänger davon und weiche im letzten Moment aus. Entdecke sechs 50 × 50 Meter große Welten: Entenpark, Süßigkeitenland, Mondstation, Schule, Wasserpark und Riesenschlafzimmer. Nutze Doppelsprung, Rutschen und Wallruns. Verdiene in 60-Sekunden-Runden XP und Münzen und schalte Skins, Zubehör und Erfolge frei. Solo mit ein bis fünf Bots; online bis zu sechs Enten über den gemeinsamen Spielserver. Der Gastgeber teilt den Raumcode und bleibt im Spiel. Fortschritt wird lokal im Browser gespeichert.",
       "controls": "WASD laufen · Shift sprinten · Leertaste doppelt: Doppelsprung · C rutschen · E Schub · L Maus fixieren · Touch-Steuerung verfügbar.",
       "gallery": [
         "fang-mich-media/gameplay.webp",
         "fang-mich-media/menu.webp"
-      ]
+      ],
+      "online": {
+        "min": 2,
+        "max": 6,
+        "party": true,
+        "round": "60 Sekunden",
+        "guide": "Online → Raum erstellen → Code teilen."
+      }
+    },
+    {
+      "id": "shopping-cart-chaos",
+      "title": "Shopping Cart Chaos",
+      "subtitle": "Deine Freunde. Eure Einkaufswagen. Vollgas.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/shopping-cart-chaos/?v=4",
+      "image": "logos-v1/shopping-cart-chaos.webp",
+      "preview": "previews-v4/shopping-cart-chaos.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "2–8 Spieler",
+      "accent": "#37d1d5",
+      "description": "Rase mit einem Einkaufswagen durch Supermärkte, Einkaufszentren und andere verrückte Rennstrecken. Nutze Turbo, drifte durch Kurven und sammle Obst-Power-ups. Wähle Store Race, Turbo Rush, Chaos Race, Time Trial oder Grocery Grab. Mit sieben Rennstrecken, fünf Sammel-Karten, Bot-Gegnern, Garage und Fahrer-Skins. Spiele solo oder fahre mit Freunden in einem Online-Raum. Raum erstellen, Code teilen und gemeinsam starten.",
+      "controls": "W/S Gas und Bremse · A/D lenken · Shift Turbo · C oder Strg driften · Leertaste springen · E Power-up · V Kamera · Escape Pause · Touch-Steuerung verfügbar",
+      "gallery": [
+        "new-games-2/shopping-cart-chaos-gameplay.webp",
+        "new-games-2/shopping-cart-chaos-menu.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "Rennen & Chaos",
+        "guide": "Multiplayer → Raum erstellen → Code teilen → Rennen starten."
+      }
+    },
+    {
+      "id": "cheese-heist",
+      "title": "Cheese Heist",
+      "subtitle": "Käse klauen. Katze austricksen.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=6",
+      "image": "logos-v1/cheese-heist.webp",
+      "preview": "previews-v4/cheese-heist.mp4",
+      "categories": [
+        "mehrspieler",
+        "action",
+        "abenteuer"
+      ],
+      "platform": "browser",
+      "badge": "2–8 Spieler",
+      "accent": "#f5c544",
+      "description": "Schleiche als Maus durch riesige Räume, sammle Käse und bringe ihn sicher nach Hause. Wecke die Katze möglichst nicht! Im Kronenraub sammelst du drei goldene Schlüssel, öffnest den Tresor und fliehst mit der Krone. Mit sieben Karten, einer Kampagne, Bot-Gegnern, Gadgets und lokalem Fortschritt. Spiele solo oder eröffne eine private Online-Runde und teile den Raumcode mit Freunden.",
+      "controls": "WASD bewegen · Maus umsehen · Shift sprinten · Strg schleichen · C rutschen · Leertaste doppelt springen · E sammeln · Q werfen · R Gadget · P Menü",
+      "gallery": [
+        "new-games-2/cheese-heist-gameplay.webp",
+        "new-games-2/cheese-heist-menu.webp"
+      ],
+      "previewLarge": "previews-v4/cheese-heist-large.mp4",
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "3 Minuten",
+        "guide": "Multiplayer → Create room → Code teilen → Start heist."
+      }
+    },
+    {
+      "id": "teppan-chaos",
+      "title": "Teppan Chaos",
+      "subtitle": "Vier Köche. Eine Küche. Was soll schiefgehen?",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/teppan-chaos/?v=mp1",
+      "image": "logos-v1/teppan-chaos.webp",
+      "preview": "previews/teppan-chaos.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "2–4 Spieler",
+      "accent": "#ff7a2f",
+      "description": "Du bist Chef am heißen Teppan-Grill! Die Gäste sagen dir, was sie wollen – du brutzelst, wendest und servierst. Oder du trollst sie: Essen werfen, mit dem Pfannenwender klatschen, Soße spritzen und den Zwiebel-Vulkan zünden. Ein Tag dauert rund 6 Minuten. In der Ego-Sicht, mit Bot-Köchen, Münzen und Shop für Hüte und Pfannenwender. Läuft auf Handy, Tablet und Computer, auf Deutsch und Englisch.",
+      "controls": "Tippen/Klicken kochen · Ziehen werfen und servieren · Q W E R Trolle · 1–8 Zutaten · V Kamera",
+      "gallery": [
+        "images/teppan-chaos-gameplay.webp",
+        "images/teppan-chaos-handy.webp"
+      ],
+      "previewLarge": "previews/teppan-chaos-large.mp4",
+      "online": {
+        "min": 2,
+        "max": 4,
+        "party": true,
+        "round": "6 Minuten",
+        "guide": "Mehrspieler → Raum erstellen → Code teilen → Küche starten."
+      }
+    },
+    {
+      "id": "sus-station",
+      "title": "3D Among Us",
+      "subtitle": "Wem kannst du vertrauen?",
+      "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
+      "image": "logos-v1/sus-station.webp",
+      "preview": "previews-v4/sus-station.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "2–8 Spieler",
+      "accent": "#c2ed68",
+      "description": "SUS STATION: Erledige Aufgaben, finde den Impostor und stimme mit der Crew ab. Spiele solo mit Bots oder teile den Lobby-Code mit deinen Freunden. Mit klassischen Runden und weiteren Spielmodi.",
+      "controls": "WASD bewegen · E benutzen · M Karte · Weitere Tasten im Spiel.",
+      "gallery": [
+        "images/1033a282df47.webp",
+        "images/84d672c82b62.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "Mehrere Spielmodi",
+        "guide": "Online-Lobby erstellen → Code teilen → alle bereit → starten. Bei zwei Menschen mindestens einen Bot ergänzen."
+      }
     },
     {
       "id": "worldglitch",
@@ -115,40 +151,27 @@
       "image": "logos-v1/worldglitch.webp",
       "preview": "previews-v4/worldglitch.mp4",
       "categories": [
+        "mehrspieler",
         "abenteuer",
         "bauen",
         "action"
       ],
       "platform": "browser",
-      "badge": "Neu · Solo",
+      "badge": "Gemeinsame Welt",
       "accent": "#34d8e4",
       "description": "Erkunde eine fremde Welt, sammle Rohstoffe, baue eine Basis und überlebe ihre Reality Glitches. Wähle Survival, Creative oder weitere Spielmodi. Spiele solo oder erstelle eine gemeinsame Onlinewelt. Kostenlose Onlinewelten können bei einem Serverneustart verloren gehen.",
       "controls": "WASD bewegen · Maus umsehen · E benutzen · Tab Inventar und Crafting",
       "gallery": [
         "new-games/worldglitch-gameplay.webp",
         "new-games/worldglitch-menu.webp"
-      ]
-    },
-    {
-      "id": "aftershift",
-      "title": "AFTERSHIFT",
-      "subtitle": "Die Stadt verändert sich um Mitternacht.",
-      "url": "https://aftershift-field-build.valiantglobe.chatgpt.site/?webgames=1",
-      "image": "logos-v1/aftershift.webp",
-      "preview": "previews-v4/aftershift.mp4",
-      "categories": [
-        "abenteuer",
-        "action"
       ],
-      "platform": "browser",
-      "badge": "Neu · Solo",
-      "accent": "#ed794d",
-      "description": "Erkunde eine Stadt am Rand des Zusammenbruchs, sammle Vorräte und folge den Funksignalen. Bereite dich auf Mitternacht vor und finde einen Weg hinaus. Die verlinkte Browserversion ist ein Solo-Spiel.",
-      "controls": "Tastatur und Maus · Die Tastenbelegung findest du unter Controls im Spiel.",
-      "gallery": [
-        "new-games/aftershift-gameplay.webp",
-        "new-games/aftershift-menu.webp"
-      ]
+      "online": {
+        "min": 2,
+        "max": 16,
+        "party": false,
+        "round": "Gemeinsame Welt",
+        "guide": "Multiplayer → Create world → Code teilen. Onlinewelten können bei einem Serverneustart verloren gehen."
+      }
     },
     {
       "id": "gta7-dog",
@@ -163,55 +186,63 @@
         "mehrspieler"
       ],
       "platform": "browser",
-      "badge": "Auf vier Pfoten",
+      "badge": "Online-Revier",
       "accent": "#ff865c",
       "description": "Grand City Dog 1: Erkunde die Stadt als Hund aus der dritten Person. Entdecke Aufträge, Fahrzeuge und Läden oder eröffne ein Online-Revier mit Freunden. Mit Waffen, Verfolgungen und fünf Fahndungsstufen.",
       "controls": "WASD laufen · Shift rennen · J bellen · G Fahrzeug · Tab Menü · T Chat",
       "gallery": [
         "gta7-dog/walk.webp",
         "gta7-dog/menu.webp"
-      ]
+      ],
+      "online": {
+        "min": 2,
+        "max": 4,
+        "party": false,
+        "round": "Freies Erkunden",
+        "guide": "Online → Eigenes Revier eröffnen → Raumcode teilen. Spieler und Chat sind gemeinsam; Verkehr und Missionen laufen pro Gerät."
+      }
     },
     {
-      "id": "sus-station",
-      "title": "3D Among Us",
-      "subtitle": "Wem kannst du vertrauen?",
-      "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
-      "image": "logos-v1/sus-station.webp",
-      "preview": "previews-v4/sus-station.mp4",
+      "id": "subcraftica",
+      "title": "Subcraftica",
+      "subtitle": "Ein Ozean voller Abenteuer.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
+      "image": "images/beb4d1d6a0cc.webp",
+      "preview": "previews-v4/subcraftica.mp4",
       "categories": [
-        "mehrspieler",
+        "abenteuer",
+        "bauen"
+      ],
+      "platform": "browser",
+      "badge": "Solo",
+      "accent": "#00b6c6",
+      "description": "Tauche in eine fremde Ozeanwelt ein, sammle Rohstoffe und baue deine eigene Unterwasserbasis. Wähle Survival, Creative, Peaceful oder Hardcore.",
+      "controls": "Tastatur und Maus · Die Steuerung findest du im Spiel.",
+      "gallery": [
+        "images/e4c779ea027e.webp",
+        "images/a612975253c6.webp"
+      ],
+      "previewLarge": "previews-v4/subcraftica-large.mp4"
+    },
+    {
+      "id": "aftershift",
+      "title": "AFTERSHIFT",
+      "subtitle": "Die Stadt verändert sich um Mitternacht.",
+      "url": "https://aftershift-field-build.valiantglobe.chatgpt.site/?webgames=1",
+      "image": "logos-v1/aftershift.webp",
+      "preview": "previews-v4/aftershift.mp4",
+      "categories": [
+        "abenteuer",
         "action"
       ],
       "platform": "browser",
-      "badge": "Mit Freunden",
-      "accent": "#c2ed68",
-      "description": "SUS STATION: Erledige Aufgaben, finde den Impostor und stimme mit der Crew ab. Spiele solo mit Bots oder teile den Lobby-Code mit deinen Freunden. Mit klassischen Runden und weiteren Spielmodi.",
-      "controls": "WASD bewegen · E benutzen · M Karte · Weitere Tasten im Spiel.",
+      "badge": "Solo",
+      "accent": "#ed794d",
+      "description": "Erkunde eine Stadt am Rand des Zusammenbruchs, sammle Vorräte und folge den Funksignalen. Bereite dich auf Mitternacht vor und finde einen Weg hinaus. Die verlinkte Browserversion ist ein Solo-Spiel.",
+      "controls": "Tastatur und Maus · Die Tastenbelegung findest du unter Controls im Spiel.",
       "gallery": [
-        "images/1033a282df47.webp",
-        "images/84d672c82b62.webp"
-      ]
-    },
-    {
-      "id": "damiancraft",
-      "title": "Damiancraft",
-      "subtitle": "Deine Welt. Deine Regeln.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/downloads/",
-      "image": "logos-v1/damiancraft.webp",
-      "preview": "previews-v4/damiancraft.mp4",
-      "categories": [
-        "bauen",
-        "abenteuer"
-      ],
-      "platform": "download",
-      "badge": "Windows & Mac",
-      "accent": "#a6cd63",
-      "description": "Erkunde Wälder und Berge, entdecke Dimensionen und baue deine eigene Welt. Damiancraft 0.1 Beta ist ein Downloadspiel für Windows und Mac.",
-      "controls": "Für Computer · Installation und Download findest du unten.",
-      "gallery": [
-        "images/98da45682b87.webp",
-        "images/4401ec6c405a.webp"
+        "new-games/aftershift-gameplay.webp",
+        "new-games/aftershift-menu.webp"
       ]
     },
     {
@@ -226,7 +257,7 @@
         "abenteuer"
       ],
       "platform": "browser",
-      "badge": "Die Menschenversion",
+      "badge": "Solo",
       "accent": "#b3a1ed",
       "description": "Die separate Stadtversion mit menschlicher Spielfigur. Erkunde Straßen und Gebäude, probiere Jobs aus und fahre mit Auto oder Velo durch die Stadt.",
       "controls": "WASD bewegen · E/F benutzen · Tab Stadtmenü",
@@ -235,5 +266,6 @@
         "gta7/tower.webp"
       ]
     }
-  ]
+  ],
+  "catalogVersion": 4
 }

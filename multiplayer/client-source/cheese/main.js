@@ -479,11 +479,16 @@ function setup(net) {
     );
     lock();
   });
-  if (net)
-    on("join", () => {
+  if (net) {
+    const joinRoom = () => {
       profile();
       connect(false, $("code").value.toUpperCase().trim());
+    };
+    on("join", joinRoom);
+    $("code").addEventListener("keydown", e => {
+      if (e.key === "Enter") { e.preventDefault(); e.stopPropagation(); joinRoom(); }
     });
+  }
 }
 async function connect(host, code) {
   if(!window.WebgamesMultiplayer && location.protocol!=='file:'){try{await import('https://jpk-hash.github.io/damiancraft-downloads/site-assets/multiplayer-config.js?v=1')}catch{}}
@@ -583,10 +588,21 @@ async function connect(host, code) {
         a.fill +
         " bots" +
         "</p>" +
+        '<label>' + L("Room code", "Raumcode") + '<input id="room-code" readonly style="user-select:text;text-align:center" aria-label="' + L("Room code", "Raumcode") + '" value="' + String(a.code).replace(/[^A-F0-9]/g, "").slice(0, 6) + '"></label>' +
+        btn("copyRoom", L("Copy room code", "Raumcode kopieren"), "mint") +
         (!id && a.count + a.fill > 1
           ? btn("start", L("Start heist", "Los geht’s"), "yellow")
           : L("Waiting for players…", "Warten…")),
     );
+    on("copyRoom", async () => {
+      try {
+        await navigator.clipboard.writeText($("room-code").value);
+        $("copyRoom").textContent = L("Copied!", "Kopiert!");
+      } catch {
+        $("room-code").focus(); $("room-code").select();
+        $("copyRoom").textContent = L("Select the code and copy it", "Code markieren und kopieren");
+      }
+    });
     if ($("start")) on("start", () => ws.send('{"start":true}'));
   };
 }

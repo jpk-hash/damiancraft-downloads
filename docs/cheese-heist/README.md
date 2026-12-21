@@ -1,6 +1,6 @@
 # Cheese Heist · The Crown Job
 
-Browser game: https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=5
+Browser game: https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=6
 
 Published from the owner's Xo58n-7g.zip, with the owner's Gulp.mp4 added as
 caught-gulp.mp4 (original video and audio, unchanged). On a local player's cat
@@ -32,3 +32,6 @@ then cut sharply with A/D near the cat pursuing you for a short stumble and
 25 points. A cooldown prevents repeated rewards. The new shared simulation is
 also included in the optional private server; replace both server and client
 with this updated package when using private multiplayer.
+
+Party-Einstieg: Raumcode per Enter absenden. Im Raum lässt sich der Code auswählen
+und kopieren, auch wenn die automatische Zwischenablage gesperrt ist.
