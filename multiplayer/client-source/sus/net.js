@@ -1,4 +1,4 @@
-import { RelayPeer } from "https://jpk-hash.github.io/damiancraft-downloads/site-assets/relay-peer.js";
+import { RelayPeer } from "./relay-peer.js";
 import { RoomGame } from "./engine.js";
 const PREFIX = "sus-station-v13-";
 export class RoomNetwork {

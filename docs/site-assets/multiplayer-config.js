@@ -1,7 +1,7 @@
-/* Set enabled only after the public backend passes the multiplayer checks. */
+/* Public service verified with separate multiplayer clients. */
 window.WebgamesMultiplayer = Object.freeze({
-  enabled: false,
-  baseUrl: "",
+  enabled: true,
+  baseUrl: "https://webgames-multiplayer.onrender.com",
   endpoint(game) {
     if (!this.enabled || !this.baseUrl)
       throw Error("Der Mehrspieler-Server ist noch nicht freigeschaltet.");

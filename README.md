@@ -1,6 +1,6 @@
 # Damiancraft, GTA 7, Grand City Dog 1 und Subcraftica
 
-Multiplayer-Server vorbereitet (noch nicht öffentlich aktiviert): siehe
+Gemeinsamer Multiplayer-Server für sieben Spiele auf Render eingerichtet: siehe
 [Einrichtung, unterstützte Spiele und Prüfungen](multiplayer/README.md).
 
 Die bisherigen Damiancraft-Downloads bleiben unter [Releases](https://github.com/jpk-hash/damiancraft-downloads/releases) erreichbar.

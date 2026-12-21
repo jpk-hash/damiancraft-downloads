@@ -1,16 +1,16 @@
 # Gemeinsamer Multiplayer-Server für Webgames
 
-**Status: vorbereitet und lokal getestet, noch nicht öffentlich aktiviert.**
-`docs/site-assets/multiplayer-config.js` bleibt bis zum erfolgreichen Test eines
-öffentlichen Servers auf `enabled: false`. Ein Raumknopf auf GitHub Pages ersetzt
-keinen Spielserver: Pages veröffentlicht Dateien und führt diese Node-Server nicht aus.
+**Status: öffentlicher Server eingerichtet und mit getrennten Clients geprüft.**
+Adresse: https://webgames-multiplayer.onrender.com
+Die Konfiguration in `docs/site-assets/multiplayer-config.js` verweist auf diesen
+Server. GitHub Pages veröffentlicht die Spielclients; Render führt die Node-Server aus.
 
 ## Betrieb ohne kostenpflichtigen Tarif
 
 Die `render.yaml` im Repository beschreibt einen einzigen **kostenlosen**
 Render-Web-Service mit Node 22. Der Gateway startet die benötigten Spielserver
 erst beim Verbinden und beendet unbenutzte Prozesse nach zwei Minuten.
-Render muss mit dem Konto verbunden sein, damit der Dienst dort angelegt werden kann.
+Der vorhandene Dienst liegt im bestätigten Workspace „My Workspace“, Region Frankfurt, Tarif Free. Die folgende Reihenfolge beschreibt Einrichtung und spätere Updates.
 
 1. In Render einen Blueprint aus diesem Repository und dem Branch mit dieser
    Änderung erstellen. Alle Dienste müssen den Tarif **Free** verwenden.
@@ -19,12 +19,13 @@ Render muss mit dem Konto verbunden sein, damit der Dienst dort angelegt werden 
 4. Erst danach in `docs/site-assets/multiplayer-config.js` die bestätigte Adresse
    als `baseUrl` eintragen und `enabled: true` setzen. Die HTML-Dateien und diese
    Konfiguration zusammen auf GitHub Pages veröffentlichen.
-5. Für 3D Among Us zusätzlich `client-source/sus/net.js` als `dist/net.js` auf
+5. Für 3D Among Us zusätzlich `client-source/sus/net.js` und `client-source/sus/relay-peer.js` nach `dist/` auf
    der vorhandenen SUS-STATION-Site veröffentlichen. Die Site-Adresse beibehalten:
    sonst liegen die bisherigen lokalen Spielstände unter einer anderen Origin.
 6. Auch über die öffentlichen Spielseiten Erstellen, Beitreten, Start und
-   Nachrichten/Bewegung prüfen. Anschließend den Render-Deploy-Branch auf `main`
-   setzen, falls zunächst der Feature-Branch verwendet wurde.
+   Nachrichten/Bewegung prüfen. Der vorhandene Render-Dienst bezieht den Server aus
+   `codex/online-multiplayer`; diesen Branch erhalten. Änderungen an `main` allein
+   ersetzen diesen Serverstand nicht.
 
 Der kostenlose Dienst kann bei Inaktivität einschlafen. Der erste Start kann
 etwa eine Minute dauern; die Clients warten bis zu 90 Sekunden. Ein gesperrtes
@@ -78,7 +79,9 @@ Die zusätzlichen Browserprüfungen für Cheese Heist und Shopping Cart Chaos
 durchlaufen Erstellen, Beitreten und Start über die tatsächlichen Spielmenüs.
 3D Among Us wurde außerdem mit seiner echten `RoomNetwork`-/`RoomGame`-Logik und
 drei Spielern über den Relay auf gemeinsame Karte, Chat, Start und getrennte Rollen
-geprüft. Das sind lokale Tests, keine Behauptung eines öffentlichen Deployments.
+geprüft. Die sieben Protokolltests bestehen zusätzlich am öffentlichen HTTPS-/WSS-Endpunkt.
+Die beiden Browser-Menütests nutzten den öffentlichen Server über einen TLS-geprüften
+Testproxy, weil Chromium im Testsystem dessen Proxy-Zertifikat nicht vertraut.
 
 Zugelassene Browser-Origins stehen in `server.cjs`; zusätzliche können mit
 `ALLOWED_ORIGINS` als kommaseparierte Liste angegeben werden. Der Gateway prüft
