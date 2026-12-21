@@ -244,7 +244,11 @@ app.refreshProfile = async () => {
 app.mpConnect = async () => {
   if (app.ws && app.ws.connected) return app.ws.welcome;
   if (app.ws) app.closeOnline();
-  const url = serverUrl(P.server);
+  if (!globalThis.WebgamesMultiplayer) {
+    try { await import('https://jpk-hash.github.io/damiancraft-downloads/site-assets/multiplayer-config.js?v=1'); } catch (_) {}
+  }
+  const configured = globalThis.WebgamesMultiplayer?.enabled ? globalThis.WebgamesMultiplayer.endpoint('teppan') : undefined;
+  const url = serverUrl(P.server, configured);
   if (!url) return new Promise((r) => setTimeout(() => r(null), 900));
   const ws = new WsNet({
     url, token: app.account ? app.api.token : null,
@@ -256,7 +260,7 @@ app.mpConnect = async () => {
     },
   });
   app.ws = ws;
-  const w = await ws.connect(3000);
+  const w = await ws.connect(90000);
   if (!w) { if (app.ws === ws) app.ws = null; ws.close(); return null; }
   return w;
 };

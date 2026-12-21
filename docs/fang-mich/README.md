@@ -4,15 +4,15 @@
 
 - Im Browser: `https://jpk-hash.github.io/damiancraft-downloads/fang-mich/`
 - Solo: sechs Welten, ein bis fünf Bots, Runden von 60 Sekunden.
-- Online: direkte PeerJS/WebRTC-Verbindungen mit bis zu sechs Spielern. Benötigt
-  einen erreichbaren PeerJS-Signalisierungsdienst und eine Netzwerkverbindung,
-  die WebRTC zulässt. GitHub Pages führt keinen eigenen WebSocket-Spielserver aus.
+- Online: bis zu sechs Enten über den gemeinsamen Webgames-WebSocket-Server.
+  Raum erstellen, Code teilen und zusammen starten. Der Gastgeber bleibt im Spiel.
+  Der erste Serverstart kann etwa eine Minute dauern.
 - Ein eigener Node.js-Server für private Runden ist im Originalarchiv enthalten.
   Siehe `Liesmich.txt` im Archiv. Er ist für den Solo-Modus nicht erforderlich.
 
 Die eingebetteten Third-Party-Lizenzen im HTML bleiben erhalten. Das Originalarchiv
 wird unverändert zum Download angeboten. Im veröffentlichten HTML wurden nur die
-beiden Downloadpfade `/download` und `/server.zip` auf relative Links angepasst,
+Downloadpfade `/download` und `/server.zip` auf relative Links angepasst,
 damit sie innerhalb des GitHub-Pages-Unterordners funktionieren.
 
 ## Prüfung
@@ -20,7 +20,8 @@ damit sie innerhalb des GitHub-Pages-Unterordners funktionieren.
 Die vorherige Version wurde im Browser mit sechs Enten (fünf Bots) gespielt. Ein PeerJS-Raum konnte
 angelegt werden; der Beitritt eines zweiten Browsers ließ sich in der Cloud-
 Testumgebung nicht bestätigen. Daher ist die direkte Online-Verbindung hier nicht
-als erfolgreich getestet ausgewiesen. Es wurde kein eigener Server veröffentlicht.
+als erfolgreich getestet ausgewiesen. Dieser frühere Stand ist durch den gemeinsamen Server ersetzt: getrennte Clients
+können jetzt am öffentlichen Server Raumdaten in beide Richtungen austauschen.
 
 ## Update: sechs Welten und Parkour
 

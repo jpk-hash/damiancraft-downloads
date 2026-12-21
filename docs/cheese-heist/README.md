@@ -1,6 +1,6 @@
 # Cheese Heist · The Crown Job
 
-Browser game: https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=4
+Browser game: https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=5
 
 Published from the owner's Xo58n-7g.zip, with the owner's Gulp.mp4 added as
 caught-gulp.mp4 (original video and audio, unchanged). On a local player's cat
@@ -19,8 +19,10 @@ npm run build and npm start. The [original package](./Cheese-Heist.zip) is retai
 unchanged for provenance.
 
 Solo includes bots, seven maps, campaign jobs, classic modes and The Crown Job.
-Private multiplayer requires the included updated Node.js server to report cat
-captures. GitHub Pages hosts the static game and does not run a WebSocket backend.
+The published game connects private multiplayer rooms to the shared Webgames
+server. Choose Multiplayer, create a room, share its code and start together.
+The first server start may take about a minute. GitHub Pages hosts the client;
+Render hosts the game server. The standalone ZIP still includes its own optional server.
 
 Versions 3–4: all seven maps are 50% wider and deeper (2.25 times the area), with
 matching room geometry, objective positions, tunnel exits, boundaries, minimap

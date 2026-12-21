@@ -1,10 +1,10 @@
 # Shopping Cart Chaos
 
-Browser game: https://jpk-hash.github.io/damiancraft-downloads/shopping-cart-chaos/?v=2
+Browser game: https://jpk-hash.github.io/damiancraft-downloads/shopping-cart-chaos/?v=3
 Visual map picker: [maps.html](./maps.html)
 
-Updated from the owner's Shopping-Cart-Chaos.zip. The supplied index.html and
-maps.html are published unchanged, with embedded code, art, fonts and sounds.
+Updated from the owner's Shopping-Cart-Chaos.zip. The game retains its embedded code, art, fonts and sounds. The published
+index.html adds the shared multiplayer endpoint; maps.html is unchanged.
 THIRD-PARTY.txt retains the supplied library, font and icon license notices.
 The [original ZIP](./Shopping-Cart-Chaos.zip) includes editable source, build
 scripts, simulation checks and the optional private Node.js server.
@@ -15,5 +15,6 @@ to the normal solo setup for each venue. See [Spielanleitung.md](./Spielanleitun
 
 The game retains its shoppingCartChaos2 local-storage key on the same origin;
 using a version query does not reset an existing browser profile. Online rooms
-require the included Node.js server on a separate host. GitHub Pages publishes
-the static solo game and map picker, and does not run that backend.
+connect to the shared Webgames server: choose Multiplayer, create a room and
+share its code with friends. The first server start may take about a minute.
+GitHub Pages publishes the client; Render runs the multiplayer backend.

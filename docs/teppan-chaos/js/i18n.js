@@ -82,7 +82,7 @@ const en = {
   'tip.influencer': 'Trolls count double chaos. Leaves happy = good post (+0.3 stars).',
   'tip.napper': 'Dozes off when bored. SMACK to wake him up (the useful troll)!',
   // multiplayer
-  mpChecking: 'Checking the kitchen servers...', mpFound: 'Server found!',
+  mpChecking: 'Connecting… The first server start may take up to a minute.', mpFound: 'Server found!',
   mpOffline: 'Server offline – play with bots!', mpSolo: 'The online kitchens are not reachable right now.', playSolo: 'Play Solo',
   mpConnected: 'Connected as {name}', mpGuestNote: 'Playing online as a guest: log in to keep the coins you earn online.',
   quickMatch: 'Quick Match', createRoom: 'Create private kitchen', joinCode: 'Join with code', codePh: 'CODE', join: 'Join',
@@ -234,7 +234,7 @@ const de = {
   'tip.critic': 'Gibt nie Trinkgeld. Perfekt + keine Streiche = +0,6 Sterne. Veräppeln = -0,6!',
   'tip.influencer': 'Streiche zählen doppeltes Chaos. Geht sie glücklich = guter Post (+0,3 Sterne).',
   'tip.napper': 'Döst ein, wenn ihm langweilig ist. KLATSCH weckt ihn (der nützliche Streich)!',
-  mpChecking: 'Suche die Küchen-Server...', mpFound: 'Server gefunden!',
+  mpChecking: 'Verbinden… Der erste Serverstart kann bis zu einer Minute dauern.', mpFound: 'Server gefunden!',
   mpOffline: 'Server offline – spiel mit Bots!', mpSolo: 'Die Online-Küchen sind gerade nicht erreichbar.', playSolo: 'Solo spielen',
   mpConnected: 'Verbunden als {name}', mpGuestNote: 'Du spielst online als Gast: Melde dich an, um Online-Münzen zu behalten.',
   quickMatch: 'Schnelles Spiel', createRoom: 'Private Küche erstellen', joinCode: 'Mit Code beitreten', codePh: 'CODE', join: 'Beitreten',
