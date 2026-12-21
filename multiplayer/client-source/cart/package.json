@@ -1,0 +1,24 @@
+{
+  "name": "shopping-cart-chaos",
+  "version": "1.0.0",
+  "description": "Shopping Cart Chaos game, shared simulation and WebSocket server",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node checks.js",
+    "test:network": "node net.js",
+    "test:race": "node race-net.js"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
+    "@fontsource/luckiest-guy": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "lucide-static": "^1.92.0",
+    "three": "^0.171.0",
+    "ws": "^8.23.2"
+  },
+  "private": true
+}

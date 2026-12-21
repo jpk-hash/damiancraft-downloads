@@ -1,0 +1,1 @@
+{"name":"webgames-multiplayer","version":"1.0.0","private":true,"engines":{"node":">=22.13"},"scripts":{"start":"node server.cjs","test":"node test.cjs"},"dependencies":{"http-proxy":"1.18.1","ws":"8.23.2"}}

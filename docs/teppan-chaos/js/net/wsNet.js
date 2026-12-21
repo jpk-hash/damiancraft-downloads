@@ -79,7 +79,7 @@ export class WsNet {
   get connected() { return !!(this.ws && this.ws.readyState === 1 && this.welcome); }
 
   /** open the socket and say hello; resolves the welcome message, or null (offline / timeout) */
-  connect(timeoutMs = 3000) {
+  connect(timeoutMs = 90000) {
     return new Promise((resolve) => {
       if (!this.url || typeof WebSocket === 'undefined') return resolve(null);
       let done = false;
