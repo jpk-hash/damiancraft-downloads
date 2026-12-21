@@ -668,12 +668,15 @@ function multi() {
       '">' +
       btn(tr('Join room', 'Beitreten'), 'wifi', 'sky', 'join'),
   )
+  $('code').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); connect('join') }
+  })
 }
 function lobby() {
   show(
     'lobby',
     tr('Private room', 'Privater Raum'),
-    item(tr('Room code', 'Raumcode'), chip(room.code + ' ' + icon('copy'), 'copy', true)) +
+    item(tr('Room code', 'Raumcode'), '<span style="display:inline-flex;align-items:center;gap:8px"><input id="lobby-code" readonly aria-label="' + tr('Room code', 'Raumcode') + '" value="' + esc(room.code) + '" style="width:8ch;text-align:center;user-select:text">' + chip(tr('Copy', 'Kopieren'), 'copy', true) + '</span>') +
       picker(true) +
       '<div class="inset">' +
       room.people
@@ -962,13 +965,18 @@ function action(a) {
   if (a === 'host' || a === 'join') connect(a)
   if (a === 'copy') {
     let code = room.code
+    const selectCode = () => {
+      const field = $('lobby-code')
+      if (field) { field.focus(); field.select() }
+      toast(tr('Code selected. Copy it: ', 'Code markiert. Kopiere ihn: ') + code)
+    }
     try {
       navigator.clipboard
         .writeText(code)
         .then(() => toast(tr('Copied ', 'Kopiert ') + code))
-        .catch(() => toast(code))
+        .catch(selectCode)
     } catch {
-      toast(code)
+      selectCode()
     }
   }
   if (a === 'start') {

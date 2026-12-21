@@ -1,9 +1,12 @@
-# Damiancraft, GTA 7, Grand City Dog 1 und Subcraftica
+# Webgames · kurze Runden mit Freunden
 
 Gemeinsamer Multiplayer-Server für sieben Spiele auf Render eingerichtet: siehe
 [Einrichtung, unterstützte Spiele und Prüfungen](multiplayer/README.md).
 
-Die bisherigen Damiancraft-Downloads bleiben unter [Releases](https://github.com/jpk-hash/damiancraft-downloads/releases) erreichbar.
+[Webgames öffnen](https://damiancraft.com/): kleine, chaotische Browserspiele mit Raumcodes.
+Im Fokus stehen Fang mich, Shopping Cart Chaos, Cheese Heist, Teppan Chaos und
+3D Among Us. Zehn Spiele bleiben verfügbar; das alte Damiancraft-Downloadspiel
+wird im Portal nicht mehr angeboten.
 
 ## Browser-Spiele
 
@@ -98,3 +101,27 @@ Webgames (10. Dezember 2026): Portalmarke und Browser-Titel heissen Webgames, di
 Der vorhandene Phonk-Trailer wurde zusaetzlich auf 960x540/30 fps mit unveraenderter AAC-Musik umgerechnet; die Datei ist rund ein Drittel kleiner.
 
 Neue Spiele auf Webgames: WORLDGLITCH aus der bereitgestellten Standalone-Datei als Browser-Solospiel unter /worldglitch/; sein Multiplayer benoetigt einen separat laufenden Node/WebSocket-Server. AFTERSHIFT wird auf Wunsch des Eigentuemers oeffentlich ueber die vorhandene Sites-Adresse verlinkt. Beide mit echten Spielaufnahmen, Vorschaubildern, Infokarten und Galerie. Der Katalog und die statischen Startseiten enthalten nun sieben Spiele. Neuer 24-Sekunden-Trailer mit Gameplay aus allen sieben Spielen und unveraenderter Phonk-Musik.
+
+## Webgames: kurze Runden mit Freunden
+
+Der Katalog stellt fünf Partyspiele voran: Fang mich, Shopping Cart Chaos,
+Cheese Heist, Teppan Chaos und 3D Among Us. Gruppengröße, tatsächliche Raumkapazität
+und Beitrittsschritte helfen bei der Auswahl. Alle sieben Online-Spiele werden
+als solche gefiltert; zwei längere Onlinewelten und drei Solospiele bleiben erreichbar.
+Damiancraft wird im Portal nicht mehr beworben. Alte Releases bleiben erhalten.
+
+Die neue Oberfläche liegt in `docs/site-assets/portal-v4.css/js`. Der bisherige
+`portal-v3.js`-Pfad bleibt als Einstieg für vorhandene Infomaniak-Dateien bestehen.
+`node tools/build-party-portal.cjs` erzeugt die vier identischen Startseiten aus
+`portal-source/index.template.html` und dem Katalog, einschließlich Offline-Rückfall,
+strukturierten Daten und Prüfsummen. Anleitung: `docs/setup/SPIELE_HINZUFUEGEN.md`.
+
+Cheese Heist und Cart Chaos lassen Raumcodes mit Enter absenden. Ihre Raumcodes
+sind auswählbar; Clipboard-Sperren verhindern das manuelle Kopieren nicht mehr.
+Die Portal-Überarbeitung verbessert Auswahl und Einstieg. Sie ist keine Behauptung,
+dass Grafik oder Bildrate sämtlicher Spiele überarbeitet wurden.
+
+Portal-Prüfung: `node tools/test-party-portal.cjs` mit installiertem Playwright
+und Chromium; `CHROMIUM_PATH` kann den Browserpfad vorgeben. Die 55 Browserchecks
+decken Gruppenfilter, Suche, Spielstände, Clipboard-Sperren, mobile Layouts,
+Vorschauen, Offline-Katalog, statischen Rückfall und die alte Einstiegs-URL ab.

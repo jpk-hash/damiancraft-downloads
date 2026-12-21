@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Webgames · Kleine Spiele. Großes Chaos.</title>
+<meta name="description" content="Chaotische Browser-Minispiele mit Freunden: Fang mich, Einkaufsrennen, Käseraub und mehr. Spiel wählen, Raumcode teilen, zusammen loslegen.">
+<meta name="theme-color" content="#10121c">
+<meta property="og:title" content="Webgames · Kleine Spiele. Großes Chaos.">
+<meta property="og:site_name" content="Webgames">
+<meta property="og:description" content="Kurze Runden mit deiner Gruppe. Direkt im Browser, mit Raumcode.">
+<link rel="icon" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/webgames-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/webgames-touch.png">
+<style>:root{color-scheme:dark;background:#10121c;color:#f5f5ff;font-family:system-ui,sans-serif}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#10121c}.topbar{height:76px;padding:0 28px;display:flex;align-items:center;gap:20px;background:#141724}.brand{color:white;text-decoration:none;font-size:25px;font-weight:900}.portal-layout{display:grid;grid-template-columns:208px minmax(0,1fr);max-width:1600px;margin:auto}.sidebar{padding:28px 16px}.sidebar nav{display:grid;gap:6px}main{padding:28px 30px;min-width:0}.party-hero{padding:26px 30px;border-radius:22px;background:#29233d}.game-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.game-card{background:#202537;border-radius:16px;overflow:hidden;min-width:0}.game-media{aspect-ratio:16/9;position:relative;background:#11131e}.game-media img{width:100%;height:100%;object-fit:contain}.game-copy{padding:14px 15px}.game-link{color:white;text-decoration:none}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.js body:not([data-catalog-ready]) .game-card[data-party=false]{display:none}@media(max-width:1100px){.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.portal-layout{display:block}.sidebar{display:none}.topbar{height:110px}main{padding:18px 16px}}@media(min-width:1450px){.game-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}</style>
+<link rel="stylesheet" href="https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v4.css?v=1">
+<script>document.documentElement.classList.add('js')</script>
+<script src="https://jpk-hash.github.io/damiancraft-downloads/site-assets/portal-v4.js?v=1" onerror="document.documentElement.classList.remove('js')" defer>
+</script>
+<script type="application/ld+json">{{SCHEMA}}</script>
+</head>
+<body class="portal" data-portal="1" data-portal-version="4">
+<a class="skip-link" href="#spiele">Zu den Spielen</a>
+<header class="topbar">
+<a class="brand" href="#spiele" aria-label="Webgames Startseite">
+<span class="brand-mark" aria-hidden="true">w</span>webgames<span class="brand-point">.</span>
+</a>
+<label class="search-box">
+<span aria-hidden="true">⌕</span>
+<span class="sr-only">Spiele suchen</span>
+<input id="game-search" type="search" placeholder="Welches Chaos suchst du?" autocomplete="off">
+<kbd aria-hidden="true">/</kbd>
+</label>
+<button class="surprise" id="surprise">Überrasch mich</button>
+<a id="header-donate" class="header-donate" href="https://revolut.me/juliok8s" target="_blank" rel="noopener noreferrer" aria-label="Mit Revolut spenden (neuer Tab)">♥ Spenden</a>
+<button class="mobile-menu" id="mobile-menu" aria-label="Kategorien öffnen" aria-expanded="false" aria-controls="sidebar">Menü</button>
+</header>
+<div class="portal-layout">
+<aside class="sidebar" id="sidebar">
+<p class="nav-caption">DEINE GRUPPE. EURE RUNDE.</p>
+<nav aria-label="Spielekategorien">{{NAV}}</nav>
+<div class="sidebar-note">
+<strong>Ein Code. Alle dabei.</strong>
+<p>Eine Person eröffnet den Raum. Die anderen treten mit dem Code bei.</p>
+</div>
+<a class="feedback-link" href="https://github.com/jpk-hash/damiancraft-downloads/issues/new" target="_blank" rel="noopener noreferrer">Idee oder Fehler?</a>
+</aside>
+<main id="spiele">
+<section class="party-hero" aria-labelledby="party-title">
+<div>
+<span class="eyebrow">SPIELPAUSE MIT FREUNDEN</span>
+<h1 id="party-title">Kleine Spiele.<br>
+<span>Großes Chaos.</span>
+</h1>
+<p>Enten jagen, Käse klauen, Einkaufswagen crashen. Such dir eine Runde für deine Gruppe.</p>
+<div class="hero-tags">
+<span>Direkt im Browser</span>
+<span>Mit Raumcode</span>
+<span>Ohne Installation</span>
+</div>
+</div>
+<ol class="hero-steps" aria-label="Zusammen spielen">
+<li>
+<b>1</b> Spiel wählen</li>
+<li>
+<b>2</b> Raum erstellen</li>
+<li>
+<b>3</b> Code teilen & loslegen</li>
+</ol>
+</section>
+<section class="collection-heading">
+<div>
+<h2 id="collection-title">Eure nächste Chaospause</h2>
+<p id="collection-description">Fünf Partyspiele für die nächste gemeinsame Runde.</p>
+</div>
+<label class="group-size" for="group-size">Wie viele seid ihr?<select id="group-size">
+<option value="0">Egal wie viele</option>{{GROUPS}}</select>
+</label>
+</section>
+<div class="quick-filters" aria-label="Spielauswahl">{{FILTERS}}</div>
+<p class="sr-only" id="result-status" role="status" aria-live="polite">Spiele geladen</p>
+<div class="game-grid" id="game-grid" data-view="party">{{CARDS}}</div>
+<div class="empty-state" id="empty-state" hidden>
+<h3 id="empty-title">Kein Spiel gefunden</h3>
+<p id="empty-description">Versuch eine andere Gruppe oder Kategorie.</p>
+<button class="primary-button" id="reset-filters">Auswahl zurücksetzen</button>
+</div>
+<section class="recent-section" id="recent-section" hidden>
+<div class="section-row">
+<h2>Noch eine Runde?</h2>
+<button class="text-button" id="clear-recent">Verlauf löschen</button>
+</div>
+<div class="recent-grid" id="recent-grid">
+</div>
+</section>
+<section class="solo-note">
+<div>
+<h2>Heute lieber allein?</h2>
+<p>Unterwasser-Abenteuer und die anderen Welten bleiben auch dabei.</p>
+</div>
+<button class="secondary-button" data-filter="solo">Solospiele entdecken</button>
+</section>
+<section id="support" class="support-panel">
+<div>
+<h2>Mehr gute Runden möglich machen.</h2>
+<p>Unterstütze die Weiterentwicklung mit einer freiwilligen Spende.</p>
+</div>
+<a id="support-button" class="primary-button" href="https://revolut.me/juliok8s" target="_blank" rel="noopener noreferrer">Mit Revolut spenden</a>
+</section>
+<noscript>
+<p class="noscript-message">Alle {{GAME_COUNT}} Spielelinks funktionieren ohne JavaScript. Für Gruppenauswahl, Merkliste und Vorschauen aktiviere JavaScript.</p>
+</noscript>
+<footer class="portal-footer">
+<a class="footer-brand" href="#spiele">webgames.</a>
+<span>Zusammen spielen. Gemeinsam Chaos machen.</span>
+<nav aria-label="Weitere Links">
+<a href="https://github.com/jpk-hash/damiancraft-downloads/issues/new" target="_blank" rel="noopener noreferrer">Feedback</a>
+<button class="text-button" id="privacy-button">Auf deinem Gerät</button>
+</nav>
+<small>Spielstände bleiben beim jeweiligen Spiel. Der erste Online-Start kann etwa eine Minute dauern. Onlinewelten können bei Serverneustarts verloren gehen.</small>
+</footer>
+</main>
+</div>
+<dialog class="game-dialog" id="game-dialog" aria-labelledby="dialog-title">
+<button class="dialog-close" id="close-dialog" aria-label="Schließen">×</button>
+<div id="dialog-content">
+</div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite">
+</div>
+<script id="portal-catalog" type="application/json">{{CATALOG}}</script>
+</body>
+</html>
