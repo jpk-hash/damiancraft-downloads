@@ -48,6 +48,7 @@ die einzelnen Spiele begrenzen ihre Räume zusätzlich.
 | Teppan Chaos | `/v1/teppan` | ursprünglicher Küchenserver |
 | GTA 7, Hundeversion | `/v1/gcd/api/*` | ursprünglicher HTTPS-Raumdienst mit SQLite-Adapter |
 | 3D Among Us / SUS STATION | `/v1/peer` | WebSocket-Relay, Simulation beim Gastgeber |
+| Stuble Guys | `/v1/stuble` | autoritative Rennsimulation, 2–8 Menschen und Bot-Füllung |
 
 GTA 7 teilt Spielerpositionen, Chat und begrenzte Effekte; Verkehr und Missionen
 laufen wie bisher auf jedem Gerät separat. Die Menschenversion wird durch diese
@@ -110,3 +111,9 @@ Standalone-ZIP-Downloads bleiben unverändert und können weiter mit ihrem eigen
 lokalen Server benutzt werden. Fang mich und WORLDGLITCH behalten ihre bisherigen
 Bundles; dort sind die zentralen Endpunkte und längeren Verbindungszeiten ergänzt.
 Manuell konfigurierte WORLDGLITCH-Server bleiben benutzbar.
+
+Stuble Guys verwendet die Simulation aus dem bereitgestellten HTML-Spiel. Der Server
+prüft Bewegung und Aktionen, verwaltet Raumcodes, Kartenvoting und Gastgeberrechte.
+Optionale Party-Kräfte sind auf den jeweiligen privaten Spielraum begrenzt und
+vergeben keine Website-Administratorrechte. `test-stuble.cjs` prüft zwei unabhängige
+Clients, Bewegung/Sprung, Abstimmen, Startberechtigung und den privaten Kräftecode.

@@ -1,11 +1,40 @@
 {
   "games": [
     {
+      "id": "stuble-guys",
+      "title": "Stuble Guys",
+      "subtitle": "Springen. Stolpern. Freunde überholen.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/stuble-guys/?v=1",
+      "image": "covers-v3/stuble-guys.webp",
+      "preview": "previews-v5/stuble-guys.mp4",
+      "previewLarge": "previews-v5/stuble-guys-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "2–8 Spieler",
+      "accent": "#ffcb35",
+      "description": "Rase mit deinen Freunden durch bunte Hindernisparcours, springe über drehende Balken und hechte im richtigen Moment nach vorne. Entdecke acht Karten mit Rennen, Überlebensrunden und Sternenjagd. Wähle aus 36 Figuren, Farben und kosmetischen Flügeln. Spiele online mit 2–8 Freunden über einen Raumcode oder Einladungslink; Bot-Gegner füllen die Rennen auf bis zu 32 Figuren. Zwei oder drei Personen können sich auch eine Tastatur teilen. Solo sind alle Karten und der Sky Cup spielbar. Für schwächere Geräte gibt es einen Lite-Modus. Münzen und Fortschritt bleiben im Browser.",
+      "controls": "WASD oder Pfeiltasten bewegen · Leertaste springen · Shift hechten · Touch-Joystick und Sprungtaste · Gemeinsame Tastatur: P1 WASD/Leertaste, P2 Pfeile/Enter, P3 IJKL/U",
+      "gallery": [
+        "stuble-guys/gameplay.webp",
+        "stuble-guys/menu.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "Kurze Rennen & Survival",
+        "guide": "With friends → Create online room → Raumcode oder Einladungslink teilen → Start match."
+      }
+    },
+    {
       "id": "fang-mich",
       "title": "Fang mich!",
       "subtitle": "Eine Minute. Sechs Enten. Totales Chaos.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/fang-mich/?v=3",
-      "image": "logos-v2/fang-mich.webp",
+      "image": "covers-v3/fang-mich.webp",
       "preview": "previews-v5/fang-mich.mp4",
       "categories": [
         "mehrspieler",
@@ -34,7 +63,7 @@
       "title": "Shopping Cart Chaos",
       "subtitle": "Deine Freunde. Eure Einkaufswagen. Vollgas.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/shopping-cart-chaos/?v=4",
-      "image": "logos-v2/shopping-cart-chaos.webp",
+      "image": "covers-v3/shopping-cart-chaos.webp",
       "preview": "previews-v5/shopping-cart-chaos.mp4",
       "categories": [
         "mehrspieler",
@@ -63,7 +92,7 @@
       "title": "Cheese Heist",
       "subtitle": "Käse klauen. Katze austricksen.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=6",
-      "image": "logos-v2/cheese-heist.webp",
+      "image": "covers-v3/cheese-heist.webp",
       "preview": "previews-v5/cheese-heist.mp4",
       "categories": [
         "mehrspieler",
@@ -93,7 +122,7 @@
       "title": "Teppan Chaos",
       "subtitle": "Vier Köche. Eine Küche. Was soll schiefgehen?",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/teppan-chaos/?v=mp1",
-      "image": "logos-v2/teppan-chaos.webp",
+      "image": "covers-v3/teppan-chaos.webp",
       "preview": "previews-v5/teppan-chaos.mp4",
       "categories": [
         "mehrspieler",
@@ -122,7 +151,7 @@
       "title": "3D Among Us",
       "subtitle": "Wem kannst du vertrauen?",
       "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
-      "image": "logos-v2/sus-station.webp",
+      "image": "covers-v3/sus-station.webp",
       "preview": "previews-v5/sus-station.mp4",
       "categories": [
         "mehrspieler",
@@ -151,7 +180,7 @@
       "title": "WORLDGLITCH",
       "subtitle": "Die Welt spielt nach neuen Regeln.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/worldglitch/?v=mp1",
-      "image": "logos-v2/worldglitch.webp",
+      "image": "covers-v3/worldglitch.webp",
       "preview": "previews-v5/worldglitch.mp4",
       "categories": [
         "mehrspieler",
@@ -182,7 +211,7 @@
       "title": "GTA 7 · Hundeversion",
       "subtitle": "Vier Pfoten. Eine ganze Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/gcd1/?v=mp1",
-      "image": "logos-v2/gta7-dog.webp",
+      "image": "covers-v3/gta7-dog.webp",
       "preview": "previews-v5/gta7-dog.mp4",
       "categories": [
         "action",
@@ -212,7 +241,7 @@
       "title": "Subcraftica",
       "subtitle": "Ein Ozean voller Abenteuer.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
-      "image": "logos-v2/subcraftica.webp",
+      "image": "covers-v3/subcraftica.webp",
       "preview": "previews-v5/subcraftica.mp4",
       "categories": [
         "abenteuer",
@@ -234,7 +263,7 @@
       "title": "AFTERSHIFT",
       "subtitle": "Die Stadt verändert sich um Mitternacht.",
       "url": "https://aftershift-field-build.valiantglobe.chatgpt.site/?webgames=1",
-      "image": "logos-v2/aftershift.webp",
+      "image": "covers-v3/aftershift.webp",
       "preview": "previews-v5/aftershift.mp4",
       "categories": [
         "abenteuer",
@@ -256,7 +285,7 @@
       "title": "GTA 7 · Menschenversion",
       "subtitle": "Deine Runde durch die Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/damiancity/",
-      "image": "logos-v2/gta7-human.webp",
+      "image": "covers-v3/gta7-human.webp",
       "preview": "previews-v5/gta7-human.mp4",
       "categories": [
         "action",
@@ -275,5 +304,5 @@
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 2
+  "mediaVersion": 3
 }
