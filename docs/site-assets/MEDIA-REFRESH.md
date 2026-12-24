@@ -1,4 +1,21 @@
-# Game artwork and previews, revision 2
+# Game artwork and previews
+
+## Revision 3: illustrated action covers and Stuble Guys
+
+`covers-v3` contains eleven newly generated illustrated game covers, with large
+characters, saturated backgrounds and bold title lettering. These are promotional
+illustrations. Stuble Guys uses a screenshot of its actual runner as the character
+reference. Original PNGs remain in the working media archive; public WebP copies
+retain the original dimensions and framing.
+
+Stuble Guys has a new five-second, fixed-step 30 fps recording of its real 3D
+race. Its 640px and 960px preview versions use the same fast-start, silent H.264
+format as the other previews. The two gallery images are actual game captures.
+All eleven previews load only on hover or manual request.
+
+The previous wordmarks and preview assets remain archived for cached pages.
+
+## Revision 2: wordmarks and preview refresh
 
 The `logos-v2` wordmarks were generated for Webgames with the image generation
 tool. Each game has its own emblem and four-color palette, with a shared quiet
