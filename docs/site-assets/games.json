@@ -5,8 +5,8 @@
       "title": "Fang mich!",
       "subtitle": "Eine Minute. Sechs Enten. Totales Chaos.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/fang-mich/?v=3",
-      "image": "logos-v1/fang-mich.webp",
-      "preview": "previews-v4/fang-mich.mp4",
+      "image": "logos-v2/fang-mich.webp",
+      "preview": "previews-v5/fang-mich.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -26,15 +26,16 @@
         "party": true,
         "round": "60 Sekunden",
         "guide": "Online → Raum erstellen → Code teilen."
-      }
+      },
+      "previewLarge": "previews-v5/fang-mich-large.mp4"
     },
     {
       "id": "shopping-cart-chaos",
       "title": "Shopping Cart Chaos",
       "subtitle": "Deine Freunde. Eure Einkaufswagen. Vollgas.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/shopping-cart-chaos/?v=4",
-      "image": "logos-v1/shopping-cart-chaos.webp",
-      "preview": "previews-v4/shopping-cart-chaos.mp4",
+      "image": "logos-v2/shopping-cart-chaos.webp",
+      "preview": "previews-v5/shopping-cart-chaos.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -54,15 +55,16 @@
         "party": true,
         "round": "Rennen & Chaos",
         "guide": "Multiplayer → Raum erstellen → Code teilen → Rennen starten."
-      }
+      },
+      "previewLarge": "previews-v5/shopping-cart-chaos-large.mp4"
     },
     {
       "id": "cheese-heist",
       "title": "Cheese Heist",
       "subtitle": "Käse klauen. Katze austricksen.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=6",
-      "image": "logos-v1/cheese-heist.webp",
-      "preview": "previews-v4/cheese-heist.mp4",
+      "image": "logos-v2/cheese-heist.webp",
+      "preview": "previews-v5/cheese-heist.mp4",
       "categories": [
         "mehrspieler",
         "action",
@@ -77,7 +79,7 @@
         "new-games-2/cheese-heist-gameplay.webp",
         "new-games-2/cheese-heist-menu.webp"
       ],
-      "previewLarge": "previews-v4/cheese-heist-large.mp4",
+      "previewLarge": "previews-v5/cheese-heist-large.mp4",
       "online": {
         "min": 2,
         "max": 8,
@@ -91,8 +93,8 @@
       "title": "Teppan Chaos",
       "subtitle": "Vier Köche. Eine Küche. Was soll schiefgehen?",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/teppan-chaos/?v=mp1",
-      "image": "logos-v1/teppan-chaos.webp",
-      "preview": "previews/teppan-chaos.mp4",
+      "image": "logos-v2/teppan-chaos.webp",
+      "preview": "previews-v5/teppan-chaos.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -106,7 +108,7 @@
         "images/teppan-chaos-gameplay.webp",
         "images/teppan-chaos-handy.webp"
       ],
-      "previewLarge": "previews/teppan-chaos-large.mp4",
+      "previewLarge": "previews-v5/teppan-chaos-large.mp4",
       "online": {
         "min": 2,
         "max": 4,
@@ -120,8 +122,8 @@
       "title": "3D Among Us",
       "subtitle": "Wem kannst du vertrauen?",
       "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
-      "image": "logos-v1/sus-station.webp",
-      "preview": "previews-v4/sus-station.mp4",
+      "image": "logos-v2/sus-station.webp",
+      "preview": "previews-v5/sus-station.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -141,15 +143,16 @@
         "party": true,
         "round": "Mehrere Spielmodi",
         "guide": "Online-Lobby erstellen → Code teilen → alle bereit → starten. Bei zwei Menschen mindestens einen Bot ergänzen."
-      }
+      },
+      "previewLarge": "previews-v5/sus-station-large.mp4"
     },
     {
       "id": "worldglitch",
       "title": "WORLDGLITCH",
       "subtitle": "Die Welt spielt nach neuen Regeln.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/worldglitch/?v=mp1",
-      "image": "logos-v1/worldglitch.webp",
-      "preview": "previews-v4/worldglitch.mp4",
+      "image": "logos-v2/worldglitch.webp",
+      "preview": "previews-v5/worldglitch.mp4",
       "categories": [
         "mehrspieler",
         "abenteuer",
@@ -171,15 +174,16 @@
         "party": false,
         "round": "Gemeinsame Welt",
         "guide": "Multiplayer → Create world → Code teilen. Onlinewelten können bei einem Serverneustart verloren gehen."
-      }
+      },
+      "previewLarge": "previews-v5/worldglitch-large.mp4"
     },
     {
       "id": "gta7-dog",
       "title": "GTA 7 · Hundeversion",
       "subtitle": "Vier Pfoten. Eine ganze Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/gcd1/?v=mp1",
-      "image": "logos-v1/gta7-dog.webp",
-      "preview": "previews-v4/gta7-dog.mp4",
+      "image": "logos-v2/gta7-dog.webp",
+      "preview": "previews-v5/gta7-dog.mp4",
       "categories": [
         "action",
         "abenteuer",
@@ -200,15 +204,16 @@
         "party": false,
         "round": "Freies Erkunden",
         "guide": "Online → Eigenes Revier eröffnen → Raumcode teilen. Spieler und Chat sind gemeinsam; Verkehr und Missionen laufen pro Gerät."
-      }
+      },
+      "previewLarge": "previews-v5/gta7-dog-large.mp4"
     },
     {
       "id": "subcraftica",
       "title": "Subcraftica",
       "subtitle": "Ein Ozean voller Abenteuer.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
-      "image": "images/beb4d1d6a0cc.webp",
-      "preview": "previews-v4/subcraftica.mp4",
+      "image": "logos-v2/subcraftica.webp",
+      "preview": "previews-v5/subcraftica.mp4",
       "categories": [
         "abenteuer",
         "bauen"
@@ -222,15 +227,15 @@
         "images/e4c779ea027e.webp",
         "images/a612975253c6.webp"
       ],
-      "previewLarge": "previews-v4/subcraftica-large.mp4"
+      "previewLarge": "previews-v5/subcraftica-large.mp4"
     },
     {
       "id": "aftershift",
       "title": "AFTERSHIFT",
       "subtitle": "Die Stadt verändert sich um Mitternacht.",
       "url": "https://aftershift-field-build.valiantglobe.chatgpt.site/?webgames=1",
-      "image": "logos-v1/aftershift.webp",
-      "preview": "previews-v4/aftershift.mp4",
+      "image": "logos-v2/aftershift.webp",
+      "preview": "previews-v5/aftershift.mp4",
       "categories": [
         "abenteuer",
         "action"
@@ -243,15 +248,16 @@
       "gallery": [
         "new-games/aftershift-gameplay.webp",
         "new-games/aftershift-menu.webp"
-      ]
+      ],
+      "previewLarge": "previews-v5/aftershift-large.mp4"
     },
     {
       "id": "gta7-human",
       "title": "GTA 7 · Menschenversion",
       "subtitle": "Deine Runde durch die Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/damiancity/",
-      "image": "logos-v1/gta7-human.webp",
-      "preview": "previews-v4/gta7-human.mp4",
+      "image": "logos-v2/gta7-human.webp",
+      "preview": "previews-v5/gta7-human.mp4",
       "categories": [
         "action",
         "abenteuer"
@@ -264,8 +270,10 @@
       "gallery": [
         "gta7/jobs.webp",
         "gta7/tower.webp"
-      ]
+      ],
+      "previewLarge": "previews-v5/gta7-human-large.mp4"
     }
   ],
-  "catalogVersion": 4
+  "catalogVersion": 4,
+  "mediaVersion": 2
 }
