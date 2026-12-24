@@ -21,6 +21,7 @@ const specs = {
   teppan: { entry: "server/server.js", path: "/ws" },
   gcd: { entry: "server.mjs", path: "/" },
   peer: { entry: "server.cjs", path: "/" },
+  stuble: { entry: "server.cjs", path: "/" },
 };
 const running = new Map(),
   connections = new Set();
