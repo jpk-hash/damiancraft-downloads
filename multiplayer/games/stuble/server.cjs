@@ -1,6 +1,6 @@
 "use strict";
 const http = require('node:http');
-const { randomInt, randomBytes } = require('node:crypto');
+const { randomInt } = require('node:crypto');
 const { WebSocketServer } = require('ws');
 const sim = require('./sim.cjs');
 const rooms = new Map();
@@ -22,13 +22,13 @@ function roomView(r) {
   r.users.forEach((u,id)=>send(u.ws,{type:'room',code:r.code,id,map:r.map,fun:r.fun,...(id===0&&r.fun?{key:r.key}:{}),users:r.users.map(p=>({name:p.name,avatar:p.avatar,color:p.color,wing:p.wing,vote:p.vote,points:p.points,admin:p.admin}))}));
 }
 function chooseMap(r) {
-  const counts=Array(8).fill(0);for(const u of r.users)counts[u.vote]++;
+  const counts=Array(11).fill(0);for(const u of r.users)counts[u.vote]++;
   const best=Math.max(...counts),host=r.users[0].vote;
   r.map=counts[host]===best?host:counts.indexOf(best);
 }
 function snapshot(r) {
   const g=r.game;
-  const tick={type:'tick',t:g.elapsed,n:g.finished,fx:g.fx,stars:g.stars,over:g.over,p:g.players.map(p=>[p.x,p.z,p.y,p.stun,p.cool,p.dash,p.lives,p.rank,p.fly,p.immune,p.boost,p.gun,p.score,p.shield,p.facing,p.running])};
+  const tick={type:'tick',t:g.elapsed,n:g.finished,fx:g.fx,stars:g.stars,over:g.over,p:g.players.map(p=>[p.x,p.z,p.y,p.stun,p.cool,p.dash,p.lives,p.rank,p.fly,p.immune,p.boost,p.gun,p.score,p.shield,p.facing,p.running,p.slide])};
   for(const u of r.users)send(u.ws,tick);
 }
 function start(r) {
@@ -53,19 +53,19 @@ wss.on('connection',(ws,req)=>{
         if(rooms.size>=maxRooms)return error(ws,'All rooms are busy. Try again shortly.');
         const alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let code;
         do{code=Array.from({length:5},()=>alphabet[randomInt(alphabet.length)]).join('');}while(rooms.has(code));
-        room={code,map:int(m.map,0,7),fun:m.fun===true,key:randomBytes(6).toString('base64url'),users:[],game:null,finished:false};rooms.set(code,room);
+        room={code,map:int(m.map,0,10),fun:m.fun===true,key:Array.from({length:8},()=>alphabet[randomInt(alphabet.length)]).join(''),users:[],game:null,finished:false};rooms.set(code,room);
       }else if(m.type==='join'){
         room=typeof m.code==='string'?rooms.get(m.code.toUpperCase()):null;
         if(!room)return error(ws,'Room not found. Check the five-character code.');
         if(room.game&&!room.game.over){room=null;return error(ws,'This round is already running. Join after it finishes.');}
         if(room.users.length>=8){room=null;return error(ws,'This room already has eight players.');}
       }else return;
-      user={ws,name:nickname(m.name),avatar:int(m.avatar,0,35),color:int(m.color,0,9),ears:m.ears!==false,wing:int(m.wing,0,3),vote:room.map,points:0,admin:room.users.length===0&&room.fun,input:{},inputAt:Date.now()};
+      user={ws,name:nickname(m.name),avatar:int(m.avatar,0,107),color:int(m.color,0,9),ears:m.ears!==false,wing:int(m.wing,0,3),vote:room.map,points:0,admin:room.users.length===0&&room.fun,input:{},inputAt:Date.now()};
       room.users.push(user);clearTimeout(joinTimeout);roomView(room);return;
     }
     if(m.type==='move'){user.input={x:axis(m.x),z:axis(m.z)};user.inputAt=Date.now();}
     else if(m.type==='act'&&room.game&&!room.game.over&&['jump','dive','fly','blast','pulse'].includes(m.key))sim.action(room.game,room.users.indexOf(user),m.key);
-    else if(m.type==='vote'&&(!room.game||room.game.over)){user.vote=int(m.map,0,7);chooseMap(room);roomView(room);}
+    else if(m.type==='vote'&&(!room.game||room.game.over)){user.vote=int(m.map,0,10);chooseMap(room);roomView(room);}
     else if(m.type==='start'&&room.users[0]===user&&(!room.game||room.game.over)&&room.users.length>=2)start(room);
     else if(m.type==='unlock'){
       if(!room.fun||++attempts>5||typeof m.key!=='string'||m.key!==room.key)return send(ws,{type:'deny'});
