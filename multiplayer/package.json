@@ -1,1 +1,16 @@
-{"name":"webgames-multiplayer","version":"1.0.0","private":true,"engines":{"node":">=22.13"},"scripts":{"start":"node server.cjs","test":"node test.cjs && node test-stuble.cjs"},"dependencies":{"http-proxy":"1.18.1","ws":"8.23.2"}}
+{
+  "name": "webgames-multiplayer",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node test.cjs && node test-stuble.cjs && node test-arcade.cjs"
+  },
+  "dependencies": {
+    "http-proxy": "1.18.1",
+    "ws": "8.23.2"
+  }
+}

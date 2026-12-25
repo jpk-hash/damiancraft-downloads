@@ -22,6 +22,7 @@ const specs = {
   gcd: { entry: "server.mjs", path: "/" },
   peer: { entry: "server.cjs", path: "/" },
   stuble: { entry: "server.cjs", path: "/" },
+  arcade: { entry: "server.cjs", path: "/" },
 };
 const running = new Map(),
   connections = new Set();
