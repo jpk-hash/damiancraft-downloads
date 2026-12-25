@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 sources = json.loads(Path(sys.argv[1]).read_text())
-output = Path(__file__).resolve().parents[1] / "docs/site-assets/previews-v5"
+output = Path(__file__).resolve().parents[1] / "docs/site-assets/previews-v6"
 output.mkdir(parents=True, exist_ok=True)
 for game in sys.argv[2:] or sources:
     source = sources[game]

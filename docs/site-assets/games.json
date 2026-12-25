@@ -1,13 +1,158 @@
 {
   "games": [
     {
+      "id": "tokyo-drift",
+      "title": "Tokyo Drift",
+      "subtitle": "Neon-Nacht. Lange Drifts. Eure Bestzeit.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/tokyo-drift/",
+      "image": "covers-v4/tokyo-drift.webp",
+      "preview": "previews-v6/tokyo-drift.mp4",
+      "previewLarge": "previews-v6/tokyo-drift-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "rennen"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#ff76c3",
+      "description": "Drifte auf einer nächtlichen Rundstrecke, sammle Combo-Punkte und nutze den Boost auf den Geraden. Begrenzungen fangen dein Auto ab. In 60 Sekunden zählen Drift-Punkte und Kontrollpunkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "W/S Gas und zurück · A/D lenken · Leertaste oder Shift driften · E Boost · Touch-Joystick und Tasten.",
+      "gallery": [
+        "arcade/tokyo-drift-gameplay.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "60 Sekunden",
+        "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
+      }
+    },
+    {
+      "id": "sky-dash",
+      "title": "Sky Dash",
+      "subtitle": "Ringe treffen. Combo halten. Abheben.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/sky-dash/",
+      "image": "covers-v4/sky-dash.webp",
+      "preview": "previews-v6/sky-dash.mp4",
+      "previewLarge": "previews-v6/sky-dash-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "fliegen"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#58e5ee",
+      "description": "Fliege im kleinen Propellerflugzeug zwischen Inseln und Felsen hindurch. Triff die goldenen Ringe, halte deinen Combo und nutze den Boost, um schneller zur nächsten Punkte-Chance zu kommen. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "W/S steigen und sinken · A/D seitlich · E oder Leertaste Boost · Touch-Steuerung.",
+      "gallery": [
+        "arcade/sky-dash-gameplay.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "60 Sekunden",
+        "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
+      }
+    },
+    {
+      "id": "bomb-bump",
+      "title": "Bomb Bump",
+      "subtitle": "Die Bombe tickt. Gib sie deinem Freund.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/bomb-bump/",
+      "image": "covers-v4/bomb-bump.webp",
+      "preview": "previews-v6/bomb-bump.mp4",
+      "previewLarge": "previews-v6/bomb-bump-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#ffb75f",
+      "description": "Gib die tickende Bombe durch Berühren weiter und weiche mit deinem Dash aus. Die vier Säulen bieten Deckung. Wer beim Ablauf der acht Sekunden die Bombe hält, verliert Punkte und kehrt nach kurzer Pause zurück. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "WASD oder Pfeile bewegen · E oder Leertaste Dash · Berühren gibt die Bombe weiter.",
+      "gallery": [
+        "arcade/bomb-bump-gameplay.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "60 Sekunden",
+        "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
+      }
+    },
+    {
+      "id": "neon-volley",
+      "title": "Neon Volley",
+      "subtitle": "Vier Seiten. Ein Ball. Kein sicherer Platz.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/neon-volley/",
+      "image": "covers-v4/neon-volley.webp",
+      "preview": "previews-v6/neon-volley.mp4",
+      "previewLarge": "previews-v6/neon-volley-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "sport"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#a9ef62",
+      "description": "Verteidige deine Seite einer vierseitigen Neon-Arena. Der Treffpunkt auf deinem Schläger bestimmt den Winkel des Balls. Verbreitere deinen Schläger im richtigen Moment. Returns und Tore bringen Punkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "A/D oder Links/Rechts bewegt den Schläger · E oder Leertaste verbreitert ihn kurz · Touch-Joystick.",
+      "gallery": [
+        "arcade/neon-volley-gameplay.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 4,
+        "party": true,
+        "round": "60 Sekunden",
+        "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
+      }
+    },
+    {
+      "id": "crystal-rush",
+      "title": "Crystal Rush",
+      "subtitle": "Kristalle einsammeln. Asteroiden ausweichen.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/crystal-rush/",
+      "image": "covers-v4/crystal-rush.webp",
+      "preview": "previews-v6/crystal-rush.mp4",
+      "previewLarge": "previews-v6/crystal-rush-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#bb9bff",
+      "description": "Sammle Kristalle in einer kleinen Weltraum-Arena. Mit deinem Magneten erreichst du weiter entfernte Beute. Weiche den kreisenden Asteroiden aus: Ein Treffer kostet Punkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "WASD oder Pfeile bewegen · E oder Leertaste Magnet · Touch-Steuerung.",
+      "gallery": [
+        "arcade/crystal-rush-gameplay.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "60 Sekunden",
+        "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
+      }
+    },
+    {
       "id": "stuble-guys",
       "title": "Stuble Guys",
       "subtitle": "Springen. Stolpern. Freunde überholen.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/stuble-guys/?v=1",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/stuble-guys/?v=2",
       "image": "covers-v3/stuble-guys.webp",
-      "preview": "previews-v5/stuble-guys.mp4",
-      "previewLarge": "previews-v5/stuble-guys-large.mp4",
+      "preview": "previews-v6/stuble-guys.mp4",
+      "previewLarge": "previews-v6/stuble-guys-large.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -15,8 +160,8 @@
       "platform": "browser",
       "badge": "2–8 Spieler",
       "accent": "#ffcb35",
-      "description": "Rase mit deinen Freunden durch bunte Hindernisparcours, springe über drehende Balken und hechte im richtigen Moment nach vorne. Entdecke acht Karten mit Rennen, Überlebensrunden und Sternenjagd. Wähle aus 36 Figuren, Farben und kosmetischen Flügeln. Spiele online mit 2–8 Freunden über einen Raumcode oder Einladungslink; Bot-Gegner füllen die Rennen auf bis zu 32 Figuren. Zwei oder drei Personen können sich auch eine Tastatur teilen. Solo sind alle Karten und der Sky Cup spielbar. Für schwächere Geräte gibt es einen Lite-Modus. Münzen und Fortschritt bleiben im Browser.",
-      "controls": "WASD oder Pfeiltasten bewegen · Leertaste springen · Shift hechten · Touch-Joystick und Sprungtaste · Gemeinsame Tastatur: P1 WASD/Leertaste, P2 Pfeile/Enter, P3 IJKL/U",
+      "description": "Rase mit deinen Freunden durch bunte Hindernisparcours, springe über drehende Balken und hechte im richtigen Moment nach vorne. Entdecke elf Karten mit Rennen, Überlebensrunden und Sternenjagd. Wähle aus 108 Figuren, Farben und kosmetischen Flügeln. Spiele online mit 2–8 Freunden über einen Raumcode oder Einladungslink; Bot-Gegner füllen die Rennen auf bis zu 32 Figuren. Zwei oder drei Personen können sich eine Tastatur teilen und bekommen je eine eigene Ansicht. Die Kamera lässt sich drehen, zoomen und mit C zurücksetzen. Solo sind alle Karten und der Sky Cup spielbar. Für schwächere Geräte gibt es einen Lite-Modus. Münzen und Fortschritt bleiben im Browser.",
+      "controls": "WASD oder Pfeiltasten bewegen · Leertaste springen · Shift hechten · Touch-Joystick und Sprungtaste · Gemeinsame Tastatur: P1 WASD/Leertaste, P2 Pfeile/Enter, P3 IJKL/U · Ansicht ziehen, Mausrad zoomt, C richtet die Kameras aus.",
       "gallery": [
         "stuble-guys/gameplay.webp",
         "stuble-guys/menu.webp"
@@ -35,7 +180,7 @@
       "subtitle": "Eine Minute. Sechs Enten. Totales Chaos.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/fang-mich/?v=3",
       "image": "covers-v3/fang-mich.webp",
-      "preview": "previews-v5/fang-mich.mp4",
+      "preview": "previews-v6/fang-mich.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -56,7 +201,7 @@
         "round": "60 Sekunden",
         "guide": "Online → Raum erstellen → Code teilen."
       },
-      "previewLarge": "previews-v5/fang-mich-large.mp4"
+      "previewLarge": "previews-v6/fang-mich-large.mp4"
     },
     {
       "id": "shopping-cart-chaos",
@@ -64,10 +209,11 @@
       "subtitle": "Deine Freunde. Eure Einkaufswagen. Vollgas.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/shopping-cart-chaos/?v=4",
       "image": "covers-v3/shopping-cart-chaos.webp",
-      "preview": "previews-v5/shopping-cart-chaos.mp4",
+      "preview": "previews-v6/shopping-cart-chaos.mp4",
       "categories": [
         "mehrspieler",
-        "action"
+        "action",
+        "rennen"
       ],
       "platform": "browser",
       "badge": "2–8 Spieler",
@@ -85,7 +231,7 @@
         "round": "Rennen & Chaos",
         "guide": "Multiplayer → Raum erstellen → Code teilen → Rennen starten."
       },
-      "previewLarge": "previews-v5/shopping-cart-chaos-large.mp4"
+      "previewLarge": "previews-v6/shopping-cart-chaos-large.mp4"
     },
     {
       "id": "cheese-heist",
@@ -93,7 +239,7 @@
       "subtitle": "Käse klauen. Katze austricksen.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/cheese-heist/?v=6",
       "image": "covers-v3/cheese-heist.webp",
-      "preview": "previews-v5/cheese-heist.mp4",
+      "preview": "previews-v6/cheese-heist.mp4",
       "categories": [
         "mehrspieler",
         "action",
@@ -108,7 +254,7 @@
         "new-games-2/cheese-heist-gameplay.webp",
         "new-games-2/cheese-heist-menu.webp"
       ],
-      "previewLarge": "previews-v5/cheese-heist-large.mp4",
+      "previewLarge": "previews-v6/cheese-heist-large.mp4",
       "online": {
         "min": 2,
         "max": 8,
@@ -123,7 +269,7 @@
       "subtitle": "Vier Köche. Eine Küche. Was soll schiefgehen?",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/teppan-chaos/?v=mp1",
       "image": "covers-v3/teppan-chaos.webp",
-      "preview": "previews-v5/teppan-chaos.mp4",
+      "preview": "previews-v6/teppan-chaos.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -137,7 +283,7 @@
         "images/teppan-chaos-gameplay.webp",
         "images/teppan-chaos-handy.webp"
       ],
-      "previewLarge": "previews-v5/teppan-chaos-large.mp4",
+      "previewLarge": "previews-v6/teppan-chaos-large.mp4",
       "online": {
         "min": 2,
         "max": 4,
@@ -151,8 +297,8 @@
       "title": "3D Among Us",
       "subtitle": "Wem kannst du vertrauen?",
       "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
-      "image": "covers-v3/sus-station.webp",
-      "preview": "previews-v5/sus-station.mp4",
+      "image": "covers-v4/sus-station.webp",
+      "preview": "previews-v6/sus-station.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -173,7 +319,7 @@
         "round": "Mehrere Spielmodi",
         "guide": "Online-Lobby erstellen → Code teilen → alle bereit → starten. Bei zwei Menschen mindestens einen Bot ergänzen."
       },
-      "previewLarge": "previews-v5/sus-station-large.mp4"
+      "previewLarge": "previews-v6/sus-station-large.mp4"
     },
     {
       "id": "worldglitch",
@@ -181,7 +327,7 @@
       "subtitle": "Die Welt spielt nach neuen Regeln.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/worldglitch/?v=mp1",
       "image": "covers-v3/worldglitch.webp",
-      "preview": "previews-v5/worldglitch.mp4",
+      "preview": "previews-v6/worldglitch.mp4",
       "categories": [
         "mehrspieler",
         "abenteuer",
@@ -204,7 +350,7 @@
         "round": "Gemeinsame Welt",
         "guide": "Multiplayer → Create world → Code teilen. Onlinewelten können bei einem Serverneustart verloren gehen."
       },
-      "previewLarge": "previews-v5/worldglitch-large.mp4"
+      "previewLarge": "previews-v6/worldglitch-large.mp4"
     },
     {
       "id": "gta7-dog",
@@ -212,7 +358,7 @@
       "subtitle": "Vier Pfoten. Eine ganze Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/gcd1/?v=mp1",
       "image": "covers-v3/gta7-dog.webp",
-      "preview": "previews-v5/gta7-dog.mp4",
+      "preview": "previews-v6/gta7-dog.mp4",
       "categories": [
         "action",
         "abenteuer",
@@ -234,7 +380,7 @@
         "round": "Freies Erkunden",
         "guide": "Online → Eigenes Revier eröffnen → Raumcode teilen. Spieler und Chat sind gemeinsam; Verkehr und Missionen laufen pro Gerät."
       },
-      "previewLarge": "previews-v5/gta7-dog-large.mp4"
+      "previewLarge": "previews-v6/gta7-dog-large.mp4"
     },
     {
       "id": "subcraftica",
@@ -242,7 +388,7 @@
       "subtitle": "Ein Ozean voller Abenteuer.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
       "image": "covers-v3/subcraftica.webp",
-      "preview": "previews-v5/subcraftica.mp4",
+      "preview": "previews-v6/subcraftica.mp4",
       "categories": [
         "abenteuer",
         "bauen"
@@ -256,7 +402,7 @@
         "images/e4c779ea027e.webp",
         "images/a612975253c6.webp"
       ],
-      "previewLarge": "previews-v5/subcraftica-large.mp4"
+      "previewLarge": "previews-v6/subcraftica-large.mp4"
     },
     {
       "id": "aftershift",
@@ -264,7 +410,7 @@
       "subtitle": "Die Stadt verändert sich um Mitternacht.",
       "url": "https://aftershift-field-build.valiantglobe.chatgpt.site/?webgames=1",
       "image": "covers-v3/aftershift.webp",
-      "preview": "previews-v5/aftershift.mp4",
+      "preview": "previews-v6/aftershift.mp4",
       "categories": [
         "abenteuer",
         "action"
@@ -278,7 +424,7 @@
         "new-games/aftershift-gameplay.webp",
         "new-games/aftershift-menu.webp"
       ],
-      "previewLarge": "previews-v5/aftershift-large.mp4"
+      "previewLarge": "previews-v6/aftershift-large.mp4"
     },
     {
       "id": "gta7-human",
@@ -286,7 +432,7 @@
       "subtitle": "Deine Runde durch die Stadt.",
       "url": "https://jpk-hash.github.io/damiancraft-downloads/damiancity/",
       "image": "covers-v3/gta7-human.webp",
-      "preview": "previews-v5/gta7-human.mp4",
+      "preview": "previews-v6/gta7-human.mp4",
       "categories": [
         "action",
         "abenteuer"
@@ -300,9 +446,9 @@
         "gta7/jobs.webp",
         "gta7/tower.webp"
       ],
-      "previewLarge": "previews-v5/gta7-human-large.mp4"
+      "previewLarge": "previews-v6/gta7-human-large.mp4"
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 3
+  "mediaVersion": 4
 }
