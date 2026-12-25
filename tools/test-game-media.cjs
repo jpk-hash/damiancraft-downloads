@@ -32,7 +32,7 @@ for(const g of games){
   assert.equal(await p.locator('.is-previewing').count(),1);assert(await p.locator('video[src]').count()<=3);
   await card.locator('[data-preview]').dispatchEvent('click');console.log('PASS',g.id,JSON.stringify(playback));
  }
- await p.setViewportSize({width:1920,height:1080});await p.locator('.brand').click();await p.mouse.move(0,0);
+ await p.setViewportSize({width:1920,height:1080});await p.locator('.sidebar [data-filter="party"]').click();await p.mouse.move(0,0);
  const wide=p.locator('[data-game="fang-mich"]');await wide.locator('[data-preview]').dispatchEvent('click');
  await p.waitForFunction(()=>document.querySelector('[data-game="fang-mich"] video').videoWidth===960);
  await p.waitForTimeout(800);assert(await wide.locator('video').evaluate(v=>v.currentTime>.5&&!v.paused&&v.muted));
