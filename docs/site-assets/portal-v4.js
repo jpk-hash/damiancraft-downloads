@@ -9,7 +9,7 @@ if(document.body.dataset.portalVersion!=='4'){
  try{
   const response=await fetch(BASE+'../setup/damiancraft-modern.html',{cache:'no-cache'});if(!response.ok)throw Error('Portal page unavailable');
   const page=new DOMParser().parseFromString(await response.text(),'text/html');if(page.body.dataset.portalVersion!=='4')throw Error('Invalid portal page');
-  const css=portalStyle=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v4.css?v=4';
+  const css=portalStyle=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v4.css?v=5';
   await new Promise((resolve,reject)=>{css.onload=resolve;css.onerror=reject;document.head.append(css)});
   if(document.documentElement.dataset.portalFallback==='1'){css.remove();return}
   page.body.querySelectorAll('script:not([type="application/json"])').forEach(s=>s.remove());
@@ -28,7 +28,7 @@ const icons={heart:'<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5
 const icon=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[n]}</svg>`;
 const read=key=>{try{const v=JSON.parse(localStorage.getItem('dc-portal-'+key));return Array.isArray(v)?v.filter(x=>typeof x==='string').slice(0,100):[]}catch{return[]}};
 const save=(key,value)=>{try{localStorage.setItem('dc-portal-'+key,JSON.stringify(value))}catch{}};
-let favorites=new Set(read('favorites')),recent=read('recent'),games=[],filter='party',active=null,timer=0,toastTimer=0,catalogMediaVersion=0;
+let favorites=new Set(read('favorites')),recent=read('recent'),games=[],filter='all',active=null,timer=0,toastTimer=0,catalogMediaVersion=0;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'),hover=matchMedia('(hover: hover) and (pointer: fine)');
 function toast(message){const e=$('#toast');e.textContent=message;e.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('visible'),2500)}
 const previewCache=[];
@@ -75,7 +75,7 @@ function preview(card,manual=false){
 }
 function leavePreview(card){clearTimeout(timer);if(active===card)leaveTimer=setTimeout(()=>{if(active===card)stopPreview()},110)}
 function cardMarkup(g){const title=escape(g.title),o=g.online,isFavorite=favorites.has(g.id);return `<article class="game-card" data-game="${escape(g.id)}" data-party="${!!o?.party}" style="--game-accent:${/^#[a-f\d]{6}$/i.test(g.accent)?g.accent:'#a58bff'}"><a class="game-link" href="${escape(g.url)}" data-play="${escape(g.id)}"><div class="game-media"><img src="${escape(asset(g.image))}" alt="${title}" width="640" height="360" ${g.id==='stuble-guys'?'fetchpriority="high"':'loading="lazy"'}><video muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture></video><span class="preview-state" aria-hidden="true">Vorschau</span></div><div class="game-copy"><h3>${title}${g.isNew?'<span class="game-new">NEU</span>':''}</h3><p>${escape(g.subtitle)}</p><div class="game-facts"><span>${o?`${o.min}–${o.max} Spieler`:'Solo'}</span>${o?`<span>${escape(o.round)}</span>`:''}</div></div></a><div class="card-tools"><span>${o?.party?'Partyspiel':o?'Onlinewelt':'Solospiel'}</span><button data-preview="${escape(g.id)}" aria-label="Vorschau für ${title}" aria-pressed="false">${icon('play')}<span>Vorschau</span></button><button data-info="${escape(g.id)}" aria-label="Infos zu ${title}">Info</button><button class="favorite" data-favorite="${escape(g.id)}" aria-label="${title} ${isFavorite?'aus der Merkliste entfernen':'merken'}" aria-pressed="${isFavorite}">${icon('heart')}</button></div></article>`}
-const names={party:'Eure nächste Chaospause',new:'Frisch im Spieleregal',rennen:'Rennen & Drift',fliegen:'Ab in die Luft',all:'Alle Spielwelten',mehrspieler:'Zusammen online',worlds:'Mehr Platz für eure Gruppe',solo:'Heute dein eigenes Abenteuer',favorites:'Für die nächste Runde gemerkt'};
+const names={party:'Eure nächste Chaospause',new:'Frisch im Spieleregal',rennen:'Rennen & Drift',fliegen:'Ab in die Luft',all:'Alle Spiele',mehrspieler:'Zusammen online',worlds:'Mehr Platz für eure Gruppe',solo:'Heute dein eigenes Abenteuer',favorites:'Für die nächste Runde gemerkt'};
 const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function matchesFilter(g,f){return f==='all'||(f==='new'?!!g.isNew:f==='party'?!!g.online?.party:f==='mehrspieler'?!!g.online:f==='worlds'?!!g.online&&!g.online.party:f==='solo'?!g.online:f==='favorites'?favorites.has(g.id):g.categories.includes(f))}
 function filtered(){const q=fold(search.value.trim()),n=Number($('#group-size').value);const list=games.filter(g=>matchesFilter(g,filter)&&(!n||g.online&&g.online.min<=n&&g.online.max>=n)&&(!q||fold([g.title,g.subtitle,g.description,...g.categories].join(' ')).includes(q)));const sort=$('#game-sort')?.value;if(sort==='az')list.sort((a,b)=>a.title.localeCompare(b.title,'de'));if(sort==='recent')list.sort((a,b)=>(recent.includes(a.id)?recent.indexOf(a.id):999)-(recent.includes(b.id)?recent.indexOf(b.id):999));return list}
@@ -106,8 +106,8 @@ for(const button of $$('[data-filter]'))button.addEventListener('click',()=>sele
 $('#group-size').addEventListener('change',render);$('#game-sort')?.addEventListener('change',render);
 search.addEventListener('input',()=>{if(search.value.trim())filter='all';render()});search.addEventListener('keydown',e=>{if(e.key==='Escape'&&search.value){e.preventDefault();search.value='';render()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#sidebar').classList.contains('is-open')){$('#sidebar').classList.remove('is-open');$('#mobile-menu').setAttribute('aria-expanded','false');$('#mobile-menu').focus()}if(e.key==='/'&&!dialog.open&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();search.focus()}});
-for(const brand of $$('.brand,.footer-brand'))brand.addEventListener('click',()=>{search.value='';$('#group-size').value='0';selectFilter('party')});
-$('#reset-filters').addEventListener('click',()=>{search.value='';$('#group-size').value='0';selectFilter('party')});
+for(const brand of $$('.brand,.footer-brand'))brand.addEventListener('click',()=>{search.value='';$('#group-size').value='0';selectFilter('all')});
+$('#reset-filters').addEventListener('click',()=>{search.value='';$('#group-size').value='0';selectFilter('all')});
 $('#mobile-menu').addEventListener('click',()=>{const on=$('#sidebar').classList.toggle('is-open');$('#mobile-menu').setAttribute('aria-expanded',String(on))});
 document.addEventListener('click',async e=>{
  const b=e.target.closest('[data-favorite],[data-preview],[data-info],[data-play],[data-share]');if(!b)return;
