@@ -117,3 +117,17 @@ prüft Bewegung und Aktionen, verwaltet Raumcodes, Kartenvoting und Gastgeberrec
 Optionale Party-Kräfte sind auf den jeweiligen privaten Spielraum begrenzt und
 vergeben keine Website-Administratorrechte. `test-stuble.cjs` prüft zwei unabhängige
 Clients, Bewegung/Sprung, Abstimmen, Startberechtigung und den privaten Kräftecode.
+
+### Quick arcade rooms
+
+The `arcade` route hosts Tokyo Drift, Sky Dash, Crystal Rush, Bomb Bump and
+Neon Volley. Each uses the same server-authoritative simulation as solo mode.
+Rooms hold 2–8 humans (2–4 in Neon Volley); bots fill up to four figures.
+Rounds last 60 seconds after a three-second countdown. Room codes are private
+and specific to each game. Only the room host starts a round. A disconnected
+guest becomes a bot until the round ends; the host leaving closes the room.
+
+`node tools/build-quick-play.cjs` from the repository root publishes the shared
+client and simulation to `docs/quick-play` and generates the five game pages.
+Scenery is batched by material to keep draw calls low. The optional pickup
+sound was generated with Sound; original WAV and metadata are retained privately.
