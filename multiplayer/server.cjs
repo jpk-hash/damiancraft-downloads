@@ -11,6 +11,7 @@ const allowed = new Set([
   "https://www.damiancraft.com",
   "https://jpk-hash.github.io",
   "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site",
+  "https://aftershift-field-build.valiantglobe.chatgpt.site",
   ...(process.env.ALLOWED_ORIGINS || "").split(",").filter(Boolean),
 ]);
 const specs = {
@@ -23,6 +24,9 @@ const specs = {
   peer: { entry: "server.cjs", path: "/" },
   stuble: { entry: "server.cjs", path: "/" },
   arcade: { entry: "server.cjs", path: "/" },
+  aftershift: { entry: "server.mjs", path: "/multiplayer" },
+  subcraftica: { entry: "server.cjs", path: "/" },
+  gta: { entry: "server.mjs", path: "/" },
 };
 const running = new Map(),
   connections = new Set();
@@ -102,7 +106,7 @@ const server = http.createServer(async (req, res) => {
       games: Object.keys(specs),
       players: connections.size,
     });
-  const httpGame = /^\/v1\/(gcd|worldglitch)(\/api\/[a-z]+)$/.exec(
+  const httpGame = /^\/v1\/(gcd|gta|worldglitch)(\/api\/[a-z]+)$/.exec(
     url.pathname,
   );
   if (httpGame) {

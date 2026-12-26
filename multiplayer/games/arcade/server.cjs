@@ -33,11 +33,12 @@ const http=require('node:http'),{randomInt}=require('node:crypto'),{WebSocketSer
      if(r.users.filter(u=>u.ws.readyState===1).length>=sim.MAX_PLAYERS(r.kind))return error(ws,'Dieser Raum ist voll.');
      r.users=r.users.filter(u=>u.ws.readyState===1);
     }else return;
-    room=r;user={ws,name:name(m.name),input:{},at:Date.now(),seq:0,id:r.users.length};r.users.push(user);clearTimeout(timeout);view(r);return;
+    room=r;user={ws,name:name(m.name),protocol:m.protocol===2?2:1,input:{},at:Date.now(),seq:0,id:r.users.length};r.users.push(user);clearTimeout(timeout);view(r);return;
    }
+   if(m.type==='chat'){if(Date.now()-(user.chatAt||0)<700)return;user.chatAt=Date.now();const text=String(m.text||'').replace(/[\u0000-\u001f<>]/g,'').trim().slice(0,140);if(text)for(const u of room.users)send(u.ws,{type:'chat',name:user.name,text});return;}
    if(m.type==='input'){
     const axis=n=>Number.isFinite(n)?Math.max(-1,Math.min(1,n)):0;
-    user.input={x:axis(m.x),y:axis(m.y),action:m.action===true,drift:m.drift===true};user.at=Date.now();user.seq=Number.isSafeInteger(m.seq)&&m.seq>=0?m.seq:0;
+    user.input={x:axis(m.x),y:axis(m.y),action:m.action===true,drift:m.drift===true,jump:m.jump===true,yaw:Number.isFinite(m.yaw)?Math.atan2(Math.sin(m.yaw),Math.cos(m.yaw)):undefined};user.at=Date.now();user.seq=Number.isSafeInteger(m.seq)&&m.seq>=0?m.seq:0;
    }else if(m.type==='start'&&room.users[0]===user&&(!room.game||room.game.over)&&room.users.filter(u=>u.ws.readyState===1).length>=2){room.users=room.users.filter(u=>u.ws.readyState===1);start(room);}
   });
   ws.on('close',()=>{
@@ -50,7 +51,7 @@ const http=require('node:http'),{randomInt}=require('node:crypto'),{WebSocketSer
   if(!r.game||r.game.over)continue;
   const inputs={};for(const u of r.users)inputs[u.id]=Date.now()-u.at<1200?u.input:{};
   sim.step(r.game,inputs,1/60);
-  if(++r.frames%3===0||r.game.over)for(const u of r.users)send(u.ws,{type:'state',game:r.game,ack:u.seq});
+  if(++r.frames%3===0||r.game.over)for(const u of r.users)send(u.ws,{type:'state',game:u.protocol===2?{kind:r.game.kind,t:r.game.t,tick:r.game.tick,over:r.game.over,duration:r.game.duration,players:r.game.players,nodes:r.game.nodes,holder:r.game.holder,fuse:r.game.fuse,ball:r.game.ball,events:r.game.events}:r.game,ack:u.seq});
   if(r.game.over)view(r);
  }},1000/60).unref();
  setInterval(()=>{for(const ws of wss.clients){if(!ws.alive())ws.terminate();else{ws.idle();ws.ping();}}},20000).unref();
