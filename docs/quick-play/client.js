@@ -1,5 +1,5 @@
-import {create,step,motion,TYPES,MAX_PLAYERS,TRACK} from './sim.mjs?v=2';
-import {ArenaView} from './renderer.js?v=2';
+import {create,step,motion,TYPES,MAX_PLAYERS,TRACK} from './sim.mjs?v=3';
+import {ArenaView} from './renderer.js?v=3';
 export const META={
  'tokyo-drift':{title:'Tokyo Drift',tag:'NEON. NACHT. NOCH EINE KURVE.',text:'Halte den Drift, baue deinen Combo auf und zieh mit Boost an deinen Freunden vorbei.',action:'Boost',hint:'W / ↑ Gas · S / ↓ zurück · A D lenken · Leertaste / Shift driften · E Boost · Maus umsehen',color:'#ff76c3'},
  'sky-dash':{title:'Sky Dash',tag:'KLEINES FLUGZEUG. GROSSE LINIE.',text:'Flieg durch die goldenen Ringe. Jeder Treffer steigert deinen Combo. Wer holt in einer Minute die meisten Punkte?',action:'Boost',hint:'W / ↑ steigen · S / ↓ sinken · A D seitlich · E / Leertaste Boost · Maus umsehen',color:'#58e5ee'},
