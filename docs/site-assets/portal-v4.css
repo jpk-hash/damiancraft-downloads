@@ -10,3 +10,5 @@
 @media(max-width:1200px){.collection-heading{flex-wrap:wrap}.collection-controls{max-width:100%}}@media(max-width:700px){.collection-heading{flex-direction:column;align-items:stretch}.collection-controls .group-size{max-width:none;min-width:0}.collection-controls select{width:100%;min-width:0}}
 @media(max-width:700px){.collection-controls .group-size{display:grid;gap:4px}}
 .party-hero{padding:19px 24px}.party-hero h1{font-size:clamp(29px,3vw,38px)}.party-hero p{font-size:14px;line-height:1.5;margin-bottom:0}.hero-tags{margin-top:12px}@media(max-width:700px){.party-hero{padding:18px 20px}.party-hero h1{font-size:30px}.hero-tags{display:none}.party-hero .eyebrow{font-size:10px}}
+/* Keep gameplay previews on their own paint surface on modest laptops. */
+.topbar{background:#141724;backdrop-filter:none}.game-media{contain:paint}.game-media video{transition:none}.game-card.is-previewing .game-media img{visibility:hidden}.game-card.is-previewing video{transform:translateZ(0);will-change:transform}

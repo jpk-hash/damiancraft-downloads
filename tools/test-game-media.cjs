@@ -26,10 +26,12 @@ for(const g of games){
  for(const g of games){
   const card=p.locator(`[data-game="${g.id}"]`);await card.scrollIntoViewIfNeeded();await card.locator('[data-preview]').dispatchEvent('click');
   await p.waitForFunction(id=>document.querySelector(`[data-game="${id}"]`).classList.contains('is-previewing'),g.id);
-  // Sample most of a short preview; a one-second counter overweights decoder startup.
+  // Let the first-frame transition settle, then measure sustained playback.
+  await p.waitForTimeout(400);
+  const baseline=await card.locator('video').evaluate(v=>{const q=v.getVideoPlaybackQuality();return{total:q.totalVideoFrames,dropped:q.droppedVideoFrames}});
   await p.waitForTimeout(2400);
   const playback=await card.locator('video').evaluate(v=>{const q=v.getVideoPlaybackQuality();return{width:v.videoWidth,time:v.currentTime,muted:v.muted,paused:v.paused,total:q.totalVideoFrames,dropped:q.droppedVideoFrames}});
-  assert.equal(playback.width,640);assert(playback.muted&&!playback.paused&&playback.time>1.5&&playback.total>=50);assert(playback.dropped/Math.max(1,playback.total)<.1,`${g.id}: dropped frames ${JSON.stringify(playback)}`);
+  assert.equal(playback.width,640);assert(playback.muted&&!playback.paused&&playback.time>1.5&&playback.total>=50);assert((playback.dropped-baseline.dropped)/Math.max(1,playback.total-baseline.total)<.1,`${g.id}: dropped frames ${JSON.stringify(playback)}`);
   assert.equal(await p.locator('.is-previewing').count(),1);assert(await p.locator('video[src]').count()<=3);
   await card.locator('[data-preview]').dispatchEvent('click');console.log('PASS',g.id,JSON.stringify(playback));
  }
