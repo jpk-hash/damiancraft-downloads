@@ -4,7 +4,7 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),ass
 const ROOT=path.resolve(__dirname,'../docs'),ASSETS=path.join(ROOT,'site-assets'),BASE='https://jpk-hash.github.io/damiancraft-downloads/';
 const games=JSON.parse(fs.readFileSync(path.join(ASSETS,'games.json'))).games;
 for(const g of games){
- assert(/^covers-v[34]\//.test(g.image));
+ assert(/^covers-v[345]\//.test(g.image));
  assert(fs.statSync(path.join(ASSETS,g.image)).size<230*1024,`${g.id}: logo size`);
  for(const [key,width] of [['preview',640],['previewLarge',960]]){
   const file=path.join(ASSETS,g[key]);
@@ -26,9 +26,12 @@ for(const g of games){
  for(const g of games){
   const card=p.locator(`[data-game="${g.id}"]`);await card.scrollIntoViewIfNeeded();await card.locator('[data-preview]').dispatchEvent('click');
   await p.waitForFunction(id=>document.querySelector(`[data-game="${id}"]`).classList.contains('is-previewing'),g.id);
-  await p.waitForTimeout(1100);
+  // Let the first-frame transition settle, then measure sustained playback.
+  await p.waitForTimeout(400);
+  const baseline=await card.locator('video').evaluate(v=>{const q=v.getVideoPlaybackQuality();return{total:q.totalVideoFrames,dropped:q.droppedVideoFrames}});
+  await p.waitForTimeout(2400);
   const playback=await card.locator('video').evaluate(v=>{const q=v.getVideoPlaybackQuality();return{width:v.videoWidth,time:v.currentTime,muted:v.muted,paused:v.paused,total:q.totalVideoFrames,dropped:q.droppedVideoFrames}});
-  assert.equal(playback.width,640);assert(playback.muted&&!playback.paused&&playback.time>.5&&playback.total>=20);assert(playback.dropped/Math.max(1,playback.total)<.1,`${g.id}: dropped frames ${JSON.stringify(playback)}`);
+  assert.equal(playback.width,640);assert(playback.muted&&!playback.paused&&playback.time>1.5&&playback.total>=50);assert((playback.dropped-baseline.dropped)/Math.max(1,playback.total-baseline.total)<.1,`${g.id}: dropped frames ${JSON.stringify(playback)}`);
   assert.equal(await p.locator('.is-previewing').count(),1);assert(await p.locator('video[src]').count()<=3);
   await card.locator('[data-preview]').dispatchEvent('click');console.log('PASS',g.id,JSON.stringify(playback));
  }
@@ -37,5 +40,5 @@ for(const g of games){
  await p.waitForFunction(()=>document.querySelector('[data-game="fang-mich"] video').videoWidth===960);
  await p.waitForTimeout(800);assert(await wide.locator('video').evaluate(v=>v.currentTime>.5&&!v.paused&&v.muted));
  console.log('PASS large cards select and play the 960-pixel version');
- assert.equal(errors.length,0);console.log('All 16 covers and 32 preview files verified; 16 portal videos decode smoothly, stay muted and obey the cache limit.');
+ assert.equal(errors.length,0);console.log('All 14 covers and 28 preview files verified; 14 portal videos decode smoothly, stay muted and obey the cache limit.');
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});

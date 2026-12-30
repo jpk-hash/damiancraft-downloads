@@ -4,10 +4,10 @@
       "id": "tokyo-drift",
       "title": "Tokyo Drift",
       "subtitle": "Neon-Nacht. Lange Drifts. Eure Bestzeit.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/tokyo-drift/",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/tokyo-drift/?v=firstperson2",
       "image": "covers-v4/tokyo-drift.webp",
-      "preview": "previews-v6/tokyo-drift.mp4",
-      "previewLarge": "previews-v6/tokyo-drift-large.mp4",
+      "preview": "previews-v7/tokyo-drift.mp4",
+      "previewLarge": "previews-v7/tokyo-drift-large.mp4",
       "categories": [
         "mehrspieler",
         "rennen"
@@ -16,10 +16,10 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#ff76c3",
-      "description": "Drifte auf einer nächtlichen Rundstrecke, sammle Combo-Punkte und nutze den Boost auf den Geraden. Begrenzungen fangen dein Auto ab. In 60 Sekunden zählen Drift-Punkte und Kontrollpunkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
-      "controls": "W/S Gas und zurück · A/D lenken · Leertaste oder Shift driften · E Boost · Touch-Joystick und Tasten.",
+      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Drifte auf einer nächtlichen Rundstrecke, sammle Combo-Punkte und nutze den Boost auf den Geraden. Begrenzungen fangen dein Auto ab. In 60 Sekunden zählen Drift-Punkte und Kontrollpunkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "W/S Gas und zurück · A/D lenken · Leertaste oder Shift driften · E Boost · Touch-Joystick und Tasten. Maus umsehen · T Raumchat · ESC Pause.",
       "gallery": [
-        "arcade/tokyo-drift-gameplay.webp"
+        "arcade-v2/tokyo-drift-gameplay.webp"
       ],
       "online": {
         "min": 2,
@@ -27,16 +27,17 @@
         "party": true,
         "round": "60 Sekunden",
         "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
-      }
+      },
+      "solo": true
     },
     {
       "id": "sky-dash",
       "title": "Sky Dash",
       "subtitle": "Ringe treffen. Combo halten. Abheben.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/sky-dash/",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/sky-dash/?v=firstperson2",
       "image": "covers-v4/sky-dash.webp",
-      "preview": "previews-v6/sky-dash.mp4",
-      "previewLarge": "previews-v6/sky-dash-large.mp4",
+      "preview": "previews-v7/sky-dash.mp4",
+      "previewLarge": "previews-v7/sky-dash-large.mp4",
       "categories": [
         "mehrspieler",
         "fliegen"
@@ -45,10 +46,10 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#58e5ee",
-      "description": "Fliege im kleinen Propellerflugzeug zwischen Inseln und Felsen hindurch. Triff die goldenen Ringe, halte deinen Combo und nutze den Boost, um schneller zur nächsten Punkte-Chance zu kommen. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
-      "controls": "W/S steigen und sinken · A/D seitlich · E oder Leertaste Boost · Touch-Steuerung.",
+      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Fliege im kleinen Propellerflugzeug zwischen Inseln und Felsen hindurch. Triff die goldenen Ringe, halte deinen Combo und nutze den Boost, um schneller zur nächsten Punkte-Chance zu kommen. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "W/S steigen und sinken · A/D seitlich · E oder Leertaste Boost · Touch-Steuerung. Maus umsehen · T Raumchat · ESC Pause.",
       "gallery": [
-        "arcade/sky-dash-gameplay.webp"
+        "arcade-v2/sky-dash-gameplay.webp"
       ],
       "online": {
         "min": 2,
@@ -56,16 +57,17 @@
         "party": true,
         "round": "60 Sekunden",
         "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
-      }
+      },
+      "solo": true
     },
     {
       "id": "bomb-bump",
       "title": "Bomb Bump",
       "subtitle": "Die Bombe tickt. Gib sie deinem Freund.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/bomb-bump/",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/bomb-bump/?v=firstperson2",
       "image": "covers-v4/bomb-bump.webp",
-      "preview": "previews-v6/bomb-bump.mp4",
-      "previewLarge": "previews-v6/bomb-bump-large.mp4",
+      "preview": "previews-v7/bomb-bump.mp4",
+      "previewLarge": "previews-v7/bomb-bump-large.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -74,10 +76,10 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#ffb75f",
-      "description": "Gib die tickende Bombe durch Berühren weiter und weiche mit deinem Dash aus. Die vier Säulen bieten Deckung. Wer beim Ablauf der acht Sekunden die Bombe hält, verliert Punkte und kehrt nach kurzer Pause zurück. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
-      "controls": "WASD oder Pfeile bewegen · E oder Leertaste Dash · Berühren gibt die Bombe weiter.",
+      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Gib die tickende Bombe durch Berühren weiter und weiche mit deinem Dash aus. Die vier Säulen bieten Deckung. Wer beim Ablauf der acht Sekunden die Bombe hält, verliert Punkte und kehrt nach kurzer Pause zurück. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "WASD oder Pfeile bewegen · E oder Leertaste Dash · Berühren gibt die Bombe weiter. Maus umsehen · T Raumchat · ESC Pause.",
       "gallery": [
-        "arcade/bomb-bump-gameplay.webp"
+        "arcade-v2/bomb-bump-gameplay.webp"
       ],
       "online": {
         "min": 2,
@@ -85,16 +87,17 @@
         "party": true,
         "round": "60 Sekunden",
         "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
-      }
+      },
+      "solo": true
     },
     {
       "id": "neon-volley",
       "title": "Neon Volley",
       "subtitle": "Vier Seiten. Ein Ball. Kein sicherer Platz.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/neon-volley/",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/neon-volley/?v=firstperson2",
       "image": "covers-v4/neon-volley.webp",
-      "preview": "previews-v6/neon-volley.mp4",
-      "previewLarge": "previews-v6/neon-volley-large.mp4",
+      "preview": "previews-v7/neon-volley.mp4",
+      "previewLarge": "previews-v7/neon-volley-large.mp4",
       "categories": [
         "mehrspieler",
         "sport"
@@ -103,10 +106,10 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#a9ef62",
-      "description": "Verteidige deine Seite einer vierseitigen Neon-Arena. Der Treffpunkt auf deinem Schläger bestimmt den Winkel des Balls. Verbreitere deinen Schläger im richtigen Moment. Returns und Tore bringen Punkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
-      "controls": "A/D oder Links/Rechts bewegt den Schläger · E oder Leertaste verbreitert ihn kurz · Touch-Joystick.",
+      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Verteidige deine Seite einer vierseitigen Neon-Arena. Der Treffpunkt auf deinem Schläger bestimmt den Winkel des Balls. Verbreitere deinen Schläger im richtigen Moment. Returns und Tore bringen Punkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "controls": "A/D oder Links/Rechts bewegt den Schläger · E oder Leertaste verbreitert ihn kurz · Touch-Joystick. Maus umsehen · T Raumchat · ESC Pause.",
       "gallery": [
-        "arcade/neon-volley-gameplay.webp"
+        "arcade-v2/neon-volley-gameplay.webp"
       ],
       "online": {
         "min": 2,
@@ -114,16 +117,17 @@
         "party": true,
         "round": "60 Sekunden",
         "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
-      }
+      },
+      "solo": true
     },
     {
       "id": "crystal-rush",
       "title": "Crystal Rush",
       "subtitle": "Kristalle einsammeln. Asteroiden ausweichen.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/crystal-rush/",
-      "image": "covers-v4/crystal-rush.webp",
-      "preview": "previews-v6/crystal-rush.mp4",
-      "previewLarge": "previews-v6/crystal-rush-large.mp4",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/crystal-rush/?v=firstperson2",
+      "image": "covers-v5/crystal-rush.webp",
+      "preview": "previews-v7/crystal-rush.mp4",
+      "previewLarge": "previews-v7/crystal-rush-large.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -132,10 +136,10 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#bb9bff",
-      "description": "Sammle Kristalle in einer kleinen Weltraum-Arena. Mit deinem Magneten erreichst du weiter entfernte Beute. Weiche den kreisenden Asteroiden aus: Ein Treffer kostet Punkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
-      "controls": "WASD oder Pfeile bewegen · E oder Leertaste Magnet · Touch-Steuerung.",
+      "description": "Sammle als Läufer auf einer Raumstation Kristalle, springe über Gefahren und aktiviere deinen Magneten. Goldene Kristalle bringen 75 Punkte. Spiele 60-Sekunden-Runden solo mit Bots oder online mit Freunden.",
+      "controls": "WASD oder Pfeile bewegen · E oder Leertaste Magnet · Touch-Steuerung. Maus umsehen · T Raumchat · ESC Pause.",
       "gallery": [
-        "arcade/crystal-rush-gameplay.webp"
+        "arcade-v2/crystal-rush-gameplay.webp"
       ],
       "online": {
         "min": 2,
@@ -143,7 +147,8 @@
         "party": true,
         "round": "60 Sekunden",
         "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
-      }
+      },
+      "solo": true
     },
     {
       "id": "stuble-guys",
@@ -172,7 +177,8 @@
         "party": true,
         "round": "Kurze Rennen & Survival",
         "guide": "With friends → Create online room → Raumcode oder Einladungslink teilen → Start match."
-      }
+      },
+      "solo": true
     },
     {
       "id": "fang-mich",
@@ -201,7 +207,8 @@
         "round": "60 Sekunden",
         "guide": "Online → Raum erstellen → Code teilen."
       },
-      "previewLarge": "previews-v6/fang-mich-large.mp4"
+      "previewLarge": "previews-v6/fang-mich-large.mp4",
+      "solo": true
     },
     {
       "id": "shopping-cart-chaos",
@@ -231,7 +238,8 @@
         "round": "Rennen & Chaos",
         "guide": "Multiplayer → Raum erstellen → Code teilen → Rennen starten."
       },
-      "previewLarge": "previews-v6/shopping-cart-chaos-large.mp4"
+      "previewLarge": "previews-v6/shopping-cart-chaos-large.mp4",
+      "solo": true
     },
     {
       "id": "cheese-heist",
@@ -261,7 +269,8 @@
         "party": true,
         "round": "3 Minuten",
         "guide": "Multiplayer → Create room → Code teilen → Start heist."
-      }
+      },
+      "solo": true
     },
     {
       "id": "teppan-chaos",
@@ -290,7 +299,8 @@
         "party": true,
         "round": "6 Minuten",
         "guide": "Mehrspieler → Raum erstellen → Code teilen → Küche starten."
-      }
+      },
+      "solo": true
     },
     {
       "id": "sus-station",
@@ -319,7 +329,8 @@
         "round": "Mehrere Spielmodi",
         "guide": "Online-Lobby erstellen → Code teilen → alle bereit → starten. Bei zwei Menschen mindestens einen Bot ergänzen."
       },
-      "previewLarge": "previews-v6/sus-station-large.mp4"
+      "previewLarge": "previews-v6/sus-station-large.mp4",
+      "solo": true
     },
     {
       "id": "worldglitch",
@@ -350,48 +361,20 @@
         "round": "Gemeinsame Welt",
         "guide": "Multiplayer → Create world → Code teilen. Onlinewelten können bei einem Serverneustart verloren gehen."
       },
-      "previewLarge": "previews-v6/worldglitch-large.mp4"
-    },
-    {
-      "id": "gta7-dog",
-      "title": "GTA 7 · Hundeversion",
-      "subtitle": "Vier Pfoten. Eine ganze Stadt.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/gcd1/?v=mp1",
-      "image": "covers-v3/gta7-dog.webp",
-      "preview": "previews-v6/gta7-dog.mp4",
-      "categories": [
-        "action",
-        "abenteuer",
-        "mehrspieler"
-      ],
-      "platform": "browser",
-      "badge": "Online-Revier",
-      "accent": "#ff865c",
-      "description": "Grand City Dog 1: Erkunde die Stadt als Hund aus der dritten Person. Entdecke Aufträge, Fahrzeuge und Läden oder eröffne ein Online-Revier mit Freunden. Mit Waffen, Verfolgungen und fünf Fahndungsstufen.",
-      "controls": "WASD laufen · Shift rennen · J bellen · G Fahrzeug · Tab Menü · T Chat",
-      "gallery": [
-        "gta7-dog/walk.webp",
-        "gta7-dog/menu.webp"
-      ],
-      "online": {
-        "min": 2,
-        "max": 4,
-        "party": false,
-        "round": "Freies Erkunden",
-        "guide": "Online → Eigenes Revier eröffnen → Raumcode teilen. Spieler und Chat sind gemeinsam; Verkehr und Missionen laufen pro Gerät."
-      },
-      "previewLarge": "previews-v6/gta7-dog-large.mp4"
+      "previewLarge": "previews-v6/worldglitch-large.mp4",
+      "solo": true
     },
     {
       "id": "subcraftica",
       "title": "Subcraftica",
       "subtitle": "Ein Ozean voller Abenteuer.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/subcraftica/?v=online2",
       "image": "covers-v3/subcraftica.webp",
       "preview": "previews-v6/subcraftica.mp4",
       "categories": [
         "abenteuer",
-        "bauen"
+        "bauen",
+        "mehrspieler"
       ],
       "platform": "browser",
       "badge": "Solo",
@@ -402,7 +385,15 @@
         "images/e4c779ea027e.webp",
         "images/a612975253c6.webp"
       ],
-      "previewLarge": "previews-v6/subcraftica-large.mp4"
+      "previewLarge": "previews-v6/subcraftica-large.mp4",
+      "solo": true,
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": false,
+        "round": "Gemeinsam erkunden",
+        "guide": "Online with friends → Expedition erstellen → Code teilen. Taucher, Basen und abgebaute Rohstoffe sind gemeinsam. Ausrüstung, Schränke und Fahrzeuge sind persönlich."
+      }
     },
     {
       "id": "aftershift",
@@ -413,7 +404,8 @@
       "preview": "previews-v6/aftershift.mp4",
       "categories": [
         "abenteuer",
-        "action"
+        "action",
+        "mehrspieler"
       ],
       "platform": "browser",
       "badge": "Solo",
@@ -424,31 +416,17 @@
         "new-games/aftershift-gameplay.webp",
         "new-games/aftershift-menu.webp"
       ],
-      "previewLarge": "previews-v6/aftershift-large.mp4"
-    },
-    {
-      "id": "gta7-human",
-      "title": "GTA 7 · Menschenversion",
-      "subtitle": "Deine Runde durch die Stadt.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/damiancity/",
-      "image": "covers-v3/gta7-human.webp",
-      "preview": "previews-v6/gta7-human.mp4",
-      "categories": [
-        "action",
-        "abenteuer"
-      ],
-      "platform": "browser",
-      "badge": "Solo",
-      "accent": "#b3a1ed",
-      "description": "Die separate Stadtversion mit menschlicher Spielfigur. Erkunde Straßen und Gebäude, probiere Jobs aus und fahre mit Auto oder Velo durch die Stadt.",
-      "controls": "WASD bewegen · E/F benutzen · Tab Stadtmenü",
-      "gallery": [
-        "gta7/jobs.webp",
-        "gta7/tower.webp"
-      ],
-      "previewLarge": "previews-v6/gta7-human-large.mp4"
+      "previewLarge": "previews-v6/aftershift-large.mp4",
+      "solo": true,
+      "online": {
+        "min": 2,
+        "max": 16,
+        "party": false,
+        "round": "Gemeinsam überleben",
+        "guide": "Multiplayer öffnen → Raum erstellen oder Code eingeben. Spieler, Beute, Bauwerke und Fahrzeuge werden gemeinsam simuliert."
+      }
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 4
+  "mediaVersion": 5
 }
