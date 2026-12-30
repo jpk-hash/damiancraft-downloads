@@ -1,4 +1,4 @@
-/* GCD 1 online rooms. Game/chat data is synchronized by a bounded HTTPS service.
+/* Chaos City: Dog Days online rooms. Game/chat data is synchronized by a bounded HTTPS service.
    No owner's private key is shipped with this file or sent to other players. */
 (() => {
 'use strict';

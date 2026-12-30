@@ -1,0 +1,67 @@
+{
+  "note": "Removed from the public game catalog at the owner’s request; files remain as backups.",
+  "games": [
+    {
+      "id": "gta7-dog",
+      "title": "Chaos City: Dog Days",
+      "subtitle": "Vier Pfoten. Eine ganze Stadt.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/gcd1/?v=chaos2",
+      "image": "covers-v5/gta7-dog.webp",
+      "preview": "previews-v6/gta7-dog.mp4",
+      "categories": [
+        "action",
+        "abenteuer",
+        "mehrspieler"
+      ],
+      "platform": "browser",
+      "badge": "Online-Revier",
+      "accent": "#ff865c",
+      "description": "Chaos City: Dog Days: Erkunde die Stadt als Hund aus der dritten Person. Entdecke Aufträge, Fahrzeuge und Läden oder eröffne ein Online-Revier mit Freunden. Mit Waffen, Verfolgungen und fünf Fahndungsstufen.",
+      "controls": "WASD laufen · Shift rennen · J bellen · G Fahrzeug · Tab Menü · T Chat",
+      "gallery": [
+        "gta7-dog/walk.webp",
+        "gta7-dog/menu.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 4,
+        "party": false,
+        "round": "Freies Erkunden",
+        "guide": "Online → Eigenes Revier eröffnen → Raumcode teilen. Spieler und Chat sind gemeinsam; Verkehr und Missionen laufen pro Gerät."
+      },
+      "previewLarge": "previews-v6/gta7-dog-large.mp4",
+      "solo": true
+    },
+    {
+      "id": "gta7-human",
+      "title": "Chaos City",
+      "subtitle": "Deine Runde durch die Stadt.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/damiancity/?v=online2",
+      "image": "covers-v5/gta7-human.webp",
+      "preview": "previews-v6/gta7-human.mp4",
+      "categories": [
+        "action",
+        "abenteuer",
+        "mehrspieler"
+      ],
+      "platform": "browser",
+      "badge": "Solo",
+      "accent": "#b3a1ed",
+      "description": "Die separate Stadtversion mit menschlicher Spielfigur. Erkunde Straßen und Gebäude, probiere Jobs aus und fahre mit Auto oder Velo durch die Stadt.",
+      "controls": "WASD bewegen · E/F benutzen · Tab Stadtmenü",
+      "gallery": [
+        "gta7/jobs.webp",
+        "gta7/tower.webp"
+      ],
+      "previewLarge": "previews-v6/gta7-human-large.mp4",
+      "solo": true,
+      "online": {
+        "min": 2,
+        "max": 4,
+        "party": false,
+        "round": "Freies Erkunden",
+        "guide": "Online mit Freunden öffnen, Raum erstellen und Code teilen. Spieler und Chat sind gemeinsam; Verkehr und Missionen laufen lokal."
+      }
+    }
+  ]
+}
