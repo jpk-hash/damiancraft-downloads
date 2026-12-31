@@ -35,7 +35,7 @@ export function createState(opts) {
   const used = new Set();
   opts.chefs.forEach((c, id) => {
     let station = c.station;
-    if (station == null || used.has(station)) station = [1, 2, 0, 3].find((s) => !used.has(s));
+    if (station == null || used.has(station)) station = [1, 2, 0, 3, 4, 5].find((s) => !used.has(s));
     used.add(station);
     const sx = STATION_X[station];
     state.chefs.push({

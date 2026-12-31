@@ -2,6 +2,7 @@
 // Env: PORT, STATIC_DIR, ALLOWED_ORIGINS, API_URL, SERVER_SECRET, MAX_ROOMS, MAX_CONNECTIONS, MAX_CONN_PER_IP,
 //      TRUST_PROXY, BOT_LEVEL, RECONNECT_SECONDS, QUICK_AUTOSTART_SECONDS; test-only: DAY_SECONDS, TIME_SCALE.
 import http from 'node:http';
+import toni from '../../../party/hooks.cjs';
 import { randomBytes } from 'node:crypto';
 import { createReadStream } from 'node:fs';
 import { stat, realpath } from 'node:fs/promises';
@@ -135,7 +136,7 @@ export function startServer(cfg = loadConfig(), log = (...a) => console.log(new 
     if (mgr.conns.size >= cfg.maxConns) return reject(socket, 503, 'Service Unavailable');
     const ip = clientIp(req);
     if ((ipCounts.get(ip) || 0) >= cfg.maxConnsPerIp) return reject(socket, 429, 'Too Many Requests');
-    wss.handleUpgrade(req, socket, head, (ws) => onConnection(ws, ip));
+    wss.handleUpgrade(req, socket, head, (ws) => { toni.attach(ws, req); onConnection(ws, ip); });
   });
 
   function onConnection(ws, ip) {

@@ -4,6 +4,8 @@ const http = require("node:http"),
   path = require("node:path"),
   { spawn } = require("node:child_process"),
   proxy = require("http-proxy").createProxyServer({ ws: true });
+const {PartyHub}=require("./party/hub.cjs");
+const parties=new PartyHub();
 const port = Number(process.env.PORT) || 8080;
 const childPortBase = Number(process.env.CHILD_PORT_BASE) || 18080;
 const allowed = new Set([
@@ -61,7 +63,7 @@ async function start(game) {
       STATIC_DIR: "",
       API_URL: "",
     },
-    stdio: ["ignore", "pipe", "pipe"],
+    stdio: ["ignore", "pipe", "pipe", "ipc"],
   });
   const rec = {
     child,
@@ -71,6 +73,7 @@ async function start(game) {
     ready: null,
   };
   running.set(game, rec);
+  child.on("message", m => parties.result(game,m));
   for (const stream of [child.stdout, child.stderr])
     stream.on("data", (buf) =>
       process.stdout.write("[" + game + "] " + String(buf).slice(0, 2000)),
@@ -135,6 +138,7 @@ const server = http.createServer(async (req, res) => {
       return json(res, 503, { error: "Server starting" });
     }
   }
+  if(url.pathname === "/v1/party/wake")return json(res,200,{ok:true});
   const match = /^\/v1\/([a-z]+)\/wake$/.exec(url.pathname);
   if (match && specs[match[1]]) {
     try {
@@ -159,6 +163,8 @@ server.on("upgrade", async (req, socket, head) => {
     )
   )
     return fail("403 Forbidden");
+  const incomingURL=new URL(req.url,"http://localhost");
+  if(incomingURL.pathname==="/v1/party")return parties.wss.handleUpgrade(req,socket,head,ws=>parties.wss.emit("connection",ws,req));
   const game = /^\/v1\/([a-z]+)(?:\/(?:ws|play|raum))?$/.exec(
     new URL(req.url, "http://localhost").pathname,
   )?.[1];
@@ -185,6 +191,9 @@ server.on("upgrade", async (req, socket, head) => {
     const target = "http://127.0.0.1:" + rec.port;
     req.url = specs[game].path + (game === "sunset" ? new URL(req.url, target).search : "");
     // Enforce the public Origin once here, then use the trusted private hop's origin.
+    for(const header of ["x-toni-party","x-toni-round","x-toni-member"])delete req.headers[header];
+    const ticket=incomingURL.searchParams.get("toniTicket");
+    if(ticket){const identity=parties.gameIdentity(ticket,game);if(!identity)return fail("403 Forbidden");req.headers["x-toni-party"]=identity.party;req.headers["x-toni-round"]=identity.round;req.headers["x-toni-member"]=identity.member;}
     req.headers.origin = target;
     delete req.headers["x-forwarded-host"];
     proxy.ws(req, socket, head, { target, changeOrigin: true });
@@ -206,6 +215,7 @@ const reap = setInterval(() => {
 }, 30000);
 reap.unref();
 function shutdown() {
+  parties.close();
   for (const r of running.values()) r.child.kill();
   for (const s of connections) s.destroy();
   server.close(() => process.exit(0));

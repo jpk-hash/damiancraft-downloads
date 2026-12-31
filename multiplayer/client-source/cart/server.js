@@ -1,3 +1,4 @@
+import toni from '../../party/hooks.cjs'
 import { WebSocketServer } from 'ws'
 import { createServer } from 'node:http'
 import { readFileSync } from 'node:fs'
@@ -52,7 +53,8 @@ function start(r) {
   })
 }
 const num = (v, max) => clamp(Number.isFinite(v) ? Math.trunc(v) : 0, 0, max)
-wss.on('connection', (s) => {
+wss.on('connection', (s,req) => {
+  toni.attach(s,req)
   let r,
     alive = true,
     rate = 0
@@ -187,6 +189,7 @@ function update() {
       )
       for (let s of r.clients) if (s.readyState === 1 && s.bufferedAmount < 200000) s.send(frame)
       if (g.done) {
+        toni.complete(r.clients,r.clients.map(s=>{const p=g.players[s.id];return g.mode?(p.id===g.winner?1e9:p.s||0):p.score}))
         r.g = null
         lobby(r)
       }

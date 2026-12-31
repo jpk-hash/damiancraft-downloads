@@ -1,4 +1,5 @@
 "use strict";
+const toni=require('../../party/hooks.cjs');
 const http = require('node:http');
 const { randomInt } = require('node:crypto');
 const { WebSocketServer } = require('ws');
@@ -38,6 +39,7 @@ function start(r) {
   for(const u of r.users){u.input={};u.inputAt=Date.now();send(u.ws,{type:'start',game:r.game});}
 }
 wss.on('connection',(ws,req)=>{
+  toni.attach(ws,req);
   if(req.headers.origin&&!allowed.has(req.headers.origin))return ws.close(1008,'Origin not allowed');
   if(wss.clients.size>64)return ws.close(1013,'Server full');
   let room=null,user=null,alive=true,messages=0,windowStart=Date.now(),attempts=0;
@@ -86,7 +88,7 @@ setInterval(()=>{
     const g=r.game;if(!g||g.over)continue;
     sim.step(g,r.users.map(u=>Date.now()-u.inputAt<2000?u.input:{}),1/60);
     if(++r.frames%3===0||g.over)snapshot(r);
-    if(g.over&&!r.finished){r.finished=true;for(let i=0;i<r.users.length;i++)r.users[i].points+=1+(sim.won(g,g.players[i])?3:0);roomView(r);}
+    if(g.over&&!r.finished){toni.complete(r.users,r.users.map((u,i)=>{const p=g.players[i];return p.rank>0?100000-p.rank:p.score||0}));r.finished=true;for(let i=0;i<r.users.length;i++)r.users[i].points+=1+(sim.won(g,g.players[i])?3:0);roomView(r);}
   }
 },1000/60).unref();
 setInterval(()=>{for(const ws of wss.clients){if(!ws.isAlive())ws.terminate();else{ws.markIdle();ws.ping();}}},20000).unref();
