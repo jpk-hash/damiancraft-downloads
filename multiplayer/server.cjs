@@ -27,6 +27,7 @@ const specs = {
   aftershift: { entry: "server.mjs", path: "/multiplayer" },
   subcraftica: { entry: "server.cjs", path: "/" },
   gta: { entry: "server.mjs", path: "/" },
+  duo: { entry: "server.mjs", path: "/" },
 };
 const running = new Map(),
   connections = new Set();
