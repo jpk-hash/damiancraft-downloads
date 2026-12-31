@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Sunset District · Webgames</title><meta name="description" content="Erkunde Vista Bay mit Freunden: zwei Inseln, Autos, Geschäfte und gemeinsame Crew-Missionen im Browser."><script src="../site-assets/multiplayer-config.js"></script>
+    <link rel="icon" href="data:," />
+    <link rel="preload" as="image" href="./public/keyart.webp" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="stylesheet" href="./src/map.css" />
+    <link rel="stylesheet" href="./src/crew.css" />
+    <link rel="stylesheet" href="./src/living.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three/build/three.module.js",
+          "three/addons/": "./vendor/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="world"></div>
+    <section id="hud" hidden>
+      <div id="mission"><small id="chapter"></small><b id="task"></b><span id="hint"></span></div>
+      <div id="district"><button id="crew">Crew jobs</button><span id="skyTime"></span></div>
+      <div id="wallet"></div>
+      <div id="pins"></div>
+      <div id="toast" hidden></div>
+      <button id="interact" hidden></button>
+      <button id="mapBtn" aria-label="City map"><canvas width="360" height="360" id="radar"></canvas></button>
+      <div id="heat"></div>
+      <div id="speech" hidden></div>
+      <div id="kit">
+        <div id="vitals"><b id="health"></b><button id="ammo" title="Reload"></button></div>
+        <div id="hotbar"></div>
+      </div>
+      <div id="wheel" hidden></div>
+      <div id="reticle" hidden></div>
+      <div id="dial" hidden><i></i><b></b></div>
+      <button id="patch" hidden>Repair</button><button id="fire" hidden>Fire</button>
+      <div id="speed"></div>
+      <div id="help">
+        <kbd>WASD</kbd> Move &nbsp; <kbd>Shift</kbd> Sprint &nbsp; <kbd>Drag</kbd> Look &nbsp;
+        <kbd>J</kbd> Jobs &nbsp; <kbd>M</kbd> GPS &nbsp; <kbd>Esc</kbd> Menu
+      </div>
+      <div id="stick"><i></i></div>
+      <button id="run" data-icon="run" aria-label="Sprint"></button>
+      <button
+        id="fly"
+        class="square"
+        aria-label="Aerial camera"
+        title="Aerial camera (V)"
+        data-icon="fly"
+      ></button>
+      <button id="pause" class="square" data-icon="pause" aria-label="Menu"></button>
+    </section>
+    <section id="tour" hidden>
+      <div id="tourTitle">
+        <small id="tourCount"></small>
+        <h2 id="lookout"></h2>
+      </div>
+      <div id="tourNav">
+        <button class="square" id="prevView" aria-label="Previous viewpoint" data-icon="arrow"></button>
+        <button id="toStreet" class="gold"><span>Return to street</span></button>
+        <button class="square" id="nextView" aria-label="Next viewpoint" data-icon="arrow"></button>
+      </div>
+      <div class="tourZoom">
+        <button class="square" id="tourIn" aria-label="Zoom in">+</button
+        ><button class="square" id="tourOut" aria-label="Zoom out">−</button>
+      </div>
+    </section>
+    <section id="landing">
+      <header>
+        <div class="logo" aria-label="Sunset District">
+          <svg viewBox="0 0 70 50" fill="currentColor">
+            <path
+              d="M7 26a28 28 0 0 1 56 0H45L34 9 23 26H7ZM0 30h24l10-15 10 15h26l-4 5H41l-7-11-7 11H4Zm8 9h21l5-8 5 8h22l-4 4H38l-4-5-4 5H12Z"
+            />
+          </svg>
+        </div>
+        <span class="status"><i></i><span id="status">Connecting</span></span>
+      </header>
+      <div class="tools">
+        <button class="square" id="audio" aria-label="Mute sounds" data-icon="sound"></button>
+        <button class="square" id="fullscreen" aria-label="Toggle full screen" data-icon="full"></button>
+      </div>
+      <main>
+        <div class="overline"><i></i><i></i><i></i><span>Multiplayer sandbox</span></div>
+        <h1>Sunset<span>District</span></h1>
+        <button id="play" class="gold">
+          <span data-icon="play"></span><b>Enter city</b><span data-icon="arrow"></span>
+        </button>
+        <nav>
+          <button id="explore" data-icon="fly">Aerial camera</button
+          ><button id="options" data-icon="gear">Settings</button
+          ><button id="controls" data-icon="pad">Controls</button>
+        </nav>
+      </main>
+      <a class="webgames-back" href="../">← Alle Spiele</a><footer><span>ALPHA &nbsp; / &nbsp; V.0.5.0</span><span data-icon="pin">Vista Bay, CA</span></footer>
+    </section>
+    <dialog id="panel">
+      <div class="dialoghead">
+        <h2 id="heading"></h2>
+        <button class="square" id="close" data-icon="close" aria-label="Close"></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

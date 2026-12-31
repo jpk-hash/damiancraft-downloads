@@ -7,3 +7,5 @@
 #map-panel.expanded{bottom:auto;width:min(1000px,calc(100vw - 32px),calc((100dvh - 220px)*2));max-height:calc(100dvh - 130px)}#map-panel.expanded #map{flex:0 0 auto;aspect-ratio:2/1;height:auto;min-height:0}
 body[data-kind=geo] #overlay{background:linear-gradient(90deg,#0b2334f5 20%,#0b233470),url('../site-assets/covers-v6/geo-trail.webp') center/cover}
 @media(max-height:550px){#arena-stats{left:18px;top:84px;bottom:auto;min-width:125px}#ammo-box{right:18px;top:84px;bottom:auto;min-width:125px}#weapons{bottom:18px;left:50%;transform:translateX(-50%)}#health{font-size:19px}#ammo{font-size:25px}}
+
+@media(pointer:coarse){body[data-kind=geo][data-geo-mode=walk] #mobile-controls{display:block}body[data-kind=geo][data-geo-mode=walk] #move-pad{bottom:65px}}
