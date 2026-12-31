@@ -1,0 +1,5 @@
+Graphics integration adapted from the user-provided Sunset District Living City 0.5 project.
+Three.js Pass and Reflector: MIT license, preserved in THREE-LICENSE.txt.
+PBR surfaces: CC0 Poly Haven Asphalt 02 and Concrete Pavement 02, supplied in the uploaded ZIP; resized to 512px and converted to WebP.
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/concrete_pavement_02

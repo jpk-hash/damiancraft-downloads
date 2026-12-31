@@ -1,5 +1,5 @@
-import {create,step,motion,TYPES,MAX_PLAYERS,TRACK} from './sim.mjs?v=3';
-import {ArenaView} from './renderer.js?v=3';
+import {create,step,motion,TYPES,MAX_PLAYERS,TRACK} from './sim.mjs?v=4';
+import {ArenaView} from './renderer.js?v=4';
 export const META={
  'tokyo-drift':{title:'Tokyo Drift',tag:'NEON. NACHT. NOCH EINE KURVE.',text:'Halte den Drift, baue deinen Combo auf und zieh mit Boost an deinen Freunden vorbei.',action:'Boost',hint:'W / ↑ Gas · S / ↓ zurück · A D lenken · Leertaste / Shift driften · E Boost · Maus umsehen',color:'#ff76c3'},
  'sky-dash':{title:'Sky Dash',tag:'KLEINES FLUGZEUG. GROSSE LINIE.',text:'Flieg durch die goldenen Ringe. Jeder Treffer steigert deinen Combo. Wer holt in einer Minute die meisten Punkte?',action:'Boost',hint:'W / ↑ steigen · S / ↓ sinken · A D seitlich · E / Leertaste Boost · Maus umsehen',color:'#58e5ee'},
@@ -82,11 +82,11 @@ function updateHUD(){const p=game.players[own];drawNavigation();$('#respawn-labe
 }
 function frame(now){const dt=Math.min(.05,(now-last)/1000||1/60);last=now;
  if(mode==='menu'||mode==='join'||mode==='lobby'||mode==='connecting'){previewTime+=dt;step(game,{},dt);if(game.over){game=create(kind,[],45728);game.t=0;renderer.lastEvent=0;}}
- else if((mode==='play'||mode==='pause')&&!paused){if(!online){acc+=dt;while(acc>=1/60){step(game,{[own]:input()},1/60);acc-=1/60;}if(game.over)results();}else{if(predicted&&game.t>=0&&!game.over)motion(game,predicted,mode==='play'?input():{},dt);inputClock+=dt;if(inputClock>=.05){sendInput();inputClock=0;}}}
+ else if((mode==='play'||mode==='pause')&&!paused){if(!online){acc+=dt;while(acc>=1/60){step(game,{[own]:input()},1/60);acc-=1/60;}if(game.over)results();}else{if(predicted&&game.t>=0&&!game.over)motion(game,predicted,mode==='play'?input():{},dt);}}
  view.action=input().action;let display=game;if(online&&predicted&&!game.over)display={...game,players:game.players.map(p=>p.id===own?{...predicted,x:predicted.x+correction.x,y:predicted.y+correction.y,z:predicted.z+correction.z}:p)};for(const axis of ['x','y','z'])correction[axis]*=Math.exp(-12*dt);renderer.update(display,own,dt,false,view);
  if(mode==='play'){uiClock+=dt;if(uiClock>.1){updateHUD();uiClock=0;}for(const e of game.events)if(e.id>lastEvent){lastEvent=e.id;if(e.p===own&&sound&&['collect','checkpoint','goal','pass'].includes(e.type)){audio.currentTime=0;audio.play().catch(()=>{});}}}
  requestAnimationFrame(frame);
 }
-menu();requestAnimationFrame(frame);
+menu();setInterval(()=>{if(!paused)sendInput();},50);requestAnimationFrame(frame);
 // Readable capture and QA hooks; multiplayer scores remain server-authoritative.
 window.__arcade={get game(){return game;},get mode(){return mode;},get own(){return own;},input,view,solo(seed=45728){disconnect();begin(create(kind,[{name:'Du'}],seed),0);},film(steps=2){for(let i=0;i<steps;i++)step(game,{[own]:input()},1/60);renderer.update(game,own,1/30,true,{...view,yaw:['bomb-bump','crystal-rush'].includes(kind)?game.players[own].look:0,playing:true});updateHUD();return $('#arena').toDataURL('image/jpeg',.96);},renderer};

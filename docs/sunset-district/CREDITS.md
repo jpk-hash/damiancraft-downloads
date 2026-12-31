@@ -20,3 +20,7 @@ Run npm ci to install the versions in package-lock.json. Each package includes i
 - Three.js and ws are MIT licensed.
 - Anton, Barlow and Barlow Condensed are supplied through Fontsource under the SIL Open Font License 1.1.
 - Playwright is a development dependency under Apache 2.0.
+
+## Webgames browser release
+
+The supplied title illustration is encoded as `public/keyart.webp` for faster loading. The website card and regional thumbnail proposals use supplied or captured gameplay images. The public client runs on GitHub Pages; shared crew rooms run on the existing Webgames multiplayer gateway.

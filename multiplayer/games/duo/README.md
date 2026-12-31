@@ -41,3 +41,13 @@ Limits: licensed photo pool, no continuous street navigation, room chat is not
 persistent, no matchmaking/accounts, no reconnect resume after a service restart.
 Photo attribution remains visible during guessing; its source link can reveal
 place information, so this is a casual game rather than an anti-cheat contest.
+
+## Walkable Geo Trail update
+
+Geo Trail now offers two separate modes. Photo mode retains the licensed 360°
+panoramas. The new walking mode uses original fictional neighbourhoods inspired
+by those five countries, with language/architecture clues; it is not continuous
+photographic Street View or a surveyed reconstruction of the answer coordinates.
+WASD/joystick movement, building collisions and remote walkers are synchronized by
+the room service. Walking rounds last 75 seconds; photo rounds stay at 45 seconds.
+The host chooses the mode. Existing clients that omit `geoMode` keep photo rounds.

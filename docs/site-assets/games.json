@@ -36,10 +36,10 @@
       "id": "rift-arena",
       "title": "Rift Arena",
       "subtitle": "Vier Waffen. Zwei Karten. Euer Match.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/rift-arena/?v=1",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/rift-arena/?v=2",
       "image": "covers-v6/rift-arena.webp",
-      "preview": "previews-v8/rift-arena.mp4",
-      "previewLarge": "previews-v8/rift-arena-large.mp4",
+      "preview": "previews-v9/rift-arena.mp4",
+      "previewLarge": "previews-v9/rift-arena-large.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -48,10 +48,10 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#7ce8d2",
-      "description": "Ein eigenes First-Person-Arenaspiel mit vier Energie-Waffen, Deckung, Sprüngen, Slides und sichtbaren Raketen. Spiele auf Cargo Yard oder Solar Deck: Jeder gegen jeden, zwei Teams oder Gun Ladder. Private Online-Räume für 2–8 Freunde, freie Plätze füllen Bots. Solo trittst du gegen fünf Bots an. Kurze Runden ohne Blut.",
+      "description": "Ein eigenes First-Person-Arenaspiel mit vier Energie-Waffen, Deckung, Sprüngen, Slides und sichtbaren Raketen. Spiele auf Cargo Yard oder Solar Deck: Jeder gegen jeden, zwei Teams oder Gun Ladder. Private Online-Räume für 2–8 Freunde, freie Plätze füllen Bots. Solo trittst du gegen fünf Bots an. Kurze Runden ohne Blut. Der Industriehof hat neue Details, physikalische Bodenmaterialien und dynamische Beleuchtung. Balanced/High aktivieren Bodenreflexionen, Bloom, volumetrischen Nebel und Kontaktverschattung; Performance lässt die aufwendigen Effekte weg.",
       "controls": "WASD bewegen · Maus umsehen · Klick schießen · Rechtsklick zielen · Leertaste springen · C Slide · Shift Sprint · R nachladen · 1–4 Waffen · Tab Rangliste · T Chat · Touch-Steuerung.",
       "gallery": [
-        "duo/rift-arena-gameplay.webp"
+        "duo-v2/rift-arena-gameplay.webp"
       ],
       "online": {
         "min": 2,
@@ -65,11 +65,11 @@
     {
       "id": "geo-trail",
       "title": "Geo Trail",
-      "subtitle": "Echte Orte. Wilde Tipps. Wer liegt näher?",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/geo-trail/?v=1",
+      "subtitle": "3D-Viertel erkunden. Gemeinsam Länder erraten.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/geo-trail/?v=2",
       "image": "covers-v6/geo-trail.webp",
-      "preview": "previews-v8/geo-trail.mp4",
-      "previewLarge": "previews-v8/geo-trail-large.mp4",
+      "preview": "previews-v9/geo-trail.mp4",
+      "previewLarge": "previews-v9/geo-trail-large.mp4",
       "categories": [
         "mehrspieler",
         "quiz"
@@ -78,17 +78,18 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#f4c86b",
-      "description": "Ein eigenes Geografie-Ratespiel mit elf echten 360°-Fotos aus fünf Ländern. Schau dich in der Ich-Perspektive um, zoome und setze deinen Tipp auf die Weltkarte. Fünf Runden mit gemeinsamen Orten und serverseitiger Wertung im Online-Raum für 2–8 Freunde. Solo funktioniert sofort. Ein Kontinent-Tipp kostet 25 % der Rundenpunkte. Fotos unter freien Lizenzen mit sichtbaren Quellen; keine fortlaufende Straßen-Navigation.",
-      "controls": "Ziehen zum Umsehen · Mausrad oder +/− zum Zoomen · Weltkarte anklicken, dann Tipp abgeben · Karte ziehen und zoomen · T Raumchat · Touch unterstützt.",
+      "description": "Zwei Spielwelten: Laufe mit WASD oder Joystick durch eigene 3D-Viertel mit Architektur- und Sprachhinweisen, oder schau dich in den elf echten 360°-Fotos um. Die 3D-Szenen sind fiktive Viertel, von fünf Ländern inspiriert; keine vermessenen Straßenansichten. Im Online-Raum bewegen sich 2–8 Freunde durch dasselbe Viertel und raten dieselben fünf Orte. Foto-Runden dauern 45 Sekunden, 3D-Runden 75 Sekunden. Ein Kontinent-Tipp kostet 25 % der Punkte.",
+      "controls": "3D: WASD/Joystick bewegen · Shift sprinten · Ziehen umsehen · M Karte/Tipp. Foto: ziehen und zoomen. Karte anklicken und Tipp abgeben · T Raumchat.",
       "gallery": [
+        "duo-v2/geo-trail-gameplay.webp",
         "duo/geo-trail-gameplay.webp"
       ],
       "online": {
         "min": 2,
         "max": 8,
         "party": true,
-        "round": "5 × 45 Sekunden",
-        "guide": "Online-Raum erstellen → Code oder Link teilen → Freunde treten bei → Gastgeber startet die Runde."
+        "round": "5 Runden",
+        "guide": "Raum erstellen → Modus 3D-Viertel oder Foto wählen → Code teilen → Gastgeber startet. In 3D werden die Bewegungen geteilt."
       },
       "solo": true
     },
@@ -148,10 +149,10 @@
       "id": "sky-dash",
       "title": "Sky Dash",
       "subtitle": "Ringe treffen. Combo halten. Abheben.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/sky-dash/?v=firstperson3",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/sky-dash/?v=visuals4",
       "image": "covers-v4/sky-dash.webp",
-      "preview": "previews-v7/sky-dash.mp4",
-      "previewLarge": "previews-v7/sky-dash-large.mp4",
+      "preview": "previews-v9/sky-dash.mp4",
+      "previewLarge": "previews-v9/sky-dash-large.mp4",
       "categories": [
         "mehrspieler",
         "fliegen"
@@ -160,10 +161,10 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#58e5ee",
-      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Fliege im kleinen Propellerflugzeug zwischen Inseln und Felsen hindurch. Triff die goldenen Ringe, halte deinen Combo und nutze den Boost, um schneller zur nächsten Punkte-Chance zu kommen. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Fliege im kleinen Propellerflugzeug zwischen Inseln und Felsen hindurch. Triff die goldenen Ringe, halte deinen Combo und nutze den Boost, um schneller zur nächsten Punkte-Chance zu kommen. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt. Neue Umgebungsdetails, PBR-Materialien und wählbare Grafikpresets. Balanced/High ergänzen Reflexionen, Bloom, volumetrischen Nebel und Kontaktverschattung; Performance spart die aufwendigen Effekte.",
       "controls": "W/S steigen und sinken · A/D seitlich · E oder Leertaste Boost · Touch-Steuerung. Maus umsehen · T Raumchat · ESC Pause.",
       "gallery": [
-        "arcade-v2/sky-dash-gameplay.webp"
+        "arcade-v3/sky-dash-gameplay.webp"
       ],
       "online": {
         "min": 2,
@@ -178,10 +179,10 @@
       "id": "bomb-bump",
       "title": "Bomb Bump",
       "subtitle": "Die Bombe tickt. Gib sie deinem Freund.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/bomb-bump/?v=firstperson3",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/bomb-bump/?v=visuals4",
       "image": "covers-v4/bomb-bump.webp",
-      "preview": "previews-v7/bomb-bump.mp4",
-      "previewLarge": "previews-v7/bomb-bump-large.mp4",
+      "preview": "previews-v9/bomb-bump.mp4",
+      "previewLarge": "previews-v9/bomb-bump-large.mp4",
       "categories": [
         "mehrspieler",
         "action"
@@ -190,10 +191,10 @@
       "badge": "Neu",
       "isNew": true,
       "accent": "#ffb75f",
-      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Gib die tickende Bombe durch Berühren weiter und weiche mit deinem Dash aus. Die vier Säulen bieten Deckung. Wer beim Ablauf der acht Sekunden die Bombe hält, verliert Punkte und kehrt nach kurzer Pause zurück. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
+      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Gib die tickende Bombe durch Berühren weiter und weiche mit deinem Dash aus. Die vier Säulen bieten Deckung. Wer beim Ablauf der acht Sekunden die Bombe hält, verliert Punkte und kehrt nach kurzer Pause zurück. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt. Neue Umgebungsdetails, PBR-Materialien und wählbare Grafikpresets. Balanced/High ergänzen Reflexionen, Bloom, volumetrischen Nebel und Kontaktverschattung; Performance spart die aufwendigen Effekte.",
       "controls": "WASD oder Pfeile bewegen · E oder Leertaste Dash · Berühren gibt die Bombe weiter. Maus umsehen · T Raumchat · ESC Pause.",
       "gallery": [
-        "arcade-v2/bomb-bump-gameplay.webp"
+        "arcade-v3/bomb-bump-gameplay.webp"
       ],
       "online": {
         "min": 2,
@@ -542,5 +543,5 @@
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 8
+  "mediaVersion": 9
 }
