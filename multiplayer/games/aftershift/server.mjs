@@ -16,7 +16,7 @@ wss.on('connection',(ws,req)=>{
   if(m.type==='list')return send(ws,{type:'rooms',rooms:list()});
   if(m.type==='leave'){leave();return;}
   if(!room&&['create','join'].includes(m.type)){
-   let r;if(m.type==='create'){if(rooms.size>=8)return error(ws,'All rooms are busy. Try again shortly.');const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let code;do{code=Array.from({length:6},()=>chars[randomInt(chars.length)]).join('');}while(rooms.has(code));r={code,name:clean(m.name)+"'s city",world:createWorld({rules:['creative','survival','extreme','chaos'].includes(m.rules)?m.rules:'survival'}),public:m.public===true,users:[]};rooms.set(code,r);}else r=rooms.get(String(m.code||'').toUpperCase());
+   let r;if(m.type==='create'){if(rooms.size>=8)return error(ws,'All rooms are busy. Try again shortly.');const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let code;do{code=Array.from({length:6},()=>chars[randomInt(chars.length)]).join('');}while(rooms.has(code));r={code,name:clean(m.name)+"'s city",world:createWorld({rules:['creative','survival','extreme','chaos'].includes(m.rules)?m.rules:'survival',operation:!m.rules||m.rules==='survival'}),public:m.public===true,users:[]};rooms.set(code,r);}else r=rooms.get(String(m.code||'').toUpperCase());
    if(!r)return error(ws,'Room not found. Ask your friend for the six-character code.');if(r.users.length>=16)return error(ws,'This room is full.');room=r;const id=randomBytes(8).toString('hex');const color=/^#[\da-f]{6}$/i.test(m.color||'')?m.color:'#ed794d';user={ws,id,last:Date.now(),actions:0,actionAt:Date.now()};r.users.push(user);addPlayer(r.world,id,clean(m.name),color);clearTimeout(timeout);send(ws,{type:'joined',id,code:r.code,state:snapshot(r.world)});return;
   }
   if(!room||!user)return;const p=room.world.players[user.id];if(!p)return;
@@ -24,7 +24,7 @@ wss.on('connection',(ws,req)=>{
   if(m.type==='action'&&typeof m.command==='string'){
    if(Date.now()-user.actionAt>1000){user.actions=0;user.actionAt=Date.now();}if(++user.actions>15)return;
    if(m.command==='chat'){action(room.world,user.id,'chat',clean(m.arg,140));return;}
-   if(['interact','vehicle','jump','light','repair','strike','build','use','craft','paint','undoBuild','salvage'].includes(m.command)){try{action(room.world,user.id,m.command,m.arg);}catch{error(ws,'That action could not be completed.');}}
+   if(['interact','vehicle','jump','light','repair','strike','build','use','craft','paint','undoBuild','salvage','respawn'].includes(m.command)){try{action(room.world,user.id,m.command,m.arg);}catch{error(ws,'That action could not be completed.');}}
   }
  });
  function leave(){if(!room||!user)return;removePlayer(room.world,user.id);room.users=room.users.filter(u=>u!==user);if(!room.users.length)rooms.delete(room.code);room=null;user=null;}
