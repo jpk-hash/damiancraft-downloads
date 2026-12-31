@@ -1,6 +1,38 @@
 {
   "games": [
     {
+      "id": "sunset-district",
+      "title": "Sunset District",
+      "subtitle": "Zwei Inseln. Eure Crew. Eine lebendige Stadt.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/sunset-district/?v=1",
+      "image": "covers-v6/sunset-district.webp",
+      "preview": "previews-v8/sunset-district.mp4",
+      "previewLarge": "previews-v8/sunset-district-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "worlds"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#ffc24a",
+      "description": "Erkunde Vista Bay in deiner hochgeladenen Living-City-Version 0.5: zwei verbundene Inseln, Autos, Fußgänger, Wetter und Geschäfte. Erstelle über Crew jobs einen gemeinsamen Raum und spiele Bank Heist, Blackout oder Cash Rush mit Freunden. Spieler, abgestellte Autos, Bauprojekte und Crew-Missionen werden geteilt. Geld, Einkäufe und Straßenspeicher bleiben im Browser; Verkehr und übrige Stadtbewohner laufen lokal.",
+      "controls": "WASD bewegen/fahren · Ziehen umsehen · F Auto betreten/verlassen · E interagieren · J Crew jobs und Raumcode · M GPS · 1–5 Waffen · R nachladen · Touch-Steuerung.",
+      "gallery": [
+        "sunset-district/downtown.webp",
+        "sunset-district/crossing.webp",
+        "sunset-district/living.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": false,
+        "round": "Gemeinsame Stadt & Crew-Jobs",
+        "guide": "Enter city → J / Crew jobs → Copy link mit Freunden teilen. Alle wählen denselben Raum und können derselben Crew-Mission beitreten."
+      },
+      "solo": true
+    },
+    {
       "id": "rift-arena",
       "title": "Rift Arena",
       "subtitle": "Vier Waffen. Zwei Karten. Euer Match.",
@@ -510,5 +542,5 @@
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 7
+  "mediaVersion": 8
 }

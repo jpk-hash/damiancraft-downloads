@@ -1,0 +1,190 @@
+.board {
+  display: grid;
+  gap: 10px;
+}
+.roomrow,
+#changeBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.roomrow span {
+  flex: 1;
+  color: #c2d2d9;
+  overflow-wrap: anywhere;
+}
+.board button:not(.pick) {
+  color: #ffca62;
+  font-size: 14px;
+  white-space: nowrap;
+  padding: 6px 0;
+}
+.board input {
+  padding: 9px;
+  background: #131e29;
+  border: 1px solid #ffffff38;
+  border-radius: 4px;
+  min-width: 0;
+  width: 100%;
+  font: inherit;
+}
+.crewStatus,
+.board strong {
+  color: #6ce3bc;
+  font-size: 14px;
+}
+.board .pick {
+  display: grid;
+  grid-template-columns: 29px 1fr auto;
+  text-align: left;
+  gap: 11px;
+  border: 1px solid #ffffff28;
+  background: #fff1;
+  border-radius: 7px;
+  padding: 14px 13px;
+}
+.pick b {
+  display: block;
+  font: 24px BC;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.pick i,
+.note {
+  display: block;
+  font: 14px/1.3 Barlow;
+  color: #deeaef;
+}
+.pick i {
+  margin-top: 4px;
+}
+.pick small {
+  font-size: 15px;
+  letter-spacing: 0.04em;
+}
+.pick em {
+  font: 23px Anton;
+  color: var(--accent);
+  opacity: 0.8;
+  transform: skew(-8deg);
+}
+.pick:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+.pick:enabled:hover,
+#heist:enabled {
+  border-color: var(--accent);
+  background: #ffbe2613;
+}
+.note {
+  color: #b2c6d2;
+  font-size: 13px;
+}
+#district {
+  left: 3%;
+  bottom: calc(4% + clamp(134px, 18vh, 210px) + 8px);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#district button,
+#district span {
+  background: #06111edb;
+  padding: 9px 13px;
+  border-radius: 5px;
+  font: 17px BC;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+#district button {
+  color: var(--accent);
+  border: 1px solid #ffbb3266;
+}
+#district button:hover {
+  background: #18293c;
+}
+#mission.urgent {
+  border-color: #ff664d;
+}
+.urgent small {
+  color: #ff8d73;
+}
+.pin.crew {
+  color: #7cffd5;
+}
+@media (pointer: coarse), (max-width: 800px) {
+  #district {
+    top: calc(4% + 101px);
+    bottom: auto;
+    gap: 4px;
+  }
+  #district button,
+  #district span {
+    font-size: 14px;
+    padding: 6px 9px;
+  }
+  #district span {
+    background: #06111eac;
+  }
+  #mission {
+    max-width: 58%;
+  }
+  #wallet {
+    font-size: 13px;
+  }
+}
+@media (max-height: 490px) {
+  #district {
+    top: auto;
+    bottom: 2%;
+  }
+  #district span {
+    display: none;
+  }
+  #stick {
+    bottom: 13%;
+  }
+}
+@media (max-width: 445px) {
+  .board .pick {
+    padding: 10px 9px;
+    gap: 5px;
+  }
+  .pick i {
+    font-size: 13px;
+  }
+  .pick b {
+    font-size: 20px;
+  }
+  .pick small {
+    font-size: 13px;
+  }
+  .roomrow {
+    gap: 8px;
+  }
+  #panel:not(.atlas) {
+    padding: 17px;
+  }
+}
+#dest {
+  margin-bottom: 10px;
+  width: 100%;
+  min-width: 0;
+}
+.trip {
+  min-width: 0;
+}
+#buy:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+#branch {
+  width: 100%;
+  padding: 9px;
+}
+.pin.gps {
+  background: #ad89ff;
+  color: #161127;
+  border-color: #ddd0ff;
+}

@@ -1,0 +1,306 @@
+dialog.atlas {
+  --edge: min(68dvh, calc(94vw - 307px), 800px);
+  width: fit-content;
+  padding: 20px;
+}
+.atlas .dialoghead {
+  margin: 0 0 14px;
+}
+.atlas #content {
+  display: grid;
+  grid-template-columns: var(--edge) 238px;
+  gap: 22px;
+}
+.chart {
+  position: relative;
+  align-self: center;
+  overflow: hidden;
+  border-radius: 6px;
+}
+#big {
+  width: 100%;
+  aspect-ratio: 1;
+  cursor: crosshair;
+  touch-action: none;
+}
+.chart-tools,
+.chart-key {
+  display: flex;
+  position: absolute;
+  inset: auto 10px 10px auto;
+  border-radius: 5px;
+  background: #071724e8;
+}
+.chart-tools {
+  flex-direction: column;
+}
+.chart-tools button {
+  width: 38px;
+  height: 38px;
+  font: 25px BC;
+}
+.chart-tools button + button {
+  border-top: 1px solid #fff3;
+}
+.chart-key {
+  inset: auto auto 10px 10px;
+  padding: 7px 10px;
+  gap: 12px;
+  font: 14px BC;
+  pointer-events: none;
+}
+.chart-key span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.chart-key span:before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 100%;
+  background: #69edc3;
+}
+.chart-key span:first-child:before {
+  background: #ffbc36;
+  transform: rotate(45deg);
+  border-radius: 0;
+}
+.chart-key span:nth-child(2):before {
+  background: #ff7842;
+}
+.trip {
+  display: flex;
+  flex-direction: column;
+}
+.trip small {
+  font-size: 19px;
+}
+#tip {
+  margin: 4px 0 15px;
+  font-size: 15px;
+}
+#stops {
+  display: grid;
+  gap: 6px;
+  flex: 1;
+}
+#stops button {
+  justify-content: start;
+  background: #edfaff0b;
+  padding: 0 10px;
+  border-radius: 4px;
+  min-height: 39px;
+  font: 18px BC;
+  gap: 8px;
+}
+#stops b {
+  font: 15px BC;
+  color: var(--accent);
+  border: 1px solid;
+  border-radius: 50%;
+  width: 22px;
+  line-height: 20px;
+}
+#stops span {
+  margin-left: auto;
+  font: 12px Barlow;
+  color: #b1bfca;
+}
+#stops button.lit {
+  background: #ffb52622;
+  color: var(--accent);
+}
+#stops button.lit b {
+  background: var(--accent);
+  color: #101820;
+}
+@media (max-width: 690px) and (orientation: portrait), (max-width: 510px) {
+  dialog.atlas {
+    --edge: min(calc(94vw - 28px), 52dvh);
+    padding: 12px;
+  }
+  .atlas #content {
+    grid-template-columns: var(--edge);
+    gap: 10px;
+  }
+  .atlas .dialoghead {
+    margin-bottom: 8px;
+  }
+  .atlas h2 {
+    font-size: 26px;
+  }
+  .trip small {
+    font-size: 15px;
+  }
+  #tip {
+    margin: 0 0 6px;
+    font-size: 14px;
+  }
+  #stops {
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+  }
+  #stops button {
+    font-size: 16px;
+    padding: 0 6px;
+    gap: 5px;
+  }
+  #stops span {
+    display: none;
+  }
+}
+@media (max-height: 600px) and (min-width: 511px) {
+  dialog.atlas {
+    --edge: min(calc(94vw - 226px), calc(92dvh - 68px));
+    padding: 10px;
+  }
+  .atlas .dialoghead {
+    margin-bottom: 6px;
+  }
+  .atlas h2 {
+    font-size: 23px;
+  }
+  .atlas #content {
+    grid-template-columns: var(--edge) 188px;
+    gap: 10px;
+  }
+  #stops {
+    overflow: auto;
+    max-height: calc(var(--edge) - 55px);
+    touch-action: pan-y;
+  }
+  #stops span {
+    display: none;
+  }
+  .trip small {
+    font-size: 16px;
+  }
+  #tip {
+    font-size: 14px;
+    margin: 2px 0 8px;
+  }
+  .chart-key {
+    font-size: 12px;
+    gap: 6px;
+    padding: 4px;
+  }
+  .chart-tools button {
+    width: 29px;
+    height: 29px;
+  }
+}
+.chart-key span:nth-child(4):before {
+  background: #c299ff;
+  transform: rotate(45deg);
+  border-radius: 0;
+}
+.gpsTools {
+  display: flex;
+  gap: 7px;
+  margin-bottom: 8px;
+}
+.gpsTools button {
+  flex: 1;
+  padding: 7px 5px;
+  background: #bc8bff23;
+  color: #e2cfff;
+  border: 1px solid #bc8bff65;
+  font: 16px BC;
+  border-radius: 4px;
+}
+.gpsTools button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.gpsTools button:enabled:hover {
+  background: #bc8bff4d;
+}
+#gps {
+  left: calc(3% + clamp(134px, 18vh, 210px) + 10px);
+  bottom: calc(4% + clamp(67px, 9vh, 105px));
+  transform: translateY(50%);
+  display: grid;
+  gap: 3px;
+  border-radius: 5px;
+  background: #081623e8;
+  padding: 8px 12px;
+  color: var(--accent);
+  border-left: 3px solid;
+  pointer-events: none;
+}
+#gps b {
+  font: 18px BC;
+}
+#gps span {
+  font: 12px Barlow;
+  color: #d8e2f0;
+}
+#gps.custom {
+  color: #d6b5ff;
+}
+@media (pointer: coarse), (max-width: 800px) {
+  #gps {
+    right: 3%;
+    left: auto;
+    top: calc(4% + 132px);
+    bottom: auto;
+    transform: none;
+    padding: 5px 7px;
+  }
+  #gps b {
+    font-size: 15px;
+  }
+  #gps span {
+    font-size: 11px;
+  }
+}
+@media (max-height: 510px) {
+  #gps {
+    top: calc(4% + 53px);
+    right: calc(3% + 90px);
+    left: auto;
+    bottom: auto;
+    transform: none;
+  }
+}
+@media (min-height: 601px) and (min-width: 691px) {
+  .trip {
+    max-height: max(435px, var(--edge));
+  }
+  #stops {
+    overflow: auto;
+    gap: 4px;
+    touch-action: pan-y;
+  }
+  #stops button {
+    min-height: 30px;
+  }
+}
+@media (max-height: 600px) and (min-width: 511px) {
+  .trip {
+    max-height: var(--edge);
+  }
+  #stops {
+    min-height: 75px;
+  }
+}
+@media (max-width: 400px) {
+  .chart-key {
+    font-size: 12px;
+    gap: 6px;
+    padding: 5px;
+  }
+}
+#gps b {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+#gps svg {
+  width: 1em;
+  height: 1em;
+}
+#gps strong {
+  font: inherit;
+}
