@@ -28,6 +28,7 @@ const specs = {
   subcraftica: { entry: "server.cjs", path: "/" },
   gta: { entry: "server.mjs", path: "/" },
   duo: { entry: "server.mjs", path: "/" },
+  sunset: { entry: "server.js", path: "/ws" },
 };
 const running = new Map(),
   connections = new Set();
@@ -182,7 +183,7 @@ server.on("upgrade", async (req, socket, head) => {
     rec.clients++;
     counted = true;
     const target = "http://127.0.0.1:" + rec.port;
-    req.url = specs[game].path;
+    req.url = specs[game].path + (game === "sunset" ? new URL(req.url, target).search : "");
     // Enforce the public Origin once here, then use the trusted private hop's origin.
     req.headers.origin = target;
     delete req.headers["x-forwarded-host"];
