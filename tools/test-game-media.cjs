@@ -4,7 +4,7 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),ass
 const ROOT=path.resolve(__dirname,'../docs'),ASSETS=path.join(ROOT,'site-assets'),BASE='https://jpk-hash.github.io/damiancraft-downloads/';
 const games=JSON.parse(fs.readFileSync(path.join(ASSETS,'games.json'))).games,previewGames=games.filter(g=>g.preview);
 for(const g of games){
- assert(/^covers-v[345]\//.test(g.image));
+ assert(/^covers-v[3456]\//.test(g.image));
  assert(fs.statSync(path.join(ASSETS,g.image)).size<230*1024,`${g.id}: logo size`);
  if(!g.preview){assert(g.external,`${g.id}: local games need gameplay previews`);assert(!g.previewLarge);continue;}
  for(const [key,width] of [['preview',640],['previewLarge',960]]){
