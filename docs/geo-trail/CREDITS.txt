@@ -1,0 +1,12 @@
+GEO TRAIL — media credits
+
+All location panoramas are freely licensed photographs from Wikimedia Commons.
+CREDITS.json lists every title, photographer, original source URL and license.
+The panorama contents are unchanged; web copies are resized and converted to WebP.
+The photographer and license are visible in the game, and full credits are linked.
+
+The map is Natural Earth 1:110m Admin 0 Countries, public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+The game code, interface and map rendering are original Webgames work.
+No Google Street View imagery, WorldGuessr code or proprietary maps are included.

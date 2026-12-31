@@ -1,6 +1,66 @@
 {
   "games": [
     {
+      "id": "rift-arena",
+      "title": "Rift Arena",
+      "subtitle": "Vier Waffen. Zwei Karten. Euer Match.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/rift-arena/?v=1",
+      "image": "covers-v6/rift-arena.webp",
+      "preview": "previews-v8/rift-arena.mp4",
+      "previewLarge": "previews-v8/rift-arena-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "action"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#7ce8d2",
+      "description": "Ein eigenes First-Person-Arenaspiel mit vier Energie-Waffen, Deckung, Sprüngen, Slides und sichtbaren Raketen. Spiele auf Cargo Yard oder Solar Deck: Jeder gegen jeden, zwei Teams oder Gun Ladder. Private Online-Räume für 2–8 Freunde, freie Plätze füllen Bots. Solo trittst du gegen fünf Bots an. Kurze Runden ohne Blut.",
+      "controls": "WASD bewegen · Maus umsehen · Klick schießen · Rechtsklick zielen · Leertaste springen · C Slide · Shift Sprint · R nachladen · 1–4 Waffen · Tab Rangliste · T Chat · Touch-Steuerung.",
+      "gallery": [
+        "duo/rift-arena-gameplay.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "2 Minuten",
+        "guide": "Online-Raum erstellen → Code oder Link teilen → Freunde treten bei → Gastgeber startet die Runde."
+      },
+      "solo": true
+    },
+    {
+      "id": "geo-trail",
+      "title": "Geo Trail",
+      "subtitle": "Echte Orte. Wilde Tipps. Wer liegt näher?",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/geo-trail/?v=1",
+      "image": "covers-v6/geo-trail.webp",
+      "preview": "previews-v8/geo-trail.mp4",
+      "previewLarge": "previews-v8/geo-trail-large.mp4",
+      "categories": [
+        "mehrspieler",
+        "quiz"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#f4c86b",
+      "description": "Ein eigenes Geografie-Ratespiel mit elf echten 360°-Fotos aus fünf Ländern. Schau dich in der Ich-Perspektive um, zoome und setze deinen Tipp auf die Weltkarte. Fünf Runden mit gemeinsamen Orten und serverseitiger Wertung im Online-Raum für 2–8 Freunde. Solo funktioniert sofort. Ein Kontinent-Tipp kostet 25 % der Rundenpunkte. Fotos unter freien Lizenzen mit sichtbaren Quellen; keine fortlaufende Straßen-Navigation.",
+      "controls": "Ziehen zum Umsehen · Mausrad oder +/− zum Zoomen · Weltkarte anklicken, dann Tipp abgeben · Karte ziehen und zoomen · T Raumchat · Touch unterstützt.",
+      "gallery": [
+        "duo/geo-trail-gameplay.webp"
+      ],
+      "online": {
+        "min": 2,
+        "max": 8,
+        "party": true,
+        "round": "5 × 45 Sekunden",
+        "guide": "Online-Raum erstellen → Code oder Link teilen → Freunde treten bei → Gastgeber startet die Runde."
+      },
+      "solo": true
+    },
+    {
       "id": "krillion",
       "title": "Krillion",
       "subtitle": "Seltene Antworten. Tiefer tauchen.",
@@ -450,5 +510,5 @@
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 6
+  "mediaVersion": 7
 }
