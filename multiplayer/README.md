@@ -131,3 +131,25 @@ guest becomes a bot until the round ends; the host leaving closes the room.
 client and simulation to `docs/quick-play` and generates the five game pages.
 Scenery is batched by material to keep draw calls low. The optional pickup
 sound was generated with Sound; original WAV and metadata are retained privately.
+
+### AFTERSHIFT 0.7.1 static release
+
+`multiplayer/client-source/aftershift/` retains the uploaded source, original asset
+attributions and tests. `node tools/build-aftershift.cjs` emits subdirectory-safe
+ES modules into `docs/aftershift/` and synchronizes the server simulation files.
+Three.js 0.187.0 and its required addon graph are pinned and vendored beside the
+client, with the upstream MIT license; the package archive was checked against
+the SHA-512 integrity in the uploaded lockfile.
+
+The client wakes the existing `aftershift` gateway route before connecting,
+keeps input at 30 Hz independently of drawing, and offers room codes and invite
+links. Survival rooms enable the uploaded Dispatch/campaign prologue; the
+shared service also accepts the uploaded respawn action. Solo saves stay local.
+Use `node --test multiplayer/client-source/aftershift/tests/simulation.test.js`
+for the uploaded 22 simulation cases, `node multiplayer/test-new-worlds.cjs`
+for shared protocol checks, and `node tools/test-aftershift-browser.cjs` with
+`docs` served on port 8796 and the local gateway on 8890 for actual browser checks.
+
+Tokyo Drift and Crystal Rush are retired from the portal and cover proposals.
+Their standalone routes and source remain available so existing direct links
+and browser saves are not destroyed.
