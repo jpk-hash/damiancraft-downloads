@@ -1,0 +1,2 @@
+export const crewNames=['Nico','Amelie','Milan','Zoé','Timo','Leonie','Elias','Alina','Matteo','Juna','Lio','Selina','Levin','Chiara'];
+export function crewName(index,used=[]){const available=name=>!used.some(n=>n.toLocaleLowerCase()===name.toLocaleLowerCase()),base=crewNames[index%crewNames.length];if(available(base))return base;return ['Robin','Kim','Samira','Dario','Ava','Jasmin','Rafael','Liv','Elio','Mara','Noel','Elena','Ivo','Naomi','Enzo'].find(available)||base+' '+(index+1);}

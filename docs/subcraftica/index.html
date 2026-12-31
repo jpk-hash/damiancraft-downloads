@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script src="../site-assets/toni-bridge.js?v=1"></script><script src="../site-assets/multiplayer-config.js?v=1"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Subcraftica</title>
@@ -2421,7 +2421,7 @@ function introRender(dt){
 }
 function skipIntro(){if(G.state!=='intro')return;endIntro()}
 function endIntro(){hide('#cine');$('#fade').style.opacity=1;$('#fade').style.background='#000';PARTS=[];DEBRIS=[];G.podVis=true;G.wreck=true;if(AU.c)AU.rum.gain.value=0;P.inPod=true;P.inHab=null;P.pos=[.4,POD.floor,.4];P.vel=[0,0,0];P.yaw=Math.PI*.5;beginPlay(true)}
-function beginPlay(wake){G.state='play';show('#hud');show('#visor');renderInv();lastHeld=-1;
+function beginPlay(wake){/* TONI_OCEAN_READY */if(NET?.online)window.ToniParty?.ready(NET.code);G.state='play';show('#hud');show('#visor');renderInv();lastHeld=-1;
   if(wake){G.wake=7;G.podLight=.2;P.pitch=-.35;$('#lids').classList.add('open');setTimeout(()=>$('#lids').classList.remove('open'),8000);
     setTimeout(()=>{radio('MIRA','Welcome back. You were unconscious for eleven minutes. Minor concussion, no fractures.');radio('MIRA','Escape pod Kestrel-3 is afloat. The Halcyon did not survive. Her wreck is burning about half a kilometre away. Look for the smoke.');radio('MIRA','No rescue window is open. Oxygen, food and water are now your problem. The fabricator on the wall turns raw materials into tools.')},3200);
     for(let i=0;i<40;i++)part(1.3,1.1,-.9,(R()-.5)*2,R()*2,(R()-.5)*2,.6+R()*.6,.05,.02,[1,.8,.4],1,true,{gy:-6,drag:1,type:1})}else $('#fade').style.opacity=0;
@@ -2448,7 +2448,7 @@ function toMenu(){NET?.leave();G.state='menu';G.ui=null;P.pilot=null;unlock();fo
 // ---------------- main loop ----------------
 let last=performance.now(),spT=0,questT=0,musT=30;
 const PROF={n:0,t:0};function frame(now){requestAnimationFrame(frame);const dt=Math.min(.05,(now-last)/1000);last=now;const t0=performance.now();try{loop(dt)}catch(err){console.error(err)}PROF.t+=performance.now()-t0;PROF.n++}
-function loop(dt){if(!W)return;NET?.tick(dt);
+function loop(dt){if(!W)return;if(window.ToniParty?.active&&G.state==='menu')return;NET?.tick(dt);
   if(G.state==='intro'){G.time+=dt;introUpdate(dt);updParts(dt);if(CINE.t>30){P.pos=[0,-8,0];spT-=dt;if(spT<=0){spT=1;spawnTick()}updateCreatures(dt)}if(G.state==='intro')introRender(dt);return}
   if(G.state==='launch'){updParts(dt);launchFrame(dt);return}
   if(G.state==='outro'){updParts(dt);spT-=dt;if(spT<=0){spT=1;spawnTick()}updateCreatures(dt);outroFrame(dt);return}
@@ -2530,6 +2530,8 @@ var NET=(()=>{
  const invite=new URLSearchParams(location.search).get('room');if(invite&&/^[A-Z2-9]{6}$/i.test(invite)){el('exp-code').value=invite.toUpperCase();setTimeout(showLobby,300);}
  window.__expedition=net;window.addEventListener('beforeunload',()=>leave());Object.assign(net,{leave,tick,draw,connect,showLobby,values,apply});return net;
 })();
+
+window.ToniParty?.register({join(c){document.getElementById('exp-name').value=c.name;document.getElementById('exp-code').value=c.code||'';NET.connect(c.role==='host'?'create':'join');},inspect(m){return m.type==='joined'?{code:m.code,ready:false}:null}});
 
 // EXPEDITION_END
 window.__MESH={IF:IF.verts/3,IS:IS.verts/3,IJ:IJ.verts/3,props:PMESH.map(m=>m.n/3|0)};window.__AC={renderFrame:dt=>loop(dt),get PROF(){return PROF},updateCreatures,voxSD,cDens,cGrad,vsol,startLaunch,LCH,renderLaunch,WRECK,treeCore,count,OUT,startOutro,subs:()=>W.subs,enterSub,exitSub,newCreature,BIG,scanFrag,fireStasis,clearProps,PROF,G,P,inv,get W(){return W},startGame,save,loadSave,addItem,I,GEN,SPECIES,SCH:()=>SCH,CRs:()=>CR,useAction,keys,attack,CINE,skipIntro,doInteract,questCheck,POD,PT,harvest,findProp,eye,fwd,computeGhost,placeGhost,rebuildHab,HK,modCenter,setBuild:k=>{G.build=k;ghostKey=''},habAt,openMap,closeMap,habFx,updWorldFx,habAirAt,RC,PIECES,IT,LOGS,nextLog,propName,oreOf,DF,craftable:()=>RC.length+PIECES.length};

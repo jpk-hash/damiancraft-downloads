@@ -1200,6 +1200,7 @@ function frame(now) {
   requestAnimationFrame(frame);
   let dt = Math.max(0, Math.min(2, (now - last) / 1000));
   last = now;
+  if(window.ToniParty?.active&&!s)return;
   if (s && !end) {
     if (!modal.open)
       yaw += ((keys.arrowright ? 1 : 0) - (keys.arrowleft ? 1 : 0)) * dt * 2.4;
@@ -1251,3 +1252,5 @@ function frame(now) {
 }
 menu();
 requestAnimationFrame(frame);
+
+window.ToniParty?.register({join(c){save.nick=c.name;m=0;mode=0;fill=0;return connect(c.role==='host',c.code||'')},start(){ws?.send(JSON.stringify({start:true}))}});

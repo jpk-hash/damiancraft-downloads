@@ -8,11 +8,11 @@ export const INTRO_TIME = 3;
 export const CLOSE_LINGER = 2.5;        // seconds between "closed" and "ended"
 export const DAY_HOURS = 6.5;
 export const START_HOUR = 17;
-export const MAX_CHEFS = 4;
+export const MAX_CHEFS = 6;
 
 // ---------------------------------------------------------------- layout
 export const GRILL_Y = 0.9;
-export const STATION_X = [-6, -2, 2, 6];
+export const STATION_X = [-10, -6, -2, 2, 6, 10];
 export const CHEF_Z = 3.0;
 export const SLOT_COLS = [-1.2, 0, 1.2];
 export const SLOT_ROWS = [-0.9, 0.3];

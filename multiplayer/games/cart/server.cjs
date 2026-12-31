@@ -28,6 +28,26 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
+// ../../party/hooks.cjs
+var require_hooks = __commonJS({
+  "../../party/hooks.cjs"(exports2, module2) {
+    "use strict";
+    function attach(socket, request) {
+      const h = request.headers;
+      if (h["x-toni-party"] && h["x-toni-round"] && h["x-toni-member"]) socket.toni = { party: h["x-toni-party"], round: h["x-toni-round"], id: h["x-toni-member"] };
+    }
+    function complete(sockets, scores) {
+      const people = sockets.map((s, i) => ({ meta: (s?.ws || s)?.toni, score: Number(scores[i]) }));
+      if (!people.length || people.some((p) => !p.meta || !Number.isFinite(p.score))) return false;
+      const first = people[0].meta;
+      if (people.some((p) => p.meta.party !== first.party || p.meta.round !== first.round)) return false;
+      if (process.send) process.send({ type: "toni-result", party: first.party, round: first.round, scores: people.map((p) => ({ id: p.meta.id, score: p.score })) });
+      return true;
+    }
+    module2.exports = { attach, complete };
+  }
+});
+
 // node_modules/ws/lib/constants.js
 var require_constants = __commonJS({
   "node_modules/ws/lib/constants.js"(exports2, module2) {
@@ -3814,6 +3834,9 @@ var require_websocket_server = __commonJS({
   }
 });
 
+// server.js
+var import_hooks = __toESM(require_hooks(), 1);
+
 // node_modules/ws/wrapper.mjs
 var import_stream = __toESM(require_stream(), 1);
 var import_extension = __toESM(require_extension(), 1);
@@ -4825,7 +4848,8 @@ function start(r) {
   });
 }
 var num = (v, max) => clamp2(Number.isFinite(v) ? Math.trunc(v) : 0, 0, max);
-wss.on("connection", (s) => {
+wss.on("connection", (s, req) => {
+  import_hooks.default.attach(s, req);
   let r, alive = true, rate = 0;
   s.on("error", () => s.terminate());
   s.on("pong", () => alive = true);
@@ -4954,6 +4978,10 @@ function update() {
       );
       for (let s of r.clients) if (s.readyState === 1 && s.bufferedAmount < 2e5) s.send(frame);
       if (g.done) {
+        import_hooks.default.complete(r.clients, r.clients.map((s) => {
+          const p = g.players[s.id];
+          return g.mode ? p.id === g.winner ? 1e9 : p.s || 0 : p.score;
+        }));
         r.g = null;
         lobby(r);
       }

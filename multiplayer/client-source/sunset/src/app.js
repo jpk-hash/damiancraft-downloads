@@ -1,3 +1,5 @@
+const toniConfig=parent!==window&&new URLSearchParams(location.search).get('toni')==='1'?await window.ToniParty?.whenConfig():null;
+if(toniConfig){const u=new URL(location.href);u.searchParams.set('room',toniConfig.code||('toni-'+toniConfig.party+'-'+toniConfig.round.slice(0,8)));history.replaceState(null,'',u)}
 if (!new URL(location.href).searchParams.has('room')) { const u = new URL(location.href); u.searchParams.set('room', 'city-' + Math.random().toString(36).slice(2, 8)); history.replaceState(null, '', u) }
 import { missionBoard, refreshBoard } from './crew.js'
 import { connect } from './network.js'
@@ -236,3 +238,5 @@ window.addEventListener('keydown', (e) => {
   if (game && e.code === 'KeyM') game.map()
   if (game && e.code === 'KeyJ') board()
 })
+
+window.ToniParty?.register({async join(c){const end=Date.now()+90000;while(!state.online&&Date.now()<end)await new Promise(r=>setTimeout(r,100));if(!state.online)throw Error('offline');await enterCity(false);if(!game)throw Error('graphics');window.ToniParty.ready(state.room);},inspect(m){return m.id?{code:new URL(location.href).searchParams.get('room').toLowerCase(),ready:false}:{ready:false}}});

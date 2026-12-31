@@ -1,5 +1,6 @@
 // Rooms: lobby (quick / private), the server-authoritative day (30 Hz sim, 10 Hz snapshots), bots,
 // disconnect takeover + reconnect, day-end coin reporting. See DESIGN.md §2.2–2.4 and README.md.
+import toni from '../../../party/hooks.cjs';
 import { randomBytes, randomInt } from 'node:crypto';
 import { STEP, MAX_CHEFS, BOT_THINK_TICKS, BOT_NAMES, DEFAULT_COSMETICS } from '../js/config.js';
 import { createState, isWaiting } from '../js/sim/state.js';
@@ -289,6 +290,8 @@ export class Room {
   endDay() {
     clearInterval(this.timer); this.timer = null;
     const sum = this.daySummary;
+    const entries=this.slots.map((s,i)=>({s,i})).filter(x=>x.s?.conn);
+    toni.complete(entries.map(x=>x.s.conn.ws),entries.map(x=>sum.chefs.find(c=>c.id===x.i)?.take||0));
     const now = nowMs();
     const credit = [];
     for (let i = 0; i < this.slots.length; i++) {

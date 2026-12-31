@@ -1,3 +1,4 @@
+const toni=require('../../party/hooks.cjs');
 const { init, tick } = require("./sim.cjs"),
   fs = require("fs"),
   http = require("http"),
@@ -13,7 +14,8 @@ const server = http.createServer((req, res) => {
   res.end(page);
 });
 const rooms = new Map();
-new WebSocketServer({ server, maxPayload: 2048 }).on("connection", (ws) => {
+new WebSocketServer({ server, maxPayload: 2048 }).on("connection", (ws,req) => {
+  toni.attach(ws,req);
   let r;
   function send(v) {
     if (ws.readyState == 1) ws.send(JSON.stringify(v));
@@ -163,6 +165,7 @@ setInterval(() => {
     if (r.s?.t > 0) {
       tick(r.s, r.u, 0.025);
       if ((r.frame = (r.frame || 0) + 1) % 2 && r.s.t) continue;
+      if(!r.s.t)toni.complete(r.clients,r.clients.map((c,i)=>r.s.p[i].score));
       let msg = JSON.stringify({ s: r.s });
       for (let c of r.clients)
         if (c.readyState == 1 && c.bufferedAmount < 65536) c.send(msg);

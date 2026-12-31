@@ -140,7 +140,7 @@ export class ArenaView {
   let yaw,pitch,x=p.x,y=(p.y||0)+1.65,z=p.z;const lookYaw=view.yaw??(p.look||0),lookPitch=view.pitch||0;
   if(k==='tokyo-drift'){yaw=-p.a-Math.PI/2+lookYaw;pitch=lookPitch-.035;y=1.22;x+=Math.cos(p.a)*.05;z+=Math.sin(p.a)*.05;if(this.wheel)this.wheel.rotation.z=-(view.steer||0)*.6;}
   else if(k==='sky-dash'){yaw=lookYaw;pitch=lookPitch+p.vy*.005;y=p.y+.45;z=-p.z-.45;this.viewModel.rotation.z=p.a*.2;if(this.wheel)this.wheel.rotation.z=-p.vx*.015;}
-  else if(k==='neon-volley'){yaw=[0,Math.PI,-Math.PI/2,Math.PI/2][own]+lookYaw;pitch=-.075+lookPitch;y=2.35;const behind=[[-0,1.1],[0,-1.1],[-1.1,0],[1.1,0]][own];x+=behind[0];z+=behind[1];this.viewModel.scale.x=p.boost>0?1.2:1;}
+  else if(k==='neon-volley'){yaw=[0,Math.PI,-Math.PI/2,Math.PI/2][p.side]+lookYaw;pitch=-.075+lookPitch;y=2.35;const behind=[[-0,1.1],[0,-1.1],[-1.1,0],[1.1,0]][p.side];x+=behind[0];z+=behind[1];this.viewModel.scale.x=p.boost>0?1.2:1;}
   else{yaw=lookYaw;pitch=lookPitch;}
   const speed=k==='tokyo-drift'?Math.hypot(p.vx,p.vz):0,targetFov=(k==='tokyo-drift'?78:k==='sky-dash'?80:76)+(p.boost>0?3:0)+Math.min(3,speed*.05);this.camera.fov+=(targetFov-this.camera.fov)*(1-Math.exp(-5*dt));this.camera.updateProjectionMatrix();this.camera.position.set(x,y,z);this.camera.rotation.set(pitch,yaw,0,'YXZ');this.cameraReady=true;
   for(const e of g.events)if(e.id>this.lastEvent){this.lastEvent=e.id;this.emit(e.x,k==='sky-dash'?p.y:1.1,k==='sky-dash'?-e.z:e.z,e.type==='boom'?0xffb76a:e.type==='crash'?0xff789b:0x91f2db,e.type==='boom'?32:10,e.type==='boom'?8:2.5);const ring=this.ring(e.x,.12,k==='sky-dash'?-e.z:e.z,e.type==='boom'?2:.5,e.type==='boom'?0xf2aa79:0x9ce4da);ring.rotation.x=-Math.PI/2;this.effects.push({mesh:ring,life:.5});}

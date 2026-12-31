@@ -1572,6 +1572,7 @@ function loop(ms) {
   let t = ms * 0.001,
     elapsed = Math.min((ms - last) * 0.001, socket ? 0.35 : 1.25)
   last = ms
+  if(window.ToniParty?.active&&!active)return
   musicTick(active && !paused)
   if (!active) {
     if (t - lastMenu > 1 / 50) {
@@ -1606,3 +1607,5 @@ if (selectedVenue && (selectedVenue[1] === 'race' || Number(selectedVenue[2]) < 
   map = Number(selectedVenue[2])
   solo()
 }
+
+window.ToniParty?.register({join(c){profile.name=c.name;multi();if($('code'))$('code').value=c.code||'';return connect(c.role==='host'?'host':'join')},start(){send({type:'start'})}})

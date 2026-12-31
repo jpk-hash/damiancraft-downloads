@@ -282,6 +282,7 @@ app.leaveOnline = () => { app.closeOnline(); app.goto('title'); };
 
 function onRoom(ws, m) {
   if (app.ws !== ws) return;
+  if(window.ToniParty?.config && !ws._toniReady){ws._toniReady=true;ws.ready(true);window.ToniParty.ready(m.code);}
   if (app.screen === 'lobby') app.screens.refreshLobby();
   else if (app.screen === 'multiplayer' && m.status === 'lobby') app.goto('lobby');
   else if ((app.screen === 'day' || app.screen === 'pause') && app.online && m.status === 'lobby' && !app.summary) app.goto('lobby');
@@ -535,6 +536,7 @@ function frame(now) {
   requestAnimationFrame(frame);
   const realDt = Math.min(0.1, Math.max(0, (now - app.last) / 1000));
   app.last = now;
+  if(window.ToniParty?.active&&!app.online)return;
   try {
     let state = null, alpha = 0;
     if (app.net && (app.screen === 'day' || app.screen === 'pause' || app.screen === 'summary' || app.screen === 'settings' || app.screen === 'howto')) {
@@ -590,3 +592,5 @@ boot().catch((e) => {
   errors.push('boot: ' + (e && e.stack || e));
   document.getElementById('ui').appendChild(h('div', { class: 'fatal' }, 'Teppan Chaos failed to start. Please reload. ', String(e && e.message || e)));
 });
+
+window.ToniParty?.register({async join(c){const end=Date.now()+30000;while(!window.__gameReady&&Date.now()<end)await new Promise(r=>setTimeout(r,80));app.profile.name=c.name;const w=await app.mpConnect();if(!w)throw Error('offline');if(c.role==='host')app.ws.create(true);else app.ws.join(c.code);},start(){app.ws.start();},inspect(m){return m.t==='room'?{code:m.code,ready:false}:null}});

@@ -7,7 +7,7 @@
   },
   "scripts": {
     "start": "node server.cjs",
-    "test": "node test.cjs && node test-stuble.cjs && node test-arcade.cjs && node test-new-worlds.cjs && node test-duo.cjs && node test-sunset.cjs"
+    "test": "node test-party.cjs && node test-party-six.mjs && node test-party-teppan.cjs && node test.cjs && node test-stuble.cjs && node test-arcade.cjs && node test-new-worlds.cjs && node test-duo.cjs && node test-sunset.cjs"
   },
   "dependencies": {
     "http-proxy": "1.18.1",

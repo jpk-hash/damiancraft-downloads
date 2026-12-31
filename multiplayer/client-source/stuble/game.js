@@ -4046,3 +4046,5 @@ openInvite();onhashchange=()=>openInvite()
 
 addEventListener("blur",()=>{keys={};releaseStick();});
 document.addEventListener("visibilitychange",()=>{if(document.hidden){keys={};releaseStick();}});
+
+window.ToniParty?.register({join(c){data.name=c.name;if(c.role==='host')createMenu();else joinMenu();if($('nick'))$('nick').value=c.name;if($('code'))$('code').value=c.code||'';return connect(c.role==='host')},start(){send({type:'start'})}});

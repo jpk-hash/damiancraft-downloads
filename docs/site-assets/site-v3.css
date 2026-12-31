@@ -498,8 +498,8 @@
 @keyframes webgames-legacy-scroll{to{overflow:auto}}
 body#start:not([data-portal]){background:#0f1019;overflow:hidden;animation:webgames-legacy-scroll 0s 8s forwards!important}
 body#start:not([data-portal])>*{opacity:0;visibility:hidden;pointer-events:none;animation:webgames-legacy-reveal 0s 8s forwards!important}
-body#start:not([data-portal])::before{content:"webgames.";position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:#0f1019;color:#bba0ff;font:800 clamp(32px,6vw,46px)/1.2 system-ui,sans-serif;letter-spacing:-1.5px;animation:webgames-loader-hide 0s 8s forwards!important}
-body#start:not([data-portal])::after{content:"Spiele werden geladen …";position:fixed;left:0;right:0;top:calc(50% + 45px);z-index:100001;text-align:center;color:#b7adc8;font:14px/1.5 system-ui,sans-serif;animation:webgames-loader-hide 0s 8s forwards!important}
+body#start:not([data-portal])::before{content:"TONI Games";position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:#faf7ef;color:#365ddd;font:800 clamp(32px,6vw,46px)/1.2 system-ui,sans-serif;letter-spacing:-1.5px;animation:webgames-loader-hide 0s 8s forwards!important}
+body#start:not([data-portal])::after{content:"Spiele werden geladen …";position:fixed;left:0;right:0;top:calc(50% + 45px);z-index:100001;text-align:center;color:#626477;font:14px/1.5 system-ui,sans-serif;animation:webgames-loader-hide 0s 8s forwards!important}
 html[data-portal-loading="1"] body#start:not([data-portal]){overflow:hidden;animation:none!important}
 html[data-portal-loading="1"] body#start:not([data-portal])>*{opacity:0;visibility:hidden;pointer-events:none;animation:none!important}
 html[data-portal-loading="1"] body#start:not([data-portal])::before,html[data-portal-loading="1"] body#start:not([data-portal])::after{opacity:1;visibility:visible;animation:none!important}

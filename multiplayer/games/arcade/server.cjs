@@ -1,4 +1,5 @@
 'use strict';
+const toni=require('../../party/hooks.cjs');
 const http=require('node:http'),{randomInt}=require('node:crypto'),{WebSocketServer}=require('ws');
 (async()=>{
  const sim=await import('./sim.mjs'),rooms=new Map(),allowed=new Set((process.env.ALLOWED_ORIGINS||'').split(',').filter(Boolean));
@@ -10,6 +11,7 @@ const http=require('node:http'),{randomInt}=require('node:crypto'),{WebSocketSer
  const view=r=>{if(r.game&&!r.game.over)return;r.users=r.users.filter(u=>u.ws.readyState===1);r.users.forEach((u,id)=>{u.id=id;send(u.ws,{type:'room',code:r.code,kind:r.kind,id,users:r.users.map(p=>({name:p.name}))});});};
  const start=r=>{r.game=sim.create(r.kind,r.users.map(u=>({name:u.name})),randomInt(1,2147483647));r.frames=0;r.users.forEach((u,i)=>{u.id=i;u.input={};u.seq=0;send(u.ws,{type:'start',id:i,game:r.game});});};
  wss.on('connection',(ws,req)=>{
+  toni.attach(ws,req);
   if(req.headers.origin&&!allowed.has(req.headers.origin))return ws.close(1008,'Origin not allowed');
   if(wss.clients.size>64)return ws.close(1013,'Server full');
   let room=null,user=null,alive=true,count=0,windowAt=Date.now();
@@ -52,7 +54,7 @@ const http=require('node:http'),{randomInt}=require('node:crypto'),{WebSocketSer
   const inputs={};for(const u of r.users)inputs[u.id]=Date.now()-u.at<1200?u.input:{};
   sim.step(r.game,inputs,1/60);
   if(++r.frames%3===0||r.game.over)for(const u of r.users)send(u.ws,{type:'state',game:u.protocol===2?{kind:r.game.kind,t:r.game.t,tick:r.game.tick,over:r.game.over,duration:r.game.duration,players:r.game.players,nodes:r.game.nodes,holder:r.game.holder,fuse:r.game.fuse,ball:r.game.ball,events:r.game.events}:r.game,ack:u.seq});
-  if(r.game.over)view(r);
+  if(r.game.over){toni.complete(r.users,r.users.map((u,i)=>r.game.players[i].score));view(r);}
  }},1000/60).unref();
  setInterval(()=>{for(const ws of wss.clients){if(!ws.alive())ws.terminate();else{ws.idle();ws.ping();}}},20000).unref();
  server.listen(Number(process.env.PORT)||8881,process.env.HOST||'127.0.0.1',()=>console.log('Webgames arcade server ready'));
