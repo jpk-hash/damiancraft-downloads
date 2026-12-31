@@ -1,0 +1,12 @@
+AFTERSHIFT 0.7.1 — user-provided aftershift-project.zip
+
+Original game, artwork, simulation and assets retained from the uploaded project.
+Webgames integration adds subdirectory-safe hosting and the existing shared room service.
+
+Three.js 0.187.0: MIT; full license in vendor/three/LICENSE.
+Models: Poly Haven CC0; see models/ATTRIBUTION.txt.
+Surface textures: Poly Haven CC0; see materials/ATTRIBUTION.txt.
+HDR lighting: Poly Haven CC0; see lighting/ATTRIBUTION.txt.
+Barlow Condensed, DM Sans and IBM Plex Mono: SIL Open Font License;
+full notices in fonts/barlowcondensed-OFL.txt, fonts/dmsans-OFL.txt,
+and fonts/ibmplexmono-OFL.txt.

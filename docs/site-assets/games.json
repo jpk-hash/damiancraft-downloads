@@ -116,36 +116,6 @@
       "solo": true
     },
     {
-      "id": "tokyo-drift",
-      "title": "Tokyo Drift",
-      "subtitle": "Neon-Nacht. Lange Drifts. Eure Bestzeit.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/tokyo-drift/?v=firstperson3",
-      "image": "covers-v4/tokyo-drift.webp",
-      "preview": "previews-v7/tokyo-drift.mp4",
-      "previewLarge": "previews-v7/tokyo-drift-large.mp4",
-      "categories": [
-        "mehrspieler",
-        "rennen"
-      ],
-      "platform": "browser",
-      "badge": "Neu",
-      "isNew": true,
-      "accent": "#ff76c3",
-      "description": "Spiele in echter First-Person-3D mit Cockpit oder sichtbaren Händen, neuem Licht, detaillierterer Umgebung und klarerem HUD. Drifte auf einer nächtlichen Rundstrecke, sammle Combo-Punkte und nutze den Boost auf den Geraden. Begrenzungen fangen dein Auto ab. In 60 Sekunden zählen Drift-Punkte und Kontrollpunkte. Spiele sofort solo mit Bots oder teile einen privaten Raumcode mit Freunden. Freie Plätze werden mit Bots gefüllt.",
-      "controls": "W/S Gas und zurück · A/D lenken · Leertaste oder Shift driften · E Boost · Touch-Joystick und Tasten. Maus umsehen · T Raumchat · ESC Pause.",
-      "gallery": [
-        "arcade-v2/tokyo-drift-gameplay.webp"
-      ],
-      "online": {
-        "min": 2,
-        "max": 8,
-        "party": true,
-        "round": "60 Sekunden",
-        "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
-      },
-      "solo": true
-    },
-    {
       "id": "sky-dash",
       "title": "Sky Dash",
       "subtitle": "Ringe treffen. Combo halten. Abheben.",
@@ -229,36 +199,6 @@
       "online": {
         "min": 2,
         "max": 4,
-        "party": true,
-        "round": "60 Sekunden",
-        "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
-      },
-      "solo": true
-    },
-    {
-      "id": "crystal-rush",
-      "title": "Crystal Rush",
-      "subtitle": "Kristalle einsammeln. Asteroiden ausweichen.",
-      "url": "https://jpk-hash.github.io/damiancraft-downloads/crystal-rush/?v=firstperson3",
-      "image": "covers-v5/crystal-rush.webp",
-      "preview": "previews-v7/crystal-rush.mp4",
-      "previewLarge": "previews-v7/crystal-rush-large.mp4",
-      "categories": [
-        "mehrspieler",
-        "action"
-      ],
-      "platform": "browser",
-      "badge": "Neu",
-      "isNew": true,
-      "accent": "#bb9bff",
-      "description": "Sammle als Läufer auf einer Raumstation Kristalle, springe über Gefahren und aktiviere deinen Magneten. Goldene Kristalle bringen 75 Punkte. Spiele 60-Sekunden-Runden solo mit Bots oder online mit Freunden.",
-      "controls": "WASD oder Pfeile bewegen · E oder Leertaste Magnet · Touch-Steuerung. Maus umsehen · T Raumchat · ESC Pause.",
-      "gallery": [
-        "arcade-v2/crystal-rush-gameplay.webp"
-      ],
-      "online": {
-        "min": 2,
-        "max": 8,
         "party": true,
         "round": "60 Sekunden",
         "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
@@ -513,35 +453,35 @@
     {
       "id": "aftershift",
       "title": "AFTERSHIFT",
-      "subtitle": "Die Stadt verändert sich um Mitternacht.",
-      "url": "https://aftershift-field-build.valiantglobe.chatgpt.site/?webgames=1",
+      "subtitle": "Die neue Stadt. Eure Crew. Bis zum Morgengrauen.",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/aftershift/?v=071",
       "image": "covers-v3/aftershift.webp",
-      "preview": "previews-v6/aftershift.mp4",
+      "preview": "previews-v10/aftershift.mp4",
       "categories": [
         "abenteuer",
         "action",
         "mehrspieler"
       ],
       "platform": "browser",
-      "badge": "Solo",
+      "badge": "Update 0.7.1",
       "accent": "#ed794d",
-      "description": "Erkunde eine Stadt am Rand des Zusammenbruchs, sammle Vorräte und folge den Funksignalen. Bereite dich auf Mitternacht vor und finde einen Weg hinaus. Die verlinkte Browserversion ist ein Solo-Spiel.",
-      "controls": "Tastatur und Maus · Die Tastenbelegung findest du unter Controls im Spiel.",
+      "description": "Dein hochgeladenes AFTERSHIFT-Upgrade 0.7.1: Erkunde den Glass District, antworte Northline Dispatch, stelle das Notstromnetz wieder her und bringe vor Tagesanbruch eine Sendung durch. Durchsuche Häuser und Läden, sammle Ausrüstung, baue Barrikaden und fahre Fahrzeuge. Mit neuer Kampagne, wechselnden Mitternachtsgefahren, PBR-Oberflächen, HDR-Licht und Auto/Low/Balanced/High-Grafik. Solo mit lokalem Spielstand oder gemeinsam in einem privaten Online-Raum. Spieler, Kampagnenfortschritt, Beute, Bauwerke und Fahrzeuge werden geteilt. Online-Räume liegen im Arbeitsspeicher und können bei einem Serverneustart verloren gehen.",
+      "controls": "WASD bewegen · Maus oder Ziehen umsehen · E benutzen · L Taschenlampe · Tab Inventar · B Bauen · M Karte · T Crew-Chat · Escape Pause · Touch-Steuerung verfügbar.",
       "gallery": [
-        "new-games/aftershift-gameplay.webp",
-        "new-games/aftershift-menu.webp"
+        "aftershift-v071/gameplay.webp",
+        "aftershift-v071/menu.webp"
       ],
-      "previewLarge": "previews-v6/aftershift-large.mp4",
+      "previewLarge": "previews-v10/aftershift-large.mp4",
       "solo": true,
       "online": {
         "min": 2,
         "max": 16,
         "party": false,
         "round": "Gemeinsam überleben",
-        "guide": "Multiplayer öffnen → Raum erstellen oder Code eingeben. Spieler, Beute, Bauwerke und Fahrzeuge werden gemeinsam simuliert."
+        "guide": "Multiplayer → Raum erstellen → sechsstelligen Raumcode oder Einladungslink teilen. Freunde wählen denselben Spiel-Link und treten über Join by code bei."
       }
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 9
+  "mediaVersion": 10
 }

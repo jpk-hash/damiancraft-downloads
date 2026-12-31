@@ -1,0 +1,316 @@
+{
+  "format": "webgames-illustrated-cover-concepts-v2",
+  "sheets": {
+    "artwork-v2/group-1-A.webp": {
+      "width": 2048,
+      "height": 768,
+      "columns": 3,
+      "rows": 2
+    },
+    "artwork-v2/group-1-B.webp": {
+      "width": 1672,
+      "height": 941,
+      "columns": 3,
+      "rows": 2
+    },
+    "artwork-v2/group-1-C.webp": {
+      "width": 1774,
+      "height": 887,
+      "columns": 3,
+      "rows": 2
+    },
+    "artwork-v2/group-2-A.webp": {
+      "width": 1536,
+      "height": 1024,
+      "columns": 3,
+      "rows": 2
+    },
+    "artwork-v2/group-2-B.webp": {
+      "width": 1536,
+      "height": 1024,
+      "columns": 3,
+      "rows": 2
+    },
+    "artwork-v2/group-2-C.webp": {
+      "width": 1536,
+      "height": 1024,
+      "columns": 3,
+      "rows": 2
+    },
+    "artwork-v2/group-3-A.webp": {
+      "width": 1536,
+      "height": 1024,
+      "columns": 3,
+      "rows": 2
+    },
+    "artwork-v2/group-3-B.webp": {
+      "width": 1536,
+      "height": 1024,
+      "columns": 3,
+      "rows": 2
+    },
+    "artwork-v2/group-3-C.webp": {
+      "width": 1536,
+      "height": 1024,
+      "columns": 3,
+      "rows": 2
+    }
+  },
+  "games": {
+    "sunset-district": {
+      "A": {
+        "sheet": "artwork-v2/group-1-A.webp",
+        "column": 0,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-1-B.webp",
+        "column": 0,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-1-C.webp",
+        "column": 0,
+        "row": 0
+      }
+    },
+    "rift-arena": {
+      "A": {
+        "sheet": "artwork-v2/group-1-A.webp",
+        "column": 1,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-1-B.webp",
+        "column": 1,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-1-C.webp",
+        "column": 1,
+        "row": 0
+      }
+    },
+    "geo-trail": {
+      "A": {
+        "sheet": "artwork-v2/group-1-A.webp",
+        "column": 2,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-1-B.webp",
+        "column": 2,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-1-C.webp",
+        "column": 2,
+        "row": 0
+      }
+    },
+    "sky-dash": {
+      "A": {
+        "sheet": "artwork-v2/group-1-A.webp",
+        "column": 1,
+        "row": 1
+      },
+      "B": {
+        "sheet": "artwork-v2/group-1-B.webp",
+        "column": 1,
+        "row": 1
+      },
+      "C": {
+        "sheet": "artwork-v2/group-1-C.webp",
+        "column": 1,
+        "row": 1
+      }
+    },
+    "bomb-bump": {
+      "A": {
+        "sheet": "artwork-v2/group-1-A.webp",
+        "column": 2,
+        "row": 1
+      },
+      "B": {
+        "sheet": "artwork-v2/group-1-B.webp",
+        "column": 2,
+        "row": 1
+      },
+      "C": {
+        "sheet": "artwork-v2/group-1-C.webp",
+        "column": 2,
+        "row": 1
+      }
+    },
+    "neon-volley": {
+      "A": {
+        "sheet": "artwork-v2/group-2-A.webp",
+        "column": 0,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-2-B.webp",
+        "column": 0,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-2-C.webp",
+        "column": 0,
+        "row": 0
+      }
+    },
+    "stuble-guys": {
+      "A": {
+        "sheet": "artwork-v2/group-2-A.webp",
+        "column": 1,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-2-B.webp",
+        "column": 1,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-2-C.webp",
+        "column": 1,
+        "row": 0
+      }
+    },
+    "fang-mich": {
+      "A": {
+        "sheet": "artwork-v2/group-2-A.webp",
+        "column": 2,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-2-B.webp",
+        "column": 2,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-2-C.webp",
+        "column": 2,
+        "row": 0
+      }
+    },
+    "shopping-cart-chaos": {
+      "A": {
+        "sheet": "artwork-v2/group-2-A.webp",
+        "column": 0,
+        "row": 1
+      },
+      "B": {
+        "sheet": "artwork-v2/group-2-B.webp",
+        "column": 0,
+        "row": 1
+      },
+      "C": {
+        "sheet": "artwork-v2/group-2-C.webp",
+        "column": 0,
+        "row": 1
+      }
+    },
+    "cheese-heist": {
+      "A": {
+        "sheet": "artwork-v2/group-2-A.webp",
+        "column": 1,
+        "row": 1
+      },
+      "B": {
+        "sheet": "artwork-v2/group-2-B.webp",
+        "column": 1,
+        "row": 1
+      },
+      "C": {
+        "sheet": "artwork-v2/group-2-C.webp",
+        "column": 1,
+        "row": 1
+      }
+    },
+    "teppan-chaos": {
+      "A": {
+        "sheet": "artwork-v2/group-3-A.webp",
+        "column": 0,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-3-B.webp",
+        "column": 0,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-3-C.webp",
+        "column": 0,
+        "row": 0
+      }
+    },
+    "sus-station": {
+      "A": {
+        "sheet": "artwork-v2/group-3-A.webp",
+        "column": 1,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-3-B.webp",
+        "column": 1,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-3-C.webp",
+        "column": 1,
+        "row": 0
+      }
+    },
+    "worldglitch": {
+      "A": {
+        "sheet": "artwork-v2/group-3-A.webp",
+        "column": 2,
+        "row": 0
+      },
+      "B": {
+        "sheet": "artwork-v2/group-3-B.webp",
+        "column": 2,
+        "row": 0
+      },
+      "C": {
+        "sheet": "artwork-v2/group-3-C.webp",
+        "column": 2,
+        "row": 0
+      }
+    },
+    "subcraftica": {
+      "A": {
+        "sheet": "artwork-v2/group-3-A.webp",
+        "column": 0,
+        "row": 1
+      },
+      "B": {
+        "sheet": "artwork-v2/group-3-B.webp",
+        "column": 0,
+        "row": 1
+      },
+      "C": {
+        "sheet": "artwork-v2/group-3-C.webp",
+        "column": 0,
+        "row": 1
+      }
+    },
+    "aftershift": {
+      "A": {
+        "sheet": "artwork-v2/group-3-A.webp",
+        "column": 1,
+        "row": 1
+      },
+      "B": {
+        "sheet": "artwork-v2/group-3-B.webp",
+        "column": 1,
+        "row": 1
+      },
+      "C": {
+        "sheet": "artwork-v2/group-3-C.webp",
+        "column": 1,
+        "row": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+Poly Haven CC0 surface textures
+
+Asphalt 02 — https://polyhaven.com/a/asphalt_02
+Concrete Floor 02 — https://polyhaven.com/a/concrete_floor_02
+Brick Wall 006 — https://polyhaven.com/a/brick_wall_006
+
+Diffuse and selected OpenGL normal maps were resized or encoded to WebP for AFTERSHIFT.
+License — https://polyhaven.com/license
+
+Additional Poly Haven CC0 textures
+Precast Concrete Wall — https://polyhaven.com/a/precast_concrete_wall
+Worn Concrete Floor — https://polyhaven.com/a/worn_concrete_floor
+
+reclaimed-oak.webp — generated for AFTERSHIFT, construction and interior furnishings.
