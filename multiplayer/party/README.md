@@ -13,4 +13,14 @@ The main HTML remains below the existing 34,965-byte Starterhosting budget. `too
 Validation:
 - `node multiplayer/test-party.cjs`: six slots, resume, permissions, voting, tickets, ready barrier, trusted result validation, scoring and host handoff.
 - `node multiplayer/test-party-gateway.cjs`: actual six-player game and full engine-finish → gateway IPC → points. Run against a local gateway; override `TONI_TEST_SERVER` as needed.
-- `node tools/test-toni-party.cjs`: two separate browser sessions through every owned game's automatic party adapter. Local QA uses the existing static server plus the configured local HTTPS game mirror.
+- `node tools/test-toni-party.cjs`: two separate browser sessions through every owned game's automatic party adapter. Local QA uses a an HTTPS docs mirror on 8797, plus a local gateway on 8895 with the mirror origin allowed. The browser suite pauses only test iframe drawing after readiness and bypasses loopback browser restrictions; production code does not change its rendering rate. Set TONI_GAMES to a comma-separated subset, TONI_SHOTS for optional landing/lobby captures, or TONI_COMPLETE=1 with bomb-bump to exercise results and reload/resume.
+
+Local browser test setup (Playwright and Chromium installed):
+
+```sh
+python tools/serve-toni-qa.py
+# In a second terminal, from multiplayer/:
+PORT=8895 CHILD_PORT_BASE=27400 ALLOWED_ORIGINS=https://127.0.0.1:8797 node server.cjs
+# In a third terminal, from the repository root:
+node tools/test-toni-party.cjs
+```

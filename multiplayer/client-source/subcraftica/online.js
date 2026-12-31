@@ -43,3 +43,5 @@ var NET=(()=>{
  const invite=new URLSearchParams(location.search).get('room');if(invite&&/^[A-Z2-9]{6}$/i.test(invite)){el('exp-code').value=invite.toUpperCase();setTimeout(showLobby,300);}
  window.__expedition=net;window.addEventListener('beforeunload',()=>leave());Object.assign(net,{leave,tick,draw,connect,showLobby,values,apply});return net;
 })();
+
+window.ToniParty?.register({join(c){document.getElementById('exp-name').value=c.name;document.getElementById('exp-code').value=c.code||'';NET.connect(c.role==='host'?'create':'join');},inspect(m){return m.type==='joined'?{code:m.code,ready:false}:null}});

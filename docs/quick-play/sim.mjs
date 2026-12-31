@@ -1,5 +1,5 @@
 export const TYPES = ['tokyo-drift','sky-dash','crystal-rush','bomb-bump','neon-volley'];
-export const MAX_PLAYERS = kind => kind === 'neon-volley' ? 4 : 8;
+export const MAX_PLAYERS = kind => kind === 'neon-volley' ? 6 : 8;
 export const clamp = (x,a,b) => Math.max(a,Math.min(b,x));
 export const angle = a => Math.atan2(Math.sin(a),Math.cos(a));
 const TAU=Math.PI*2;
@@ -14,8 +14,9 @@ export function create(kind,humans=[{name:'Du'}],seed=73491){
  const count=Math.min(MAX_PLAYERS(kind),Math.max(4,humans.length));
  const g={kind,seed:(seed>>>0)||1,t:-3,tick:0,duration:60,over:false,eventId:0,events:[],players:[],nodes:[],gates:[],holder:0,fuse:8,transfer:0,ball:{x:0,z:0,vx:11,vz:13,last:-1,cool:.6},round:0};
  for(let i=0;i<count;i++){
-  const theta=-i*.16,p={id:i,name:humans[i]?.name||['Momo','Kai','Rio','Luna','Zed','Nova','Pip','Ari'][i],bot:!humans[i],x:0,y:0,z:0,vx:0,vy:0,vz:0,a:0,score:0,combo:0,cool:0,boost:0,hit:0,stun:0,gate:0,checkpoint:i?0:1,laps:0,s:0,lives:3,respawn:0,side:i,look:0};
+  const theta=-i*.16,p={id:i,name:humans[i]?.name||['Momo','Kai','Rio','Luna','Zed','Nova','Pip','Ari'][i],bot:!humans[i],x:0,y:0,z:0,vx:0,vy:0,vz:0,a:0,score:0,combo:0,cool:0,boost:0,hit:0,stun:0,gate:0,checkpoint:i?0:1,laps:0,s:0,lives:3,respawn:0,side:i%4,look:0};
   if(kind==='tokyo-drift'){const q=trackPoint(theta),r=trackPoint(theta+.002);p.x=q.x;p.z=q.z;p.a=Math.atan2(r.z-q.z,r.x-q.x);}
+  if(kind==='neon-volley'&&count>4)p.s=i===0||i===1?-7:i>=4?7:0;
   if(kind==='sky-dash'){p.x=(i-(count-1)/2)*2.4;p.y=19;p.z=-i*2;}
   if(kind==='crystal-rush'||kind==='bomb-bump'){p.x=Math.cos(i*TAU/count)*9;p.z=Math.sin(i*TAU/count)*9;}
   if(kind==='bomb-bump'||kind==='crystal-rush')p.look=Math.atan2(p.x,p.z);g.players.push(p);
@@ -79,15 +80,15 @@ function volley(g,dt){
   b.x+=b.vx*dt/steps;b.z+=b.vz*dt/steps;
   let side=-1;if(b.z>13.25&&b.vz>0)side=0;if(b.z< -13.25&&b.vz<0)side=1;if(b.x< -19.25&&b.vx<0)side=2;if(b.x>19.25&&b.vx>0)side=3;
   if(side<0)continue;
-  const p=g.players[side],coordinate=side<2?b.x:b.z,width=p.boost>0?5.5:3.5;
+  const coordinate=side<2?b.x:b.z,p=g.players.filter(p=>p.side===side).sort((a,b)=>Math.abs(coordinate-a.s)-Math.abs(coordinate-b.s))[0],width=p.boost>0?5.5:3.5;
   if(Math.abs(coordinate-p.s)<width+.55){
    const offset=(coordinate-p.s)/width,speed=clamp(Math.hypot(b.vx,b.vz)+(p.boost>0?4:.6),17,32);
    if(side<2){b.vx=offset*speed*.65;b.vz=(side===0?-1:1)*Math.sqrt(Math.max(20,speed*speed-b.vx*b.vx));b.z=(side===0?1:-1)*13.15;}
    else{b.vz=offset*speed*.65;b.vx=(side===2?1:-1)*Math.sqrt(Math.max(20,speed*speed-b.vz*b.vz));b.x=(side===2?-1:1)*19.15;}
-   p.score+=5;p.combo++;b.last=side;event(g,'hit',p,b.x,b.z,5);
+   p.score+=5;p.combo++;b.last=p.id;event(g,'hit',p,b.x,b.z,5);
   }else{
    p.lives=Math.max(0,p.lives-1);p.combo=0;p.hit=.7;
-   if(b.last>=0&&b.last!==side){g.players[b.last].score+=100;event(g,'goal',g.players[b.last],0,0,100);}
+   if(b.last>=0&&g.players[b.last].side!==side){g.players[b.last].score+=100;event(g,'goal',g.players[b.last],0,0,100);}
    b.x=b.z=0;b.vx=(side===2?-1:side===3?1:random(g)>.5?1:-1)*10;b.vz=(side===0?1:side===1?-1:random(g)>.5?1:-1)*12;b.cool=.65;b.last=-1;
    if(!p.lives)p.lives=3;
    break;

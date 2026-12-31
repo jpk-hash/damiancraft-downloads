@@ -195,6 +195,7 @@ async function begin(state, playerId, kind, code = '', newRun = false) {
   }
   refreshHud();
   if (kind === 'solo') { save(); capture(); }
+  else window.ToniParty?.ready(code);
 }
 
 function startSolo(fresh = false, rules = 'survival') {
@@ -1009,3 +1010,5 @@ setInterval(() => {
 refreshMenu();
 requestAnimationFrame(frame);
 if (profile.code && !hostedSolo) show('multiplayer');
+
+window.ToniParty?.register({async join(c){profile.name=c.name;profile.public=false;profile.rules='survival';await connectLobby();const end=Date.now()+20000;while(!lobbyOnline&&Date.now()<end)await new Promise(r=>setTimeout(r,80));if(!lobbyOnline)throw Error('offline');enterRoom(c.role==='host'?'create':'join',c.code||'');},inspect(m){return m.type==='joined'?{code:m.code,ready:false}:null}});

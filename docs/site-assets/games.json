@@ -198,7 +198,7 @@
       ],
       "online": {
         "min": 2,
-        "max": 4,
+        "max": 6,
         "party": true,
         "round": "60 Sekunden",
         "guide": "Raum erstellen → Code oder Einladungslink teilen → mindestens zwei Spieler → Runde starten."
@@ -350,7 +350,7 @@
       "previewLarge": "previews-v6/teppan-chaos-large.mp4",
       "online": {
         "min": 2,
-        "max": 4,
+        "max": 6,
         "party": true,
         "round": "6 Minuten",
         "guide": "Mehrspieler → Raum erstellen → Code teilen → Küche starten."
@@ -361,7 +361,7 @@
       "id": "sus-station",
       "title": "3D Among Us",
       "subtitle": "Wem kannst du vertrauen?",
-      "url": "https://blockhaven-mwdb1j9d.valiantglobe.chatgpt.site/",
+      "url": "https://jpk-hash.github.io/damiancraft-downloads/sus-station/?v=toni1",
       "image": "covers-v7/sus-station.webp",
       "preview": "previews-v6/sus-station.mp4",
       "categories": [
@@ -483,5 +483,5 @@
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 11
+  "mediaVersion": 12
 }
