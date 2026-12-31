@@ -312,5 +312,82 @@
         "row": 1
       }
     }
+  },
+  "published": {
+    "sunset-district": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/sunset-district.webp"
+    },
+    "rift-arena": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/rift-arena.webp"
+    },
+    "geo-trail": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/geo-trail.webp"
+    },
+    "sky-dash": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/sky-dash.webp"
+    },
+    "bomb-bump": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/bomb-bump.webp"
+    },
+    "neon-volley": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/neon-volley.webp"
+    },
+    "stuble-guys": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/stuble-guys.webp"
+    },
+    "fang-mich": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/fang-mich.webp"
+    },
+    "shopping-cart-chaos": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/shopping-cart-chaos.webp"
+    },
+    "cheese-heist": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/cheese-heist.webp"
+    },
+    "teppan-chaos": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/teppan-chaos.webp"
+    },
+    "sus-station": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/sus-station.webp"
+    },
+    "worldglitch": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/worldglitch.webp"
+    },
+    "subcraftica": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/subcraftica.webp"
+    },
+    "aftershift": {
+      "design": "B",
+      "direction": "Tokyo · arcade illustration",
+      "image": "covers-v7/aftershift.webp"
+    }
   }
 }

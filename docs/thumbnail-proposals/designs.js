@@ -36,7 +36,7 @@
       const options = official
         ? `<article class="option official"><div class="thumb"><img src="${base + g.image}" alt="Official ${esc(g.title)} artwork" loading="lazy"></div><p class="official-note">Original artwork retained</p></article>`
         : schemes.map(s => `<article class="option ${s}${choices[g.id] === s ? ' selected' : ''}"${direction !== 'all' && direction !== s ? ' hidden' : ''}><button class="art-open" data-enlarge="${g.id}" data-style="${s}" aria-label="Enlarge ${esc(g.title)} cover ${s}">${cover(g,s)}<span class="enlarge-label" aria-hidden="true">↗</span></button><div class="caption"><span>${s} / ${names[s]}</span><button data-game="${g.id}" data-choice="${s}" aria-pressed="${choices[g.id] === s}">${choices[g.id] === s ? '✓ Selected' : 'Choose ' + s}</button></div></article>`).join('');
-      return `<section class="game-row" id="${esc(g.id)}"><div class="row-head"><div><h2>${esc(g.title)}</h2><p>${official ? 'Official artwork · external game' : 'Three original illustrated cover concepts'}</p></div><a href="${esc(g.url)}" target="_blank" rel="noopener">Play game ↗</a></div><div class="options">${options}</div></section>`;
+      return `<section class="game-row" id="${esc(g.id)}"><div class="row-head"><div><h2>${esc(g.title)}</h2><p>${official ? 'Official artwork · external game' : artwork.published?.[g.id] ? 'Live direction: '+artwork.published[g.id].design+' · three concepts to compare' : 'Three original illustrated cover concepts'}</p></div><a href="${esc(g.url)}" target="_blank" rel="noopener">Play game ↗</a></div><div class="options">${options}</div></section>`;
     }).join('') || '<p>No matching game.</p>';
     save();
   }
