@@ -1,6 +1,28 @@
 {
   "games": [
     {
+      "id": "krillion",
+      "title": "Krillion",
+      "subtitle": "Seltene Antworten. Tiefer tauchen.",
+      "url": "https://krillion.io/",
+      "partyUrl": "https://krillion.io/party",
+      "image": "covers-v5/krillion.webp",
+      "categories": [
+        "quiz",
+        "mehrspieler"
+      ],
+      "platform": "browser",
+      "badge": "Neu",
+      "isNew": true,
+      "accent": "#51d9ee",
+      "description": "Sieben Fragen pro Tag, für alle dieselben: Finde gültige Antworten, die möglichst wenige andere kennen. Je seltener deine Antwort, desto tiefer tauchst du. Im Mehrspielermodus Puffer Party spielst du mit Freunden oder in öffentlichen Räumen und gibst den Kugelfisch weiter, bevor er platzt. Ein externes Spiel von Krillion auf krillion.io.",
+      "controls": "Antwort eintippen und bestätigen. Für gemeinsame Runden den Button „Puffer Party spielen“ öffnen.",
+      "gallery": [],
+      "external": true,
+      "provider": "krillion.io",
+      "solo": true
+    },
+    {
       "id": "tokyo-drift",
       "title": "Tokyo Drift",
       "subtitle": "Neon-Nacht. Lange Drifts. Eure Bestzeit.",
@@ -428,5 +450,5 @@
     }
   ],
   "catalogVersion": 4,
-  "mediaVersion": 5
+  "mediaVersion": 6
 }

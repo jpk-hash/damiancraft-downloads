@@ -2,10 +2,11 @@
 // Full-range JPEG-derived H.264 is reported as yuvj420p; both formats are 4:2:0.
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),assert=require('assert/strict'),{execFileSync}=require('child_process');
 const ROOT=path.resolve(__dirname,'../docs'),ASSETS=path.join(ROOT,'site-assets'),BASE='https://jpk-hash.github.io/damiancraft-downloads/';
-const games=JSON.parse(fs.readFileSync(path.join(ASSETS,'games.json'))).games;
+const games=JSON.parse(fs.readFileSync(path.join(ASSETS,'games.json'))).games,previewGames=games.filter(g=>g.preview);
 for(const g of games){
  assert(/^covers-v[345]\//.test(g.image));
  assert(fs.statSync(path.join(ASSETS,g.image)).size<230*1024,`${g.id}: logo size`);
+ if(!g.preview){assert(g.external,`${g.id}: local games need gameplay previews`);assert(!g.previewLarge);continue;}
  for(const [key,width] of [['preview',640],['previewLarge',960]]){
   const file=path.join(ASSETS,g[key]);
   const probe=JSON.parse(execFileSync('ffprobe',['-v','error','-show_streams','-show_format','-of','json',file],{encoding:'utf8'}));
@@ -23,7 +24,7 @@ for(const g of games){
  await p.route(BASE+'**',r=>r.fulfill({path:path.join(ROOT,new URL(r.request().url()).pathname.replace('/damiancraft-downloads/',''))}));
  await p.route('http://127.0.0.1:8791/**',r=>r.fulfill({path:ROOT+'/index.html',contentType:'text/html'}));
  await p.goto('http://127.0.0.1:8791/');await p.waitForFunction(()=>document.body.dataset.catalogReady==='1');await p.locator('.sidebar [data-filter="all"]').click();await p.mouse.move(0,0);
- for(const g of games){
+ for(const g of previewGames){
   const card=p.locator(`[data-game="${g.id}"]`);await card.scrollIntoViewIfNeeded();await card.locator('[data-preview]').dispatchEvent('click');
   await p.waitForFunction(id=>document.querySelector(`[data-game="${id}"]`).classList.contains('is-previewing'),g.id);
   // Let the first-frame transition settle, then measure sustained playback.
@@ -40,5 +41,5 @@ for(const g of games){
  await p.waitForFunction(()=>document.querySelector('[data-game="fang-mich"] video').videoWidth===960);
  await p.waitForTimeout(800);assert(await wide.locator('video').evaluate(v=>v.currentTime>.5&&!v.paused&&v.muted));
  console.log('PASS large cards select and play the 960-pixel version');
- assert.equal(errors.length,0);console.log('All 14 covers and 28 preview files verified; 14 portal videos decode smoothly, stay muted and obey the cache limit.');
+ assert.equal(errors.length,0);console.log(`${games.length} covers and ${previewGames.length*2} preview files verified; ${previewGames.length} portal videos decode smoothly, stay muted and obey the cache limit.`);
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
