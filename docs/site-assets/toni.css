@@ -1,6 +1,6 @@
 :root{--toni-ink:#24253d;--toni-paper:#faf7ef;--toni-yellow:#ffdf7d;--toni-orange:#ff8b67;--toni-mint:#b9ebd5;--toni-blue:#365ddd}
 .toni-home,.toni-party{max-width:1280px;margin:auto;padding:clamp(24px,5vw,68px) 32px;color:var(--toni-ink)}
-html.js body:not([data-toni-view=solo]) #catalog-shell{display:none}html:not(.js) #toni-home{display:none}
+body[data-toni-view]:not([data-toni-view=solo]) #catalog-shell{display:none}html:not(.js) body:not([data-toni-view]) #toni-home{display:none}
 body[data-toni-view=solo] #toni-home,body[data-toni-view=party] #toni-home,body[data-toni-view=friends] #toni-home{display:none}
 body:not([data-toni-view=solo]) .search-box,body:not([data-toni-view=solo]) #surprise,body:not([data-toni-view=solo]) #mobile-menu{display:none}
 body.portal{background:var(--toni-paper)}body.portal .topbar{background:var(--toni-paper);border-bottom:1px solid #24253d1c;color:var(--toni-ink)}body.portal .brand{color:var(--toni-ink);letter-spacing:-1px}body.portal .brand-mark{background:transparent;padding:0;box-shadow:none}body.portal .brand-mark img{width:44px;height:44px;display:block}body.portal .brand-point{color:var(--toni-blue)}body.portal .header-donate{margin-left:auto}
