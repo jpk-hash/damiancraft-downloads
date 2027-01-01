@@ -1,0 +1,8 @@
+{
+ "default":{"body":"amber","eyes":"oval","hat":"none","accessory":"none","shoes":"cream"},
+ "body":[{"id":"amber","label":"Orange","color":"#e9834a","price":0},{"id":"rose","label":"Koralle","color":"#ed777b","price":0},{"id":"mint","label":"Mint","color":"#6dc9ac","price":0},{"id":"cocoa","label":"Kakao","color":"#b9815f","price":0},{"id":"violet","label":"Flieder","color":"#aaa0e3","price":0}],
+ "eyes":[{"id":"oval","label":"Klassisch","price":0},{"id":"wink","label":"Zwinkern","price":0},{"id":"focused","label":"Konzentriert","price":0}],
+ "hat":[{"id":"none","label":"Ohne","price":0},{"id":"cap","label":"Cap","price":0},{"id":"headphones","label":"Kopfhörer","price":70},{"id":"chef","label":"Kochmütze","price":80},{"id":"crown","label":"Krone","price":140}],
+ "accessory":[{"id":"none","label":"Ohne","price":0},{"id":"bandana","label":"Halstuch","price":50},{"id":"glasses","label":"Brille","price":60},{"id":"bolt","label":"Blitz-Patch","price":90}],
+ "shoes":[{"id":"cream","label":"Creme","color":"#fff5d9","price":0},{"id":"blue","label":"Blau","color":"#71a3ed","price":0},{"id":"red","label":"Rot","color":"#ed777b","price":0}]
+}
