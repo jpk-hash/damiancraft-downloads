@@ -9,7 +9,7 @@ if(document.body.dataset.portalVersion!=='4'){
  try{
   const response=await fetch(BASE+'../setup/damiancraft-modern.html',{cache:'no-cache'});if(!response.ok)throw Error('Portal page unavailable');
   const page=new DOMParser().parseFromString(await response.text(),'text/html');if(page.body.dataset.portalVersion!=='4')throw Error('Invalid portal page');
-  const css=portalStyle=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v4.css?v=toni1';
+  const css=portalStyle=document.createElement('link');css.rel='stylesheet';css.href=BASE+'portal-v4.css?v=toni2';
   await new Promise((resolve,reject)=>{css.onload=resolve;css.onerror=reject;document.head.append(css)});
   if(document.documentElement.dataset.portalFallback==='1'){css.remove();return}
   page.body.querySelectorAll('script:not([type="application/json"])').forEach(s=>s.remove());
@@ -21,6 +21,7 @@ if(document.body.dataset.portalVersion!=='4'){
   document.dispatchEvent(new Event('webgames:portal-mounted'));
  }catch{portalStyle?.remove();document.dispatchEvent(new Event('webgames:portal-failed'));return}
 }
+document.documentElement.classList.add('js');
 if(document.body.dataset.portalReady==='4')return;document.body.dataset.portalReady='4';
 const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
 const grid=$('#game-grid'),search=$('#game-search'),dialog=$('#game-dialog'),content=$('#dialog-content');
@@ -127,7 +128,7 @@ $('#privacy-button').addEventListener('click',()=>open('<div class="dialog-body"
 content.addEventListener('click',e=>{if(e.target.closest('#clear-local')){favorites.clear();recent=[];save('favorites',[]);save('recent',[]);render();dialog.close();toast('Merkliste und Verlauf gelöscht. Spielstände bleiben erhalten.')}});
 function hashRoute(){const map={'#amongus':'sus-station','#bankingcity':'gta7-dog','#subcraftica-details':'subcraftica','#worldglitch':'worldglitch','#aftershift':'aftershift'};const id=location.hash.startsWith('#game=')?decodeURIComponent(location.hash.slice(6)):map[location.hash];if(id){const g=games.find(g=>g.id===id);if(g)showGame(g)}}
 window.addEventListener('hashchange',hashRoute);render();hashRoute();
-import(BASE+'toni.js?v=1').then(m=>m.initToni({getGames:()=>games,stopPreviews:stopPreview,showCatalog:()=>{search.value='';$('#group-size').value='0';selectFilter('all')}})).catch(()=>document.body.dataset.toniView='solo');
+import(BASE+'toni.js?v=2').then(m=>m.initToni({getGames:()=>games,stopPreviews:stopPreview,showCatalog:()=>{search.value='';$('#group-size').value='0';selectFilter('all')}})).catch(()=>document.body.dataset.toniView='solo');
 try{const response=await fetch(BASE+'games.json',{cache:'no-cache'});if(response.ok){const data=await response.json(),fresh=normalizeCatalog(data),mediaVersion=Number(data.mediaVersion)||0;if(mediaVersion>=catalogMediaVersion&&fresh.length&&JSON.stringify(fresh)!==JSON.stringify(games)){games=fresh;catalogMediaVersion=mediaVersion;render()}}}catch{}
 try{const response=await fetch(BASE+'support-config.json',{cache:'no-store'});if(response.ok){const config=await response.json(),url=safeURL(config.url);if(url){$('#support-button').href=url;$('#header-donate').href=url;if(typeof config.label==='string'&&config.label.length<=60)$('#support-button').textContent=config.label;$('#support').hidden=false}}}catch{}
 })().catch(()=>{document.documentElement.classList.remove('js');document.dispatchEvent(new Event('webgames:portal-failed'))});
